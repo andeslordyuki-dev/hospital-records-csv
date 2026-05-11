@@ -1,0 +1,1201 @@
+patient_id,full_name,age,gender,department,attending_doctor,diagnosis,admission_date,days_admitted,charges_php,payment_type,room_type,outcome,discharge_date
+PH-2024-0001,Cynthia Torres,46,Male,Emergency,Dr. Hernando Torres,Stroke,2024-01-01,16,109556.21,Senior Citizen Discount,Semi-Private,Discharged,2024-01-17
+PH-2024-0002,Jaime Castillo,36,Female,General Medicine,Dr. Efren Reyes,Pneumonia,2024-01-01,5,79194.24,Cash,Private,Discharged,2024-01-06
+PH-2024-0003,Remedios Dizon,82,Female,Emergency,Dr. Lorna Ramos,Dengue,2024-01-01,26,65893.55,PWD Discount,Semi-Private,Discharged,2024-01-27
+PH-2024-0004,Ana Castillo,70,Male,OB-GYN,Dr. Hernando Torres,Hypertension,2024-01-01,23,131681.68,Senior Citizen Discount,ICU,Discharged,2024-01-24
+PH-2024-0005,Norma Castillo,44,Male,Pediatrics,Dr. Efren Reyes,Hypertension,2024-01-02,4,100313.65,Senior Citizen Discount,ICU,Discharged,2024-01-06
+PH-2024-0006,Teresita Torres,39,Female,Cardiology,Dr. Hernando Torres,Heart Attack,2024-01-02,20,23012.74,Senior Citizen Discount,General,Admitted,2024-01-22
+PH-2024-0007,Cynthia Liwanag,62,Female,Dermatology,Dr. Carina Cruz,Heart Attack,2024-01-02,24,143604.83,Senior Citizen Discount,General,Admitted,2024-01-26
+PH-2024-0008,Rosa Macaraeg,68,Female,Orthopedics,Dr. Josefina Mendoza,Gastroenteritis,2024-01-03,8,100566.22,HMO,General,Admitted,2024-01-11
+PH-2024-0009,Arnel Evangelista,28,Female,Dermatology,Dr. Allan Flores,Appendicitis,2024-01-03,29,123121.58,Senior Citizen Discount,ICU,Discharged,2024-02-01
+PH-2024-0010,Charito Manalaysay,79,Male,Orthopedics,Dr. Patricia Villanueva,Diabetes,2024-01-03,26,85703.83,Cash,ICU,Discharged,2024-01-29
+PH-2024-0011,Rosa Tolentino,57,Female,Neurology,Dr. Hernando Torres,Diabetes,2024-01-04,15,144640.38,Cash,Private,Admitted,2024-01-19
+PH-2024-0012,Ricardo Garcia,5,Female,Cardiology,Dr. Hernando Torres,Pneumonia,2024-01-04,24,57600.83,PWD Discount,Private,Admitted,2024-01-28
+PH-2024-0013,Marites Garcia,52,Female,Neurology,Dr. Lorna Ramos,Pneumonia,2024-01-04,9,69418.88,PhilHealth,Private,Transferred,2024-01-13
+PH-2024-0014,Rudy Flores,35,Male,Neurology,Dr. Maribel Santos,Gastroenteritis,2024-01-04,26,81373.64,Cash,General,Discharged,2024-01-30
+PH-2024-0015,Jocelyn Padilla,44,Female,Dermatology,Dr. Maribel Santos,Migraine,2024-01-05,15,50471.6,HMO,Private,Under Observation,2024-01-20
+PH-2024-0016,Miguel Reyes,75,Female,Cardiology,Dr. Maribel Santos,UTI,2024-01-05,11,79105.77,HMO,Semi-Private,Admitted,2024-01-16
+PH-2024-0017,Eduardo Dizon,85,Female,Pediatrics,Dr. Roberto Garcia,Hypertension,2024-01-05,27,137219.6,HMO,Private,Discharged,2024-02-01
+PH-2024-0018,Norma Mendoza,14,Male,Cardiology,Dr. Roberto Garcia,Heart Attack,2024-01-06,9,112422.34,Cash,General,Discharged,2024-01-15
+PH-2024-0019,Cynthia Macapagal,51,Male,Orthopedics,Dr. Efren Reyes,Diabetes,2024-01-06,8,33688.67,HMO,Semi-Private,Under Observation,2024-01-14
+PH-2024-0020,Dante Dizon,12,Male,General Medicine,Dr. Maribel Santos,Pneumonia,2024-01-06,7,116260.8,Senior Citizen Discount,Semi-Private,Admitted,2024-01-13
+PH-2024-0021,Sofia Sabio,86,Male,Cardiology,Dr. Dante Bautista,Migraine,2024-01-07,5,16936.47,PWD Discount,ICU,Under Observation,2024-01-12
+PH-2024-0022,Ronaldo Macaraeg,2,Male,Emergency,Dr. Allan Flores,Asthma,2024-01-07,17,29191.68,Cash,ICU,Transferred,2024-01-24
+PH-2024-0023,Ana Salazar,78,Female,Cardiology,Dr. Hernando Torres,Stroke,2024-01-07,8,61929.33,Senior Citizen Discount,ICU,Discharged,2024-01-15
+PH-2024-0024,Imelda Cruz,60,Female,Emergency,Dr. Carina Cruz,Stroke,2024-01-08,13,95868.95,Cash,Semi-Private,Discharged,2024-01-21
+PH-2024-0025,Ricardo Espiritu,84,Female,General Medicine,Dr. Efren Reyes,Gastroenteritis,2024-01-08,1,26431.8,PWD Discount,ICU,Admitted,2024-01-09
+PH-2024-0026,Jocelyn Salazar,43,Female,General Medicine,Dr. Hernando Torres,Appendicitis,2024-01-08,12,88790.09,Senior Citizen Discount,Semi-Private,Admitted,2024-01-20
+PH-2024-0027,Nestor Buenaventura,15,Male,Emergency,Dr. Josefina Mendoza,Appendicitis,2024-01-08,24,87828.4,HMO,Private,Discharged,2024-02-01
+PH-2024-0028,Victorino Ramos,58,Male,OB-GYN,Dr. Efren Reyes,Hypertension,2024-01-09,27,139408.11,PhilHealth,General,Discharged,2024-02-05
+PH-2024-0029,Cristina Magno,58,Female,Orthopedics,Dr. Roberto Garcia,Appendicitis,2024-01-09,7,52435.72,PWD Discount,ICU,Under Observation,2024-01-16
+PH-2024-0030,Liza Lim,27,Female,Emergency,Dr. Patricia Villanueva,Dengue,2024-01-09,20,140335.76,PhilHealth,Private,Admitted,2024-01-29
+PH-2024-0031,Herminio Magno,26,Male,General Medicine,Dr. Hernando Torres,Diabetes,2024-01-10,29,45476.06,HMO,General,Discharged,2024-02-08
+PH-2024-0032,Rodrigo Buenaventura,23,Male,General Medicine,Dr. Roberto Garcia,Stroke,2024-01-10,13,126743.91,PhilHealth,Private,Admitted,2024-01-23
+PH-2024-0033,Luz Buenaventura,10,Male,Orthopedics,Dr. Josefina Mendoza,Stroke,2024-01-10,6,99729.18,Senior Citizen Discount,Semi-Private,Admitted,2024-01-16
+PH-2024-0034,Jaime Espiritu,33,Female,Pediatrics,Dr. Dante Bautista,Pneumonia,2024-01-11,25,96289.99,Senior Citizen Discount,Private,Discharged,2024-02-05
+PH-2024-0035,Rosa Torres,56,Male,Orthopedics,Dr. Lorna Ramos,Heart Attack,2024-01-11,25,63788.39,PWD Discount,ICU,Transferred,2024-02-05
+PH-2024-0036,Imelda Macapagal,13,Female,Pediatrics,Dr. Maribel Santos,Heart Attack,2024-01-11,24,20270.2,Senior Citizen Discount,General,Discharged,2024-02-04
+PH-2024-0037,Ronaldo Pascual,75,Female,Pediatrics,Dr. Josefina Mendoza,Diabetes,2024-01-11,22,69817.03,PhilHealth,Semi-Private,Discharged,2024-02-02
+PH-2024-0038,Arnel Manalaysay,64,Male,Emergency,Dr. Hernando Torres,Gastroenteritis,2024-01-12,17,71010.33,PWD Discount,General,Admitted,2024-01-29
+PH-2024-0039,Juan Manalaysay,68,Female,Orthopedics,Dr. Hernando Torres,Pneumonia,2024-01-12,28,90693.68,Cash,ICU,Discharged,2024-02-09
+PH-2024-0040,Bong Mendoza,30,Female,OB-GYN,Dr. Efren Reyes,Dengue,2024-01-12,1,13510.56,PhilHealth,Semi-Private,Discharged,2024-01-13
+PH-2024-0041,Pilita Manalaysay,14,Male,Orthopedics,Dr. Efren Reyes,Dengue,2024-01-13,3,74405.86,Cash,Private,Under Observation,2024-01-16
+PH-2024-0042,Arnel Ramos,42,Female,Pediatrics,Dr. Efren Reyes,Stroke,2024-01-13,25,131848.25,PWD Discount,Semi-Private,Transferred,2024-02-07
+PH-2024-0043,Rowena Soriano,58,Male,OB-GYN,Dr. Efren Reyes,Dengue,2024-01-13,10,128122.26,Cash,Private,Discharged,2024-01-23
+PH-2024-0044,Rowena Aquino,36,Female,General Medicine,Dr. Maribel Santos,Fracture,2024-01-14,15,68659.03,HMO,General,Discharged,2024-01-29
+PH-2024-0045,Juan Villanueva,55,Female,Cardiology,Dr. Patricia Villanueva,UTI,2024-01-14,7,79873.56,Senior Citizen Discount,General,Discharged,2024-01-21
+PH-2024-0046,Miguel Buenaventura,40,Female,Dermatology,Dr. Hernando Torres,Hypertension,2024-01-14,5,131771.99,PhilHealth,Semi-Private,Discharged,2024-01-19
+PH-2024-0047,Norma Morales,67,Male,Cardiology,Dr. Allan Flores,UTI,2024-01-15,15,147564.4,Cash,Semi-Private,Discharged,2024-01-30
+PH-2024-0048,Eduardo Delos Reyes,53,Female,OB-GYN,Dr. Efren Reyes,Hypertension,2024-01-15,10,39962.85,Cash,Semi-Private,Under Observation,2024-01-25
+PH-2024-0049,Marites Pascual,28,Female,Neurology,Dr. Lorna Ramos,UTI,2024-01-15,24,84532.99,PhilHealth,Private,Admitted,2024-02-08
+PH-2024-0050,Elena Navarro,81,Male,OB-GYN,Dr. Hernando Torres,Migraine,2024-01-15,4,86557.43,PhilHealth,Private,Admitted,2024-01-19
+PH-2024-0051,Norma Mendoza,32,Female,Emergency,Dr. Efren Reyes,Heart Attack,2024-01-16,4,83951.68,PhilHealth,General,Discharged,2024-01-20
+PH-2024-0052,Herminio Dimaculangan,38,Female,Orthopedics,Dr. Carina Cruz,Diabetes,2024-01-16,9,42812.99,HMO,Private,Discharged,2024-01-25
+PH-2024-0053,Analisa Garcia,51,Male,OB-GYN,Dr. Patricia Villanueva,Gastroenteritis,2024-01-16,20,114856.27,Cash,ICU,Transferred,2024-02-05
+PH-2024-0054,Felix Dela Cruz,38,Female,Pediatrics,Dr. Carina Cruz,Stroke,2024-01-17,17,89548.66,HMO,Private,Under Observation,2024-02-03
+PH-2024-0055,Maricel Macapagal,40,Male,Orthopedics,Dr. Carina Cruz,Stroke,2024-01-17,2,83420.6,Senior Citizen Discount,Semi-Private,Admitted,2024-01-19
+PH-2024-0056,Cynthia Cruz,53,Male,Pediatrics,Dr. Allan Flores,UTI,2024-01-17,1,21920.44,HMO,Private,Discharged,2024-01-18
+PH-2024-0057,Liza Villanueva,45,Male,Cardiology,Dr. Carina Cruz,Diabetes,2024-01-18,17,117265.59,HMO,ICU,Discharged,2024-02-04
+PH-2024-0058,Arnel Cruz,78,Female,Emergency,Dr. Maribel Santos,Gastroenteritis,2024-01-18,23,58637.76,Cash,Private,Discharged,2024-02-10
+PH-2024-0059,Victorino Magno,12,Male,Orthopedics,Dr. Patricia Villanueva,Diabetes,2024-01-18,13,96430.84,HMO,Semi-Private,Discharged,2024-01-31
+PH-2024-0060,Carlo Flores,8,Female,Emergency,Dr. Efren Reyes,Diabetes,2024-01-18,29,66705.27,PhilHealth,ICU,Admitted,2024-02-16
+PH-2024-0061,Sofia Victorino,17,Female,OB-GYN,Dr. Patricia Villanueva,UTI,2024-01-19,29,6859.27,PhilHealth,Semi-Private,Admitted,2024-02-17
+PH-2024-0062,Edwin Dizon,71,Male,Dermatology,Dr. Allan Flores,UTI,2024-01-19,8,128069.72,Senior Citizen Discount,ICU,Discharged,2024-01-27
+PH-2024-0063,Edwin Delos Reyes,30,Male,Emergency,Dr. Patricia Villanueva,Asthma,2024-01-19,24,82769.61,HMO,ICU,Discharged,2024-02-12
+PH-2024-0064,Victorino Lacson,13,Female,General Medicine,Dr. Dante Bautista,Asthma,2024-01-20,11,23915.49,Cash,ICU,Discharged,2024-01-31
+PH-2024-0065,Armando Abad,9,Female,Pediatrics,Dr. Allan Flores,Fracture,2024-01-20,10,69926.38,PhilHealth,Semi-Private,Under Observation,2024-01-30
+PH-2024-0066,Bong Ocampo,7,Female,Emergency,Dr. Efren Reyes,Gastroenteritis,2024-01-20,4,33233.52,PhilHealth,ICU,Admitted,2024-01-24
+PH-2024-0067,Felix Salazar,51,Male,Pediatrics,Dr. Dante Bautista,Hypertension,2024-01-21,1,134312.69,HMO,General,Admitted,2024-01-22
+PH-2024-0068,Armando Ibarra,8,Male,Pediatrics,Dr. Allan Flores,Diabetes,2024-01-21,8,72209.91,PWD Discount,General,Transferred,2024-01-29
+PH-2024-0069,Rowena Aguilar,37,Female,Pediatrics,Dr. Patricia Villanueva,Hypertension,2024-01-21,24,32659.4,PWD Discount,Semi-Private,Discharged,2024-02-14
+PH-2024-0070,Ana Macaraeg,78,Male,OB-GYN,Dr. Dante Bautista,UTI,2024-01-22,29,124250.07,PWD Discount,ICU,Admitted,2024-02-20
+PH-2024-0071,Nestor Buenaventura,6,Male,Pediatrics,Dr. Maribel Santos,Migraine,2024-01-22,24,99813.4,HMO,Private,Deceased,2024-02-15
+PH-2024-0072,Norma Padilla,60,Male,Dermatology,Dr. Lorna Ramos,Fracture,2024-01-22,1,39561.46,Senior Citizen Discount,General,Discharged,2024-01-23
+PH-2024-0073,Natividad Espiritu,2,Male,OB-GYN,Dr. Hernando Torres,Heart Attack,2024-01-22,22,93432.8,Cash,Semi-Private,Admitted,2024-02-13
+PH-2024-0074,Armando Bautista,67,Male,Orthopedics,Dr. Patricia Villanueva,Appendicitis,2024-01-23,5,32268.36,PhilHealth,ICU,Deceased,2024-01-28
+PH-2024-0075,Alfredo Cruz,33,Female,OB-GYN,Dr. Patricia Villanueva,Dengue,2024-01-23,4,115821.41,Cash,Private,Discharged,2024-01-27
+PH-2024-0076,Edwin Aguilar,64,Female,Dermatology,Dr. Allan Flores,Gastroenteritis,2024-01-23,2,66521.99,PhilHealth,Private,Discharged,2024-01-25
+PH-2024-0077,Dante Liwanag,39,Female,Orthopedics,Dr. Allan Flores,Appendicitis,2024-01-24,4,120828.44,Senior Citizen Discount,ICU,Admitted,2024-01-28
+PH-2024-0078,Pilita Tolentino,70,Female,Neurology,Dr. Lorna Ramos,Fracture,2024-01-24,28,17859.86,Cash,Private,Discharged,2024-02-21
+PH-2024-0079,Jaime Victorino,62,Female,Dermatology,Dr. Patricia Villanueva,Migraine,2024-01-24,28,47497.47,HMO,Semi-Private,Discharged,2024-02-21
+PH-2024-0080,Ronaldo Macapagal,87,Male,Dermatology,Dr. Josefina Mendoza,UTI,2024-01-25,2,71000.68,HMO,Private,Discharged,2024-01-27
+PH-2024-0081,Maricel Lim,86,Female,Pediatrics,Dr. Roberto Garcia,Appendicitis,2024-01-25,20,131913.07,Cash,General,Under Observation,2024-02-14
+PH-2024-0082,Ronaldo Dela Cruz,15,Female,Cardiology,Dr. Patricia Villanueva,UTI,2024-01-25,28,19242.28,PhilHealth,General,Discharged,2024-02-22
+PH-2024-0083,Ramon Liwanag,75,Male,OB-GYN,Dr. Hernando Torres,Pneumonia,2024-01-25,5,147753.62,Cash,General,Discharged,2024-01-30
+PH-2024-0084,Cynthia Victorino,28,Female,Emergency,Dr. Allan Flores,Fracture,2024-01-26,20,8710.42,PhilHealth,ICU,Transferred,2024-02-15
+PH-2024-0085,Carla Aquino,24,Female,Cardiology,Dr. Dante Bautista,Migraine,2024-01-26,2,32702.25,Cash,Semi-Private,Admitted,2024-01-28
+PH-2024-0086,Dante Padilla,5,Female,Neurology,Dr. Hernando Torres,Pneumonia,2024-01-26,28,79330.36,HMO,Private,Admitted,2024-02-23
+PH-2024-0087,Emmanuel Tolentino,63,Female,Neurology,Dr. Dante Bautista,Pneumonia,2024-01-27,26,83254.47,HMO,General,Admitted,2024-02-22
+PH-2024-0088,Cynthia Manalaysay,58,Female,General Medicine,Dr. Hernando Torres,Pneumonia,2024-01-27,6,75511.12,PWD Discount,Semi-Private,Discharged,2024-02-02
+PH-2024-0089,Rodrigo Sabio,64,Male,Pediatrics,Dr. Hernando Torres,Fracture,2024-01-27,10,25128.88,Cash,General,Under Observation,2024-02-06
+PH-2024-0090,Liza Ibarra,47,Male,Neurology,Dr. Roberto Garcia,Diabetes,2024-01-28,18,104228.01,Cash,Semi-Private,Discharged,2024-02-15
+PH-2024-0091,Ernesto Ramos,49,Female,Emergency,Dr. Lorna Ramos,Heart Attack,2024-01-28,3,112809.8,PhilHealth,ICU,Transferred,2024-01-31
+PH-2024-0092,Jocelyn Salas,3,Female,Orthopedics,Dr. Carina Cruz,UTI,2024-01-28,20,101207.63,HMO,ICU,Transferred,2024-02-17
+PH-2024-0093,Herminio Ibarra,35,Male,General Medicine,Dr. Maribel Santos,Gastroenteritis,2024-01-29,19,135079.37,PWD Discount,ICU,Discharged,2024-02-17
+PH-2024-0094,Ana Morales,9,Male,Dermatology,Dr. Hernando Torres,Heart Attack,2024-01-29,19,60242.44,Cash,General,Discharged,2024-02-17
+PH-2024-0095,Ramon Salazar,31,Female,Dermatology,Dr. Allan Flores,Stroke,2024-01-29,22,59796.01,PWD Discount,Private,Discharged,2024-02-20
+PH-2024-0096,Marites Morales,62,Male,Neurology,Dr. Efren Reyes,Appendicitis,2024-01-29,24,43811.25,HMO,Semi-Private,Admitted,2024-02-22
+PH-2024-0097,Nestor Villanueva,17,Male,Pediatrics,Dr. Efren Reyes,UTI,2024-01-30,4,120604.88,PhilHealth,ICU,Admitted,2024-02-03
+PH-2024-0098,Charito Salas,19,Female,Dermatology,Dr. Allan Flores,Stroke,2024-01-30,12,21465.86,PWD Discount,General,Discharged,2024-02-11
+PH-2024-0099,Rowena Espiritu,62,Female,Emergency,Dr. Josefina Mendoza,Appendicitis,2024-01-30,27,137731.34,PhilHealth,ICU,Discharged,2024-02-26
+PH-2024-0100,Edwin Soriano,40,Female,Dermatology,Dr. Efren Reyes,Pneumonia,2024-01-31,16,140477.05,PhilHealth,General,Admitted,2024-02-16
+PH-2024-0101,Charito Pascual,3,Female,Cardiology,Dr. Dante Bautista,UTI,2024-01-31,17,80323.61,PhilHealth,General,Admitted,2024-02-17
+PH-2024-0102,Evelyn Salazar,76,Male,Orthopedics,Dr. Patricia Villanueva,Pneumonia,2024-01-31,13,67580.45,HMO,ICU,Discharged,2024-02-13
+PH-2024-0103,Ana Manalaysay,4,Male,Neurology,Dr. Josefina Mendoza,Fracture,2024-02-01,12,67587.15,PhilHealth,ICU,Admitted,2024-02-13
+PH-2024-0104,Carlo Abad,9,Male,OB-GYN,Dr. Roberto Garcia,Pneumonia,2024-02-01,10,122282.88,Senior Citizen Discount,Private,Discharged,2024-02-11
+PH-2024-0105,Sofia Padilla,47,Female,Neurology,Dr. Patricia Villanueva,Heart Attack,2024-02-01,10,142832.9,PWD Discount,ICU,Discharged,2024-02-11
+PH-2024-0106,Eduardo Dimaculangan,27,Female,Cardiology,Dr. Patricia Villanueva,Gastroenteritis,2024-02-01,13,32680.57,Senior Citizen Discount,General,Admitted,2024-02-14
+PH-2024-0107,Victorino Salas,52,Male,Dermatology,Dr. Josefina Mendoza,Diabetes,2024-02-02,4,119237.02,HMO,ICU,Under Observation,2024-02-06
+PH-2024-0108,Bong Abad,65,Male,Neurology,Dr. Josefina Mendoza,Gastroenteritis,2024-02-02,15,124359.65,PWD Discount,General,Discharged,2024-02-17
+PH-2024-0109,Carla Dela Cruz,24,Female,Dermatology,Dr. Maribel Santos,Diabetes,2024-02-02,15,62722.79,PhilHealth,Private,Admitted,2024-02-17
+PH-2024-0110,Jose Manalaysay,42,Female,Pediatrics,Dr. Lorna Ramos,Dengue,2024-02-03,29,64676.93,Cash,Private,Discharged,2024-03-03
+PH-2024-0111,Alfredo Navarro,77,Female,Cardiology,Dr. Josefina Mendoza,UTI,2024-02-03,21,6923.66,Cash,ICU,Discharged,2024-02-24
+PH-2024-0112,Ricardo Reyes,57,Female,OB-GYN,Dr. Hernando Torres,Diabetes,2024-02-03,22,43401.22,HMO,ICU,Discharged,2024-02-25
+PH-2024-0113,Carla Salazar,11,Male,Orthopedics,Dr. Patricia Villanueva,Gastroenteritis,2024-02-04,29,82285.68,PhilHealth,Semi-Private,Discharged,2024-03-04
+PH-2024-0114,Elena Liwanag,75,Male,Pediatrics,Dr. Hernando Torres,Pneumonia,2024-02-04,16,83842.29,HMO,Semi-Private,Admitted,2024-02-20
+PH-2024-0115,Liza Salazar,16,Male,Orthopedics,Dr. Lorna Ramos,Gastroenteritis,2024-02-04,28,107328.37,HMO,Private,Discharged,2024-03-03
+PH-2024-0116,Felix Buenaventura,66,Male,Pediatrics,Dr. Maribel Santos,Appendicitis,2024-02-05,4,119871.2,PhilHealth,Semi-Private,Under Observation,2024-02-09
+PH-2024-0117,Ernesto Salas,80,Male,Orthopedics,Dr. Lorna Ramos,Fracture,2024-02-05,17,56263.21,PWD Discount,Semi-Private,Admitted,2024-02-22
+PH-2024-0118,Bong Victorino,81,Male,Cardiology,Dr. Allan Flores,Migraine,2024-02-05,5,45677.27,Cash,Semi-Private,Discharged,2024-02-10
+PH-2024-0119,Elena Pascual,62,Male,Neurology,Dr. Dante Bautista,Gastroenteritis,2024-02-05,12,34828.66,Senior Citizen Discount,General,Transferred,2024-02-17
+PH-2024-0120,Eduardo Aquino,61,Male,Emergency,Dr. Lorna Ramos,Pneumonia,2024-02-06,9,67716.65,PWD Discount,Private,Under Observation,2024-02-15
+PH-2024-0121,Jose Espiritu,14,Female,General Medicine,Dr. Josefina Mendoza,Migraine,2024-02-06,27,28476.31,HMO,Private,Discharged,2024-03-04
+PH-2024-0122,Ernesto Sabio,58,Male,Pediatrics,Dr. Lorna Ramos,Heart Attack,2024-02-06,27,97566.37,HMO,General,Transferred,2024-03-04
+PH-2024-0123,Ricardo Santos,59,Female,Emergency,Dr. Lorna Ramos,Hypertension,2024-02-07,23,18798.17,PhilHealth,Private,Transferred,2024-03-01
+PH-2024-0124,Felix Navarro,28,Male,Pediatrics,Dr. Josefina Mendoza,Gastroenteritis,2024-02-07,12,99999.89,PhilHealth,ICU,Discharged,2024-02-19
+PH-2024-0125,Carlo Soriano,35,Male,Orthopedics,Dr. Carina Cruz,Appendicitis,2024-02-07,16,17947.09,PWD Discount,General,Admitted,2024-02-23
+PH-2024-0126,Felix Reyes,73,Female,Dermatology,Dr. Patricia Villanueva,Dengue,2024-02-08,24,120112.93,Cash,Private,Admitted,2024-03-03
+PH-2024-0127,Arnel Lim,70,Male,Cardiology,Dr. Allan Flores,Asthma,2024-02-08,14,125201.16,PhilHealth,General,Deceased,2024-02-22
+PH-2024-0128,Ronaldo Evangelista,17,Female,Emergency,Dr. Maribel Santos,UTI,2024-02-08,19,91853.63,PhilHealth,Semi-Private,Transferred,2024-02-27
+PH-2024-0129,Ramon Salazar,3,Female,OB-GYN,Dr. Maribel Santos,Hypertension,2024-02-08,8,143554.29,Senior Citizen Discount,General,Admitted,2024-02-16
+PH-2024-0130,Ricardo Cruz,75,Male,General Medicine,Dr. Roberto Garcia,Stroke,2024-02-09,4,55485.35,HMO,Semi-Private,Under Observation,2024-02-13
+PH-2024-0131,Norma Santos,17,Female,Dermatology,Dr. Josefina Mendoza,Asthma,2024-02-09,13,67748.65,Cash,Private,Discharged,2024-02-22
+PH-2024-0132,Imelda Santos,19,Male,Cardiology,Dr. Hernando Torres,Asthma,2024-02-09,13,35227.91,PWD Discount,Semi-Private,Transferred,2024-02-22
+PH-2024-0133,Sofia Flores,2,Male,Dermatology,Dr. Carina Cruz,UTI,2024-02-10,16,86860.94,Cash,Private,Admitted,2024-02-26
+PH-2024-0134,Imelda Navarro,36,Male,General Medicine,Dr. Lorna Ramos,Appendicitis,2024-02-10,9,66743.5,HMO,General,Discharged,2024-02-19
+PH-2024-0135,Evelyn Evangelista,80,Male,Orthopedics,Dr. Allan Flores,Migraine,2024-02-10,23,145204.64,HMO,General,Under Observation,2024-03-04
+PH-2024-0136,Armando Abad,83,Female,Cardiology,Dr. Carina Cruz,Heart Attack,2024-02-11,7,88507.7,Senior Citizen Discount,Private,Deceased,2024-02-18
+PH-2024-0137,Miguel Mendoza,78,Male,Pediatrics,Dr. Carina Cruz,Fracture,2024-02-11,22,5871.9,PWD Discount,ICU,Discharged,2024-03-04
+PH-2024-0138,Carlo Lacson,81,Female,Cardiology,Dr. Carina Cruz,Dengue,2024-02-11,7,31605.44,HMO,Semi-Private,Discharged,2024-02-18
+PH-2024-0139,Maricel Padilla,27,Female,Orthopedics,Dr. Dante Bautista,Diabetes,2024-02-12,22,102893.82,PWD Discount,Private,Discharged,2024-03-05
+PH-2024-0140,Ricardo Torres,41,Female,Neurology,Dr. Lorna Ramos,Stroke,2024-02-12,13,126432.43,Senior Citizen Discount,Private,Under Observation,2024-02-25
+PH-2024-0141,Cristina Santos,54,Male,Cardiology,Dr. Hernando Torres,Heart Attack,2024-02-12,28,91098.46,Senior Citizen Discount,General,Discharged,2024-03-11
+PH-2024-0142,Edwin Pascual,51,Female,General Medicine,Dr. Dante Bautista,Heart Attack,2024-02-12,8,143150.34,Senior Citizen Discount,General,Discharged,2024-02-20
+PH-2024-0143,Cynthia Castillo,16,Female,Neurology,Dr. Josefina Mendoza,Migraine,2024-02-13,18,126855.12,PWD Discount,ICU,Admitted,2024-03-02
+PH-2024-0144,Jocelyn Garcia,75,Male,Neurology,Dr. Roberto Garcia,Asthma,2024-02-13,11,113136.48,Cash,Semi-Private,Discharged,2024-02-24
+PH-2024-0145,Rowena Mendoza,47,Female,General Medicine,Dr. Efren Reyes,Heart Attack,2024-02-13,16,102641.68,PhilHealth,ICU,Admitted,2024-02-29
+PH-2024-0146,Elena Lacson,10,Male,Orthopedics,Dr. Efren Reyes,UTI,2024-02-14,6,56622.01,PhilHealth,General,Discharged,2024-02-20
+PH-2024-0147,Marites Flores,42,Female,Emergency,Dr. Maribel Santos,Fracture,2024-02-14,5,9119.57,Cash,Private,Admitted,2024-02-19
+PH-2024-0148,Miguel Flores,82,Male,Emergency,Dr. Lorna Ramos,Appendicitis,2024-02-14,21,83671.44,Senior Citizen Discount,Semi-Private,Under Observation,2024-03-06
+PH-2024-0149,Herminio Lacson,75,Female,OB-GYN,Dr. Dante Bautista,Gastroenteritis,2024-02-15,10,103368.79,Senior Citizen Discount,ICU,Discharged,2024-02-25
+PH-2024-0150,Ricardo Dela Cruz,1,Female,Dermatology,Dr. Josefina Mendoza,UTI,2024-02-15,10,129440.36,PhilHealth,Semi-Private,Discharged,2024-02-25
+PH-2024-0151,Cristina Lim,28,Female,Neurology,Dr. Patricia Villanueva,Fracture,2024-02-15,27,90195.89,Cash,Private,Discharged,2024-03-13
+PH-2024-0152,Arnel Lim,53,Male,Neurology,Dr. Dante Bautista,Appendicitis,2024-02-15,1,67567.03,Cash,Private,Discharged,2024-02-16
+PH-2024-0153,Ronaldo Reyes,74,Female,Neurology,Dr. Josefina Mendoza,Pneumonia,2024-02-16,29,18071.35,Senior Citizen Discount,ICU,Transferred,2024-03-16
+PH-2024-0154,Miguel Abad,83,Female,General Medicine,Dr. Lorna Ramos,Hypertension,2024-02-16,23,67401.37,Senior Citizen Discount,Semi-Private,Under Observation,2024-03-10
+PH-2024-0155,Bong Macaraeg,36,Male,Neurology,Dr. Lorna Ramos,Gastroenteritis,2024-02-16,3,143930.11,HMO,Semi-Private,Discharged,2024-02-19
+PH-2024-0156,Alfredo Aquino,49,Female,Neurology,Dr. Dante Bautista,Pneumonia,2024-02-17,13,87150.2,PWD Discount,ICU,Admitted,2024-03-01
+PH-2024-0157,Ana Ibarra,47,Male,Pediatrics,Dr. Roberto Garcia,Migraine,2024-02-17,7,113433.84,HMO,Private,Discharged,2024-02-24
+PH-2024-0158,Cynthia Castillo,51,Male,OB-GYN,Dr. Roberto Garcia,Dengue,2024-02-17,9,139144.98,PWD Discount,Semi-Private,Discharged,2024-02-26
+PH-2024-0159,Cynthia Ramos,57,Female,Pediatrics,Dr. Allan Flores,Asthma,2024-02-18,3,39235.95,Cash,Private,Under Observation,2024-02-21
+PH-2024-0160,Dalisay Lacson,68,Female,General Medicine,Dr. Hernando Torres,Fracture,2024-02-18,28,42545.79,HMO,Private,Discharged,2024-03-17
+PH-2024-0161,Miguel Morales,25,Male,Orthopedics,Dr. Carina Cruz,Migraine,2024-02-18,11,112802.7,Cash,ICU,Deceased,2024-02-29
+PH-2024-0162,Dante Tolentino,84,Male,Dermatology,Dr. Lorna Ramos,Fracture,2024-02-19,15,9309.43,Cash,ICU,Discharged,2024-03-05
+PH-2024-0163,Ramon Bautista,5,Female,Emergency,Dr. Josefina Mendoza,Migraine,2024-02-19,21,51425.48,HMO,Semi-Private,Under Observation,2024-03-11
+PH-2024-0164,Juan Abad,71,Female,Pediatrics,Dr. Maribel Santos,Migraine,2024-02-19,18,119529.75,PWD Discount,ICU,Discharged,2024-03-08
+PH-2024-0165,Rosa Cruz,73,Female,Orthopedics,Dr. Patricia Villanueva,Migraine,2024-02-19,7,122336.28,PhilHealth,General,Admitted,2024-02-26
+PH-2024-0166,Maricel Delos Reyes,36,Female,OB-GYN,Dr. Efren Reyes,Pneumonia,2024-02-20,11,30859.59,PhilHealth,General,Discharged,2024-03-02
+PH-2024-0167,Carlo Cruz,18,Male,Orthopedics,Dr. Dante Bautista,Migraine,2024-02-20,18,4823.34,PhilHealth,General,Discharged,2024-03-09
+PH-2024-0168,Rudy Villanueva,54,Female,Neurology,Dr. Roberto Garcia,Diabetes,2024-02-20,6,142174.61,HMO,Private,Discharged,2024-02-26
+PH-2024-0169,Juan Delos Reyes,37,Male,Dermatology,Dr. Efren Reyes,Fracture,2024-02-21,16,76926.46,HMO,Semi-Private,Discharged,2024-03-08
+PH-2024-0170,Cristina Salas,14,Female,OB-GYN,Dr. Patricia Villanueva,Heart Attack,2024-02-21,18,76796.14,PhilHealth,General,Under Observation,2024-03-10
+PH-2024-0171,Liza Salazar,86,Female,Orthopedics,Dr. Patricia Villanueva,Hypertension,2024-02-21,23,100314.8,PWD Discount,ICU,Transferred,2024-03-15
+PH-2024-0172,Miguel Aguilar,40,Female,Orthopedics,Dr. Carina Cruz,UTI,2024-02-22,13,115852.24,Cash,ICU,Discharged,2024-03-06
+PH-2024-0173,Felix Cruz,85,Female,OB-GYN,Dr. Allan Flores,Hypertension,2024-02-22,10,55309.64,Cash,Private,Under Observation,2024-03-03
+PH-2024-0174,Ramon Lacson,43,Female,Pediatrics,Dr. Patricia Villanueva,Diabetes,2024-02-22,9,81631.8,HMO,Semi-Private,Under Observation,2024-03-02
+PH-2024-0175,Victorino Manalaysay,67,Female,Emergency,Dr. Allan Flores,UTI,2024-02-22,29,116854.61,Cash,ICU,Admitted,2024-03-22
+PH-2024-0176,Herminio Villanueva,53,Male,Emergency,Dr. Carina Cruz,Migraine,2024-02-23,23,58184.66,PWD Discount,Semi-Private,Discharged,2024-03-17
+PH-2024-0177,Jaime Ibarra,8,Female,Pediatrics,Dr. Allan Flores,Stroke,2024-02-23,16,85093.08,Senior Citizen Discount,ICU,Admitted,2024-03-10
+PH-2024-0178,Juan Manalaysay,43,Female,Neurology,Dr. Carina Cruz,Appendicitis,2024-02-23,6,53685.76,HMO,Semi-Private,Discharged,2024-02-29
+PH-2024-0179,Cristina Garcia,27,Male,Dermatology,Dr. Hernando Torres,Fracture,2024-02-24,10,139511.56,PhilHealth,Private,Discharged,2024-03-05
+PH-2024-0180,Jocelyn Padilla,33,Male,Neurology,Dr. Patricia Villanueva,Appendicitis,2024-02-24,24,11652.33,Cash,Semi-Private,Discharged,2024-03-19
+PH-2024-0181,Nestor Liwanag,62,Male,Cardiology,Dr. Patricia Villanueva,Dengue,2024-02-24,22,109920.14,Cash,Private,Transferred,2024-03-17
+PH-2024-0182,Rodrigo Espiritu,56,Male,Emergency,Dr. Carina Cruz,Stroke,2024-02-25,5,78662.3,Cash,General,Discharged,2024-03-01
+PH-2024-0183,Sofia Buenaventura,60,Male,Neurology,Dr. Patricia Villanueva,Migraine,2024-02-25,28,97127.17,Cash,Semi-Private,Discharged,2024-03-24
+PH-2024-0184,Elena Torres,52,Female,Pediatrics,Dr. Roberto Garcia,Pneumonia,2024-02-25,13,36191.36,HMO,Private,Discharged,2024-03-09
+PH-2024-0185,Renato Victorino,45,Male,Dermatology,Dr. Allan Flores,Diabetes,2024-02-26,10,141626.77,Cash,Semi-Private,Deceased,2024-03-07
+PH-2024-0186,Victorino Magno,78,Male,Neurology,Dr. Efren Reyes,Heart Attack,2024-02-26,12,73611.29,Cash,Private,Discharged,2024-03-09
+PH-2024-0187,Analisa Mendoza,87,Female,Neurology,Dr. Dante Bautista,UTI,2024-02-26,7,106635.67,PWD Discount,Private,Admitted,2024-03-04
+PH-2024-0188,Cynthia Cruz,45,Male,General Medicine,Dr. Carina Cruz,Diabetes,2024-02-26,25,17619.9,HMO,ICU,Discharged,2024-03-22
+PH-2024-0189,Carlo Buenaventura,17,Female,Dermatology,Dr. Allan Flores,Stroke,2024-02-27,2,46773.29,Senior Citizen Discount,General,Under Observation,2024-02-29
+PH-2024-0190,Bong Delos Reyes,4,Female,OB-GYN,Dr. Maribel Santos,Appendicitis,2024-02-27,22,134551.21,PhilHealth,General,Discharged,2024-03-20
+PH-2024-0191,Rowena Soriano,32,Female,Pediatrics,Dr. Josefina Mendoza,Stroke,2024-02-27,22,7156.05,Senior Citizen Discount,Semi-Private,Discharged,2024-03-20
+PH-2024-0192,Dalisay Tolentino,37,Male,Neurology,Dr. Efren Reyes,Fracture,2024-02-28,12,55881.37,Cash,ICU,Transferred,2024-03-11
+PH-2024-0193,Jose Aquino,35,Male,Dermatology,Dr. Patricia Villanueva,Migraine,2024-02-28,29,33462.57,PhilHealth,Private,Transferred,2024-03-28
+PH-2024-0194,Cristina Torres,32,Female,Dermatology,Dr. Maribel Santos,Dengue,2024-02-28,25,52511.03,PhilHealth,ICU,Admitted,2024-03-24
+PH-2024-0195,Nestor Victorino,61,Female,Emergency,Dr. Carina Cruz,Fracture,2024-02-29,20,94042.11,PhilHealth,Semi-Private,Admitted,2024-03-20
+PH-2024-0196,Rosa Soriano,71,Male,Emergency,Dr. Lorna Ramos,Dengue,2024-02-29,24,128176.21,Senior Citizen Discount,Semi-Private,Discharged,2024-03-24
+PH-2024-0197,Jaime Victorino,34,Male,Cardiology,Dr. Maribel Santos,Stroke,2024-02-29,24,81440.44,Senior Citizen Discount,ICU,Discharged,2024-03-24
+PH-2024-0198,Bong Ocampo,58,Male,Cardiology,Dr. Dante Bautista,Dengue,2024-02-29,26,134729.39,PhilHealth,General,Admitted,2024-03-26
+PH-2024-0199,Rudy Ibarra,5,Female,Orthopedics,Dr. Lorna Ramos,Pneumonia,2024-03-01,13,106037.19,Cash,Semi-Private,Discharged,2024-03-14
+PH-2024-0200,Renato Ocampo,18,Male,Neurology,Dr. Allan Flores,Stroke,2024-03-01,13,139038.72,Senior Citizen Discount,General,Discharged,2024-03-14
+PH-2024-0201,Ernesto Manalaysay,63,Female,Dermatology,Dr. Allan Flores,Asthma,2024-03-01,14,28319.7,PhilHealth,Private,Under Observation,2024-03-15
+PH-2024-0202,Norma Villanueva,38,Male,Cardiology,Dr. Patricia Villanueva,Heart Attack,2024-03-02,5,129906.43,PhilHealth,Private,Discharged,2024-03-07
+PH-2024-0203,Liza Garcia,47,Female,General Medicine,Dr. Hernando Torres,Dengue,2024-03-02,8,112409.48,PhilHealth,ICU,Under Observation,2024-03-10
+PH-2024-0204,Maricel Cruz,86,Male,Neurology,Dr. Roberto Garcia,Migraine,2024-03-02,22,139927.89,PhilHealth,ICU,Discharged,2024-03-24
+PH-2024-0205,Maria Lacson,82,Male,Pediatrics,Dr. Patricia Villanueva,Migraine,2024-03-03,27,10719.2,PhilHealth,Semi-Private,Transferred,2024-03-30
+PH-2024-0206,Norma Macapagal,15,Female,Pediatrics,Dr. Dante Bautista,UTI,2024-03-03,10,18709.1,Senior Citizen Discount,ICU,Discharged,2024-03-13
+PH-2024-0207,Armando Abad,4,Male,Pediatrics,Dr. Hernando Torres,Appendicitis,2024-03-03,7,5894.51,Cash,ICU,Discharged,2024-03-10
+PH-2024-0208,Renato Torres,13,Male,Dermatology,Dr. Dante Bautista,Pneumonia,2024-03-04,16,5340.94,PWD Discount,Private,Discharged,2024-03-20
+PH-2024-0209,Felix Cruz,63,Female,Orthopedics,Dr. Maribel Santos,Gastroenteritis,2024-03-04,12,39775.26,HMO,Semi-Private,Discharged,2024-03-16
+PH-2024-0210,Natividad Torres,7,Female,Neurology,Dr. Efren Reyes,Appendicitis,2024-03-04,28,86771.33,HMO,Semi-Private,Admitted,2024-04-01
+PH-2024-0211,Dante Salas,4,Female,Orthopedics,Dr. Maribel Santos,Hypertension,2024-03-04,19,63470.68,Senior Citizen Discount,General,Discharged,2024-03-23
+PH-2024-0212,Ricardo Soriano,28,Male,Dermatology,Dr. Efren Reyes,Migraine,2024-03-05,29,23976.69,PhilHealth,General,Discharged,2024-04-03
+PH-2024-0213,Ana Mendoza,15,Female,General Medicine,Dr. Josefina Mendoza,UTI,2024-03-05,17,113833.94,Cash,ICU,Admitted,2024-03-22
+PH-2024-0214,Elena Aguilar,6,Male,Neurology,Dr. Roberto Garcia,Migraine,2024-03-05,6,25210.79,Cash,Semi-Private,Deceased,2024-03-11
+PH-2024-0215,Ronaldo Padilla,34,Male,Orthopedics,Dr. Maribel Santos,Diabetes,2024-03-06,4,146106.04,HMO,ICU,Discharged,2024-03-10
+PH-2024-0216,Luz Ramos,16,Female,General Medicine,Dr. Lorna Ramos,Pneumonia,2024-03-06,14,49152.38,PWD Discount,ICU,Discharged,2024-03-20
+PH-2024-0217,Herminio Salas,49,Female,Dermatology,Dr. Carina Cruz,Asthma,2024-03-06,1,11872.09,HMO,General,Discharged,2024-03-07
+PH-2024-0218,Arnel Flores,26,Female,General Medicine,Dr. Carina Cruz,Pneumonia,2024-03-07,22,30141.74,PWD Discount,Private,Discharged,2024-03-29
+PH-2024-0219,Dante Torres,19,Male,OB-GYN,Dr. Hernando Torres,Dengue,2024-03-07,24,9284.33,Cash,ICU,Discharged,2024-03-31
+PH-2024-0220,Dalisay Delos Reyes,4,Male,Dermatology,Dr. Roberto Garcia,Fracture,2024-03-07,2,37487.29,PhilHealth,Semi-Private,Under Observation,2024-03-09
+PH-2024-0221,Bong Ocampo,74,Female,Neurology,Dr. Hernando Torres,Appendicitis,2024-03-07,14,100111.17,Senior Citizen Discount,General,Discharged,2024-03-21
+PH-2024-0222,Bong Macapagal,83,Female,Neurology,Dr. Allan Flores,Gastroenteritis,2024-03-08,9,56730.8,PhilHealth,Private,Discharged,2024-03-17
+PH-2024-0223,Rudy Salazar,65,Female,Cardiology,Dr. Dante Bautista,UTI,2024-03-08,21,6397.22,HMO,Private,Discharged,2024-03-29
+PH-2024-0224,Liza Buenaventura,10,Male,OB-GYN,Dr. Maribel Santos,Fracture,2024-03-08,28,52800.67,PhilHealth,Private,Discharged,2024-04-05
+PH-2024-0225,Cynthia Pascual,61,Female,General Medicine,Dr. Maribel Santos,UTI,2024-03-09,15,53766.82,HMO,ICU,Discharged,2024-03-24
+PH-2024-0226,Teresita Pascual,8,Female,Neurology,Dr. Dante Bautista,Dengue,2024-03-09,14,43385.89,Cash,General,Discharged,2024-03-23
+PH-2024-0227,Carla Garcia,5,Male,OB-GYN,Dr. Roberto Garcia,UTI,2024-03-09,10,110923.87,PWD Discount,Private,Transferred,2024-03-19
+PH-2024-0228,Natividad Navarro,78,Male,Pediatrics,Dr. Allan Flores,Diabetes,2024-03-10,11,24547.17,PhilHealth,Private,Discharged,2024-03-21
+PH-2024-0229,Dionisio Salazar,59,Female,General Medicine,Dr. Efren Reyes,Fracture,2024-03-10,1,83440.16,PhilHealth,Private,Discharged,2024-03-11
+PH-2024-0230,Emmanuel Buenaventura,41,Female,Cardiology,Dr. Josefina Mendoza,Migraine,2024-03-10,3,8796.17,PhilHealth,Semi-Private,Discharged,2024-03-13
+PH-2024-0231,Sofia Reyes,77,Female,General Medicine,Dr. Lorna Ramos,Pneumonia,2024-03-11,17,71049.84,Senior Citizen Discount,ICU,Under Observation,2024-03-28
+PH-2024-0232,Jaime Espiritu,73,Female,Pediatrics,Dr. Efren Reyes,Gastroenteritis,2024-03-11,24,115272.64,PhilHealth,ICU,Discharged,2024-04-04
+PH-2024-0233,Imelda Mendoza,23,Male,Emergency,Dr. Maribel Santos,Pneumonia,2024-03-11,7,52729.52,HMO,ICU,Admitted,2024-03-18
+PH-2024-0234,Emmanuel Ibarra,71,Male,Cardiology,Dr. Patricia Villanueva,Gastroenteritis,2024-03-11,19,19260.74,PWD Discount,Private,Admitted,2024-03-30
+PH-2024-0235,Luz Dimaculangan,13,Female,Cardiology,Dr. Allan Flores,Dengue,2024-03-12,10,84565.5,PhilHealth,Semi-Private,Discharged,2024-03-22
+PH-2024-0236,Natividad Bautista,60,Male,Cardiology,Dr. Roberto Garcia,Migraine,2024-03-12,10,144971.86,PWD Discount,Private,Transferred,2024-03-22
+PH-2024-0237,Natividad Padilla,4,Female,Cardiology,Dr. Josefina Mendoza,Hypertension,2024-03-12,14,107787.13,PhilHealth,General,Admitted,2024-03-26
+PH-2024-0238,Analisa Dizon,23,Male,Orthopedics,Dr. Hernando Torres,UTI,2024-03-13,22,71637.81,Senior Citizen Discount,Private,Discharged,2024-04-04
+PH-2024-0239,Rosa Lacson,81,Male,OB-GYN,Dr. Allan Flores,Dengue,2024-03-13,12,89149.64,HMO,Private,Discharged,2024-03-25
+PH-2024-0240,Imelda Lim,15,Male,Cardiology,Dr. Hernando Torres,Diabetes,2024-03-13,2,54505.5,Senior Citizen Discount,Private,Discharged,2024-03-15
+PH-2024-0241,Imelda Lim,55,Female,Emergency,Dr. Lorna Ramos,Asthma,2024-03-14,15,61240.85,Cash,Semi-Private,Discharged,2024-03-29
+PH-2024-0242,Pilita Delos Reyes,18,Male,Pediatrics,Dr. Carina Cruz,Stroke,2024-03-14,17,122900.83,Cash,General,Transferred,2024-03-31
+PH-2024-0243,Bong Reyes,33,Male,Pediatrics,Dr. Josefina Mendoza,Gastroenteritis,2024-03-14,17,130971.02,PWD Discount,General,Discharged,2024-03-31
+PH-2024-0244,Felix Victorino,31,Female,Pediatrics,Dr. Josefina Mendoza,Heart Attack,2024-03-14,26,81618.9,PWD Discount,Semi-Private,Transferred,2024-04-09
+PH-2024-0245,Rudy Tolentino,1,Male,Emergency,Dr. Carina Cruz,Gastroenteritis,2024-03-15,18,112105.26,HMO,Semi-Private,Discharged,2024-04-02
+PH-2024-0246,Ana Victorino,64,Female,General Medicine,Dr. Maribel Santos,Stroke,2024-03-15,15,124171.56,PWD Discount,Private,Admitted,2024-03-30
+PH-2024-0247,Cristina Liwanag,60,Male,General Medicine,Dr. Carina Cruz,Stroke,2024-03-15,2,91997.07,PWD Discount,Semi-Private,Discharged,2024-03-17
+PH-2024-0248,Rudy Santos,24,Female,Pediatrics,Dr. Lorna Ramos,UTI,2024-03-16,22,136650.42,PWD Discount,ICU,Transferred,2024-04-07
+PH-2024-0249,Ronaldo Delos Reyes,81,Female,Pediatrics,Dr. Efren Reyes,Pneumonia,2024-03-16,20,89343.06,Cash,Private,Discharged,2024-04-05
+PH-2024-0250,Teresita Ocampo,51,Male,Pediatrics,Dr. Dante Bautista,Diabetes,2024-03-16,19,82126.2,HMO,Private,Admitted,2024-04-04
+PH-2024-0251,Renato Sabio,59,Male,Pediatrics,Dr. Efren Reyes,Migraine,2024-03-17,1,109682.61,HMO,Private,Admitted,2024-03-18
+PH-2024-0252,Rowena Garcia,70,Male,Pediatrics,Dr. Maribel Santos,Stroke,2024-03-17,14,93240.38,Senior Citizen Discount,Private,Discharged,2024-03-31
+PH-2024-0253,Remedios Morales,72,Male,Cardiology,Dr. Hernando Torres,Diabetes,2024-03-17,27,132843.47,Cash,ICU,Transferred,2024-04-13
+PH-2024-0254,Natividad Victorino,26,Female,Pediatrics,Dr. Roberto Garcia,Diabetes,2024-03-18,11,117497.32,PhilHealth,General,Discharged,2024-03-29
+PH-2024-0255,Ronaldo Reyes,62,Female,Neurology,Dr. Lorna Ramos,Fracture,2024-03-18,21,81733.98,PWD Discount,ICU,Discharged,2024-04-08
+PH-2024-0256,Evelyn Reyes,12,Female,Cardiology,Dr. Patricia Villanueva,Hypertension,2024-03-18,27,105395.86,Cash,Semi-Private,Discharged,2024-04-14
+PH-2024-0257,Jocelyn Reyes,21,Female,Orthopedics,Dr. Josefina Mendoza,Pneumonia,2024-03-18,28,132483.2,Senior Citizen Discount,Semi-Private,Deceased,2024-04-15
+PH-2024-0258,Armando Macapagal,15,Male,Dermatology,Dr. Maribel Santos,Migraine,2024-03-19,29,65609.79,PhilHealth,Private,Discharged,2024-04-17
+PH-2024-0259,Marites Villanueva,48,Male,Orthopedics,Dr. Josefina Mendoza,Appendicitis,2024-03-19,9,52792.64,Senior Citizen Discount,ICU,Discharged,2024-03-28
+PH-2024-0260,Imelda Dizon,28,Female,Orthopedics,Dr. Lorna Ramos,Gastroenteritis,2024-03-19,24,124780.5,Cash,ICU,Discharged,2024-04-12
+PH-2024-0261,Ana Bautista,81,Female,General Medicine,Dr. Roberto Garcia,Migraine,2024-03-20,2,18020.82,PhilHealth,ICU,Transferred,2024-03-22
+PH-2024-0262,Natividad Aguilar,47,Male,OB-GYN,Dr. Patricia Villanueva,Appendicitis,2024-03-20,5,79733.62,Senior Citizen Discount,ICU,Discharged,2024-03-25
+PH-2024-0263,Victorino Reyes,24,Male,Neurology,Dr. Patricia Villanueva,Diabetes,2024-03-20,26,11742.1,Cash,Private,Deceased,2024-04-15
+PH-2024-0264,Herminio Aguilar,75,Male,Cardiology,Dr. Lorna Ramos,UTI,2024-03-21,13,106252.76,Senior Citizen Discount,Private,Under Observation,2024-04-03
+PH-2024-0265,Alfredo Tolentino,24,Female,Orthopedics,Dr. Efren Reyes,Diabetes,2024-03-21,20,137170.01,PhilHealth,Private,Under Observation,2024-04-10
+PH-2024-0266,Alfredo Ocampo,3,Male,Emergency,Dr. Hernando Torres,Stroke,2024-03-21,23,142626.43,PhilHealth,General,Admitted,2024-04-13
+PH-2024-0267,Jaime Soriano,25,Female,Emergency,Dr. Efren Reyes,Stroke,2024-03-21,11,58232.33,PhilHealth,General,Discharged,2024-04-01
+PH-2024-0268,Ana Dimaculangan,85,Female,General Medicine,Dr. Lorna Ramos,Dengue,2024-03-22,29,126960.32,Cash,General,Admitted,2024-04-20
+PH-2024-0269,Natividad Victorino,10,Male,Orthopedics,Dr. Maribel Santos,Hypertension,2024-03-22,8,98161.18,PWD Discount,General,Under Observation,2024-03-30
+PH-2024-0270,Edwin Morales,74,Female,General Medicine,Dr. Maribel Santos,Gastroenteritis,2024-03-22,18,37091.8,HMO,ICU,Discharged,2024-04-09
+PH-2024-0271,Miguel Macaraeg,77,Female,Dermatology,Dr. Carina Cruz,Asthma,2024-03-23,16,13035.26,Cash,Private,Discharged,2024-04-08
+PH-2024-0272,Pilita Delos Reyes,25,Female,Dermatology,Dr. Maribel Santos,Pneumonia,2024-03-23,1,90084.21,PhilHealth,Semi-Private,Discharged,2024-03-24
+PH-2024-0273,Alfredo Evangelista,65,Female,Orthopedics,Dr. Lorna Ramos,Migraine,2024-03-23,19,54389.36,HMO,General,Discharged,2024-04-11
+PH-2024-0274,Bong Padilla,3,Male,Neurology,Dr. Patricia Villanueva,Gastroenteritis,2024-03-24,8,130172.39,Senior Citizen Discount,Private,Under Observation,2024-04-01
+PH-2024-0275,Armando Dela Cruz,75,Male,Cardiology,Dr. Josefina Mendoza,Migraine,2024-03-24,13,138447.02,PhilHealth,ICU,Discharged,2024-04-06
+PH-2024-0276,Teresita Flores,70,Male,Neurology,Dr. Allan Flores,Stroke,2024-03-24,17,85925.31,PWD Discount,ICU,Discharged,2024-04-10
+PH-2024-0277,Carlo Bautista,82,Male,Cardiology,Dr. Josefina Mendoza,Fracture,2024-03-25,1,92441.73,PWD Discount,General,Admitted,2024-03-26
+PH-2024-0278,Liza Morales,15,Male,Dermatology,Dr. Hernando Torres,Fracture,2024-03-25,13,23528.82,Cash,Private,Admitted,2024-04-07
+PH-2024-0279,Jose Liwanag,3,Female,Pediatrics,Dr. Allan Flores,Appendicitis,2024-03-25,10,52892.2,PhilHealth,Semi-Private,Under Observation,2024-04-04
+PH-2024-0280,Carlo Mendoza,48,Male,Dermatology,Dr. Allan Flores,Heart Attack,2024-03-25,15,120639.34,PWD Discount,Private,Admitted,2024-04-09
+PH-2024-0281,Dante Tolentino,69,Female,Dermatology,Dr. Carina Cruz,Pneumonia,2024-03-26,25,76077.51,PWD Discount,General,Under Observation,2024-04-20
+PH-2024-0282,Ramon Mendoza,25,Female,Cardiology,Dr. Patricia Villanueva,Fracture,2024-03-26,3,49799.08,HMO,ICU,Discharged,2024-03-29
+PH-2024-0283,Alfredo Salazar,80,Male,Pediatrics,Dr. Allan Flores,Diabetes,2024-03-26,17,80813.52,Cash,ICU,Discharged,2024-04-12
+PH-2024-0284,Juan Dimaculangan,16,Female,Dermatology,Dr. Hernando Torres,Appendicitis,2024-03-27,12,76794.49,HMO,Semi-Private,Discharged,2024-04-08
+PH-2024-0285,Nestor Pascual,59,Male,Dermatology,Dr. Roberto Garcia,Dengue,2024-03-27,6,71254.79,Cash,ICU,Discharged,2024-04-02
+PH-2024-0286,Jose Sabio,55,Male,Orthopedics,Dr. Efren Reyes,Migraine,2024-03-27,22,71410.03,Cash,ICU,Discharged,2024-04-18
+PH-2024-0287,Maricel Torres,44,Female,Emergency,Dr. Roberto Garcia,UTI,2024-03-28,17,84192.36,Cash,Private,Discharged,2024-04-14
+PH-2024-0288,Pilita Salas,32,Male,OB-GYN,Dr. Lorna Ramos,Hypertension,2024-03-28,10,140113.51,Cash,ICU,Under Observation,2024-04-07
+PH-2024-0289,Natividad Dela Cruz,5,Female,Orthopedics,Dr. Roberto Garcia,Diabetes,2024-03-28,12,130093.19,Cash,ICU,Admitted,2024-04-09
+PH-2024-0290,Ana Abad,60,Male,OB-GYN,Dr. Carina Cruz,Migraine,2024-03-28,11,82107.94,Senior Citizen Discount,Private,Discharged,2024-04-08
+PH-2024-0291,Cristina Aquino,51,Female,Pediatrics,Dr. Hernando Torres,Asthma,2024-03-29,1,11151.52,Cash,General,Admitted,2024-03-30
+PH-2024-0292,Rudy Evangelista,35,Male,Pediatrics,Dr. Dante Bautista,Diabetes,2024-03-29,9,129729.72,PWD Discount,Private,Admitted,2024-04-07
+PH-2024-0293,Evelyn Reyes,25,Female,OB-GYN,Dr. Efren Reyes,Pneumonia,2024-03-29,5,96393.39,Cash,ICU,Discharged,2024-04-03
+PH-2024-0294,Luz Delos Reyes,48,Male,OB-GYN,Dr. Josefina Mendoza,UTI,2024-03-30,6,22501.68,PhilHealth,General,Admitted,2024-04-05
+PH-2024-0295,Rodrigo Soriano,65,Female,Dermatology,Dr. Dante Bautista,Gastroenteritis,2024-03-30,29,130497.52,PWD Discount,General,Discharged,2024-04-28
+PH-2024-0296,Armando Manalaysay,78,Male,Cardiology,Dr. Efren Reyes,Gastroenteritis,2024-03-30,12,79495.67,PWD Discount,ICU,Admitted,2024-04-11
+PH-2024-0297,Marites Macaraeg,36,Female,OB-GYN,Dr. Roberto Garcia,Pneumonia,2024-03-31,18,37845.28,PhilHealth,Semi-Private,Transferred,2024-04-18
+PH-2024-0298,Eduardo Navarro,31,Male,Cardiology,Dr. Efren Reyes,Asthma,2024-03-31,15,119530.76,Cash,Semi-Private,Discharged,2024-04-15
+PH-2024-0299,Maria Dela Cruz,36,Female,General Medicine,Dr. Josefina Mendoza,Asthma,2024-03-31,11,43604.85,HMO,Semi-Private,Admitted,2024-04-11
+PH-2024-0300,Rudy Reyes,72,Female,Neurology,Dr. Hernando Torres,Dengue,2024-04-01,21,123875.84,PhilHealth,Semi-Private,Deceased,2024-04-22
+PH-2024-0301,Dionisio Villanueva,38,Male,General Medicine,Dr. Allan Flores,Fracture,2024-04-01,17,93157.39,HMO,Semi-Private,Under Observation,2024-04-18
+PH-2024-0302,Nestor Liwanag,7,Female,Orthopedics,Dr. Efren Reyes,Pneumonia,2024-04-01,8,51783.72,PhilHealth,General,Discharged,2024-04-09
+PH-2024-0303,Rodrigo Ocampo,54,Female,Emergency,Dr. Allan Flores,Stroke,2024-04-01,29,49381.88,HMO,Private,Discharged,2024-04-30
+PH-2024-0304,Cristina Victorino,35,Female,Cardiology,Dr. Hernando Torres,Asthma,2024-04-02,16,43335.85,HMO,Semi-Private,Discharged,2024-04-18
+PH-2024-0305,Carlo Ocampo,76,Male,Cardiology,Dr. Maribel Santos,Pneumonia,2024-04-02,27,26600.1,HMO,General,Admitted,2024-04-29
+PH-2024-0306,Rosa Santos,31,Female,OB-GYN,Dr. Allan Flores,Heart Attack,2024-04-02,19,39477.13,Senior Citizen Discount,Private,Transferred,2024-04-21
+PH-2024-0307,Gina Delos Reyes,12,Female,Neurology,Dr. Dante Bautista,Asthma,2024-04-03,17,55382.11,PhilHealth,Semi-Private,Discharged,2024-04-20
+PH-2024-0308,Norma Santos,43,Female,OB-GYN,Dr. Roberto Garcia,Appendicitis,2024-04-03,15,44567.18,HMO,ICU,Admitted,2024-04-18
+PH-2024-0309,Maria Salazar,74,Male,Dermatology,Dr. Maribel Santos,Heart Attack,2024-04-03,16,64934.15,HMO,Private,Discharged,2024-04-19
+PH-2024-0310,Ramon Lacson,47,Male,Pediatrics,Dr. Dante Bautista,Migraine,2024-04-04,14,52279.04,PWD Discount,General,Transferred,2024-04-18
+PH-2024-0311,Natividad Sabio,46,Female,Orthopedics,Dr. Dante Bautista,Diabetes,2024-04-04,20,123589.28,HMO,Private,Admitted,2024-04-24
+PH-2024-0312,Ramon Dizon,8,Male,Neurology,Dr. Roberto Garcia,Diabetes,2024-04-04,10,82186.1,Senior Citizen Discount,General,Discharged,2024-04-14
+PH-2024-0313,Dionisio Pascual,68,Male,Neurology,Dr. Maribel Santos,Appendicitis,2024-04-04,14,29500.53,Cash,ICU,Discharged,2024-04-18
+PH-2024-0314,Armando Espiritu,53,Male,Orthopedics,Dr. Hernando Torres,Stroke,2024-04-05,25,83917.57,Senior Citizen Discount,Semi-Private,Admitted,2024-04-30
+PH-2024-0315,Victorino Torres,29,Female,Neurology,Dr. Hernando Torres,Fracture,2024-04-05,4,41218.9,Cash,Private,Admitted,2024-04-09
+PH-2024-0316,Alfredo Salas,65,Male,General Medicine,Dr. Dante Bautista,Dengue,2024-04-05,8,109050.46,Cash,Private,Discharged,2024-04-13
+PH-2024-0317,Carlo Morales,49,Male,Neurology,Dr. Josefina Mendoza,Diabetes,2024-04-06,18,69332.32,HMO,ICU,Admitted,2024-04-24
+PH-2024-0318,Ana Dizon,27,Female,OB-GYN,Dr. Dante Bautista,Fracture,2024-04-06,11,140050.65,PhilHealth,Semi-Private,Under Observation,2024-04-17
+PH-2024-0319,Remedios Bautista,83,Female,Neurology,Dr. Allan Flores,Heart Attack,2024-04-06,1,17149.7,PhilHealth,ICU,Under Observation,2024-04-07
+PH-2024-0320,Liza Salas,59,Female,Cardiology,Dr. Maribel Santos,Migraine,2024-04-07,2,28483.52,Cash,Private,Discharged,2024-04-09
+PH-2024-0321,Rodrigo Macapagal,55,Female,Cardiology,Dr. Efren Reyes,Migraine,2024-04-07,12,107473.21,Senior Citizen Discount,ICU,Deceased,2024-04-19
+PH-2024-0322,Miguel Cruz,75,Male,Pediatrics,Dr. Carina Cruz,Migraine,2024-04-07,28,37635.26,Senior Citizen Discount,Semi-Private,Discharged,2024-05-05
+PH-2024-0323,Imelda Dimaculangan,22,Male,General Medicine,Dr. Dante Bautista,Appendicitis,2024-04-08,5,12158.31,Cash,ICU,Admitted,2024-04-13
+PH-2024-0324,Carla Pascual,53,Female,Neurology,Dr. Roberto Garcia,Hypertension,2024-04-08,7,83377.62,PhilHealth,Private,Admitted,2024-04-15
+PH-2024-0325,Maricel Macaraeg,5,Female,Orthopedics,Dr. Roberto Garcia,Stroke,2024-04-08,28,135103.55,Senior Citizen Discount,ICU,Discharged,2024-05-06
+PH-2024-0326,Sofia Tolentino,20,Male,Orthopedics,Dr. Patricia Villanueva,Stroke,2024-04-08,18,70614.49,HMO,ICU,Discharged,2024-04-26
+PH-2024-0327,Teresita Pascual,43,Male,Neurology,Dr. Carina Cruz,Asthma,2024-04-09,15,77598.21,Cash,Private,Deceased,2024-04-24
+PH-2024-0328,Renato Aguilar,70,Male,Dermatology,Dr. Maribel Santos,Asthma,2024-04-09,13,5114.9,PhilHealth,General,Under Observation,2024-04-22
+PH-2024-0329,Ana Manalaysay,36,Female,Pediatrics,Dr. Efren Reyes,Asthma,2024-04-09,12,118472.07,Senior Citizen Discount,Private,Discharged,2024-04-21
+PH-2024-0330,Rudy Navarro,53,Male,Pediatrics,Dr. Maribel Santos,Dengue,2024-04-10,13,147258.81,HMO,ICU,Discharged,2024-04-23
+PH-2024-0331,Ernesto Soriano,31,Male,Dermatology,Dr. Patricia Villanueva,Heart Attack,2024-04-10,17,10406.15,PhilHealth,ICU,Transferred,2024-04-27
+PH-2024-0332,Nestor Torres,85,Male,Neurology,Dr. Patricia Villanueva,Diabetes,2024-04-10,18,31364.97,Cash,Private,Discharged,2024-04-28
+PH-2024-0333,Felix Victorino,45,Female,General Medicine,Dr. Dante Bautista,Dengue,2024-04-11,27,30899.85,PhilHealth,ICU,Discharged,2024-05-08
+PH-2024-0334,Teresita Dimaculangan,36,Male,Pediatrics,Dr. Carina Cruz,Appendicitis,2024-04-11,27,123776.15,PWD Discount,General,Admitted,2024-05-08
+PH-2024-0335,Arnel Liwanag,16,Female,Dermatology,Dr. Patricia Villanueva,Dengue,2024-04-11,1,144993.49,PhilHealth,ICU,Admitted,2024-04-12
+PH-2024-0336,Imelda Aquino,33,Female,General Medicine,Dr. Maribel Santos,Pneumonia,2024-04-11,29,139568.46,Senior Citizen Discount,ICU,Discharged,2024-05-10
+PH-2024-0337,Liza Mendoza,71,Male,Neurology,Dr. Lorna Ramos,Migraine,2024-04-12,12,35529.17,PWD Discount,Semi-Private,Discharged,2024-04-24
+PH-2024-0338,Miguel Santos,58,Male,Pediatrics,Dr. Carina Cruz,Migraine,2024-04-12,2,52974.04,PhilHealth,Private,Discharged,2024-04-14
+PH-2024-0339,Rodrigo Cruz,79,Female,Neurology,Dr. Patricia Villanueva,UTI,2024-04-12,9,103155.04,Senior Citizen Discount,General,Under Observation,2024-04-21
+PH-2024-0340,Ernesto Navarro,34,Female,General Medicine,Dr. Hernando Torres,Fracture,2024-04-13,21,40227.08,PWD Discount,General,Admitted,2024-05-04
+PH-2024-0341,Imelda Evangelista,59,Male,Cardiology,Dr. Hernando Torres,Diabetes,2024-04-13,2,135239.46,HMO,Private,Discharged,2024-04-15
+PH-2024-0342,Natividad Salazar,68,Female,Cardiology,Dr. Carina Cruz,Stroke,2024-04-13,16,60895.39,PhilHealth,Private,Admitted,2024-04-29
+PH-2024-0343,Natividad Tolentino,45,Male,Pediatrics,Dr. Patricia Villanueva,Asthma,2024-04-14,23,39561.12,Cash,ICU,Admitted,2024-05-07
+PH-2024-0344,Edwin Cruz,75,Female,OB-GYN,Dr. Allan Flores,Dengue,2024-04-14,25,30298.73,PhilHealth,General,Transferred,2024-05-09
+PH-2024-0345,Victorino Santos,5,Female,General Medicine,Dr. Carina Cruz,Diabetes,2024-04-14,22,143225.14,PhilHealth,ICU,Discharged,2024-05-06
+PH-2024-0346,Analisa Pascual,75,Female,Orthopedics,Dr. Efren Reyes,Migraine,2024-04-15,3,24863.12,PWD Discount,ICU,Transferred,2024-04-18
+PH-2024-0347,Victorino Santos,8,Female,Pediatrics,Dr. Dante Bautista,Fracture,2024-04-15,13,145260.87,PWD Discount,Semi-Private,Under Observation,2024-04-28
+PH-2024-0348,Cristina Tolentino,43,Female,Pediatrics,Dr. Maribel Santos,Heart Attack,2024-04-15,5,18952.71,HMO,Semi-Private,Discharged,2024-04-20
+PH-2024-0349,Cynthia Santos,20,Male,Orthopedics,Dr. Maribel Santos,Gastroenteritis,2024-04-15,13,121136.09,Cash,Private,Deceased,2024-04-28
+PH-2024-0350,Elena Espiritu,2,Male,Pediatrics,Dr. Patricia Villanueva,Dengue,2024-04-16,24,49504.76,PWD Discount,Semi-Private,Discharged,2024-05-10
+PH-2024-0351,Felix Lacson,47,Male,Neurology,Dr. Hernando Torres,Heart Attack,2024-04-16,21,136813.4,Cash,Semi-Private,Discharged,2024-05-07
+PH-2024-0352,Miguel Navarro,68,Male,Pediatrics,Dr. Hernando Torres,Heart Attack,2024-04-16,12,137799.67,PWD Discount,General,Discharged,2024-04-28
+PH-2024-0353,Alfredo Lim,69,Male,Cardiology,Dr. Patricia Villanueva,Asthma,2024-04-17,18,137522.31,Senior Citizen Discount,Private,Admitted,2024-05-05
+PH-2024-0354,Dante Magno,54,Male,Orthopedics,Dr. Maribel Santos,Hypertension,2024-04-17,19,43475.38,PWD Discount,Semi-Private,Discharged,2024-05-06
+PH-2024-0355,Norma Salazar,57,Male,Dermatology,Dr. Carina Cruz,Asthma,2024-04-17,25,13871.38,Cash,General,Under Observation,2024-05-12
+PH-2024-0356,Emmanuel Buenaventura,22,Male,OB-GYN,Dr. Carina Cruz,Dengue,2024-04-18,22,145153.68,PWD Discount,Semi-Private,Admitted,2024-05-10
+PH-2024-0357,Ernesto Garcia,7,Female,Dermatology,Dr. Carina Cruz,Fracture,2024-04-18,19,90270.27,Cash,Semi-Private,Discharged,2024-05-07
+PH-2024-0358,Rodrigo Flores,65,Female,Cardiology,Dr. Lorna Ramos,Diabetes,2024-04-18,26,35916.45,HMO,ICU,Discharged,2024-05-14
+PH-2024-0359,Elena Flores,85,Female,Pediatrics,Dr. Maribel Santos,Hypertension,2024-04-18,23,73391.82,PhilHealth,Semi-Private,Discharged,2024-05-11
+PH-2024-0360,Carla Padilla,62,Female,OB-GYN,Dr. Carina Cruz,Heart Attack,2024-04-19,19,135396.22,PhilHealth,ICU,Admitted,2024-05-08
+PH-2024-0361,Dalisay Buenaventura,82,Female,Pediatrics,Dr. Patricia Villanueva,UTI,2024-04-19,6,17128.63,PhilHealth,ICU,Under Observation,2024-04-25
+PH-2024-0362,Armando Ocampo,5,Male,Cardiology,Dr. Carina Cruz,Appendicitis,2024-04-19,8,90888.86,Senior Citizen Discount,General,Admitted,2024-04-27
+PH-2024-0363,Liza Garcia,39,Male,OB-GYN,Dr. Allan Flores,Heart Attack,2024-04-20,24,7443.97,HMO,ICU,Discharged,2024-05-14
+PH-2024-0364,Ernesto Macapagal,53,Male,Emergency,Dr. Hernando Torres,Heart Attack,2024-04-20,6,60704.8,HMO,Semi-Private,Admitted,2024-04-26
+PH-2024-0365,Armando Magno,68,Female,Orthopedics,Dr. Dante Bautista,Hypertension,2024-04-20,6,100572.67,Cash,General,Discharged,2024-04-26
+PH-2024-0366,Charito Salazar,7,Female,Emergency,Dr. Carina Cruz,Fracture,2024-04-21,7,63304.21,PWD Discount,Private,Under Observation,2024-04-28
+PH-2024-0367,Eduardo Bautista,67,Male,Orthopedics,Dr. Dante Bautista,Heart Attack,2024-04-21,17,110895.63,PhilHealth,Semi-Private,Discharged,2024-05-08
+PH-2024-0368,Cynthia Bautista,8,Female,Emergency,Dr. Hernando Torres,Asthma,2024-04-21,11,65841.96,PWD Discount,Semi-Private,Discharged,2024-05-02
+PH-2024-0369,Felix Morales,14,Male,Orthopedics,Dr. Allan Flores,Gastroenteritis,2024-04-22,23,84226.01,Senior Citizen Discount,Semi-Private,Admitted,2024-05-15
+PH-2024-0370,Ricardo Espiritu,57,Male,OB-GYN,Dr. Roberto Garcia,Diabetes,2024-04-22,15,59753.88,PWD Discount,Semi-Private,Under Observation,2024-05-07
+PH-2024-0371,Ernesto Ocampo,40,Female,Neurology,Dr. Carina Cruz,Asthma,2024-04-22,5,74139.19,Senior Citizen Discount,Semi-Private,Discharged,2024-04-27
+PH-2024-0372,Armando Santos,28,Female,General Medicine,Dr. Patricia Villanueva,Diabetes,2024-04-22,15,64409.63,Cash,Semi-Private,Under Observation,2024-05-07
+PH-2024-0373,Sofia Liwanag,22,Male,Neurology,Dr. Efren Reyes,Migraine,2024-04-23,7,39687.74,PWD Discount,General,Discharged,2024-04-30
+PH-2024-0374,Ricardo Macaraeg,35,Male,OB-GYN,Dr. Lorna Ramos,Stroke,2024-04-23,14,25274.93,Cash,Semi-Private,Admitted,2024-05-07
+PH-2024-0375,Teresita Lacson,60,Female,Dermatology,Dr. Lorna Ramos,Appendicitis,2024-04-23,3,103008.29,PhilHealth,Semi-Private,Discharged,2024-04-26
+PH-2024-0376,Gina Tolentino,24,Male,Cardiology,Dr. Carina Cruz,Heart Attack,2024-04-24,13,32237.81,HMO,General,Transferred,2024-05-07
+PH-2024-0377,Felix Macapagal,26,Female,Orthopedics,Dr. Roberto Garcia,Asthma,2024-04-24,23,8768.77,Senior Citizen Discount,ICU,Discharged,2024-05-17
+PH-2024-0378,Cristina Magno,67,Female,Neurology,Dr. Lorna Ramos,Hypertension,2024-04-24,25,143174.06,HMO,ICU,Admitted,2024-05-19
+PH-2024-0379,Maria Lacson,14,Male,Cardiology,Dr. Efren Reyes,Migraine,2024-04-25,28,27816.89,Cash,ICU,Admitted,2024-05-23
+PH-2024-0380,Ronaldo Salas,13,Male,Pediatrics,Dr. Efren Reyes,Gastroenteritis,2024-04-25,28,19153.14,Senior Citizen Discount,ICU,Admitted,2024-05-23
+PH-2024-0381,Teresita Torres,6,Female,Cardiology,Dr. Dante Bautista,Gastroenteritis,2024-04-25,24,88906.26,PhilHealth,ICU,Transferred,2024-05-19
+PH-2024-0382,Charito Padilla,67,Male,Pediatrics,Dr. Allan Flores,Dengue,2024-04-25,17,62989.91,Senior Citizen Discount,Semi-Private,Discharged,2024-05-12
+PH-2024-0383,Liza Padilla,28,Female,General Medicine,Dr. Maribel Santos,Asthma,2024-04-26,15,109231.01,Senior Citizen Discount,ICU,Transferred,2024-05-11
+PH-2024-0384,Luz Espiritu,84,Male,Neurology,Dr. Patricia Villanueva,Dengue,2024-04-26,29,85504.75,Cash,Private,Under Observation,2024-05-25
+PH-2024-0385,Arnel Espiritu,52,Male,Neurology,Dr. Roberto Garcia,Gastroenteritis,2024-04-26,6,86348.31,PWD Discount,General,Admitted,2024-05-02
+PH-2024-0386,Liza Garcia,13,Female,Neurology,Dr. Patricia Villanueva,UTI,2024-04-27,9,100144.32,Cash,General,Discharged,2024-05-06
+PH-2024-0387,Arnel Macaraeg,59,Male,Emergency,Dr. Roberto Garcia,Heart Attack,2024-04-27,10,28133.27,Senior Citizen Discount,Semi-Private,Discharged,2024-05-07
+PH-2024-0388,Carlo Evangelista,65,Female,Cardiology,Dr. Allan Flores,Gastroenteritis,2024-04-27,13,114666.53,Cash,Private,Admitted,2024-05-10
+PH-2024-0389,Victorino Navarro,64,Male,OB-GYN,Dr. Hernando Torres,Gastroenteritis,2024-04-28,24,62384.55,HMO,Private,Deceased,2024-05-22
+PH-2024-0390,Rosa Padilla,41,Male,Dermatology,Dr. Roberto Garcia,Gastroenteritis,2024-04-28,8,108223.37,Senior Citizen Discount,Semi-Private,Discharged,2024-05-06
+PH-2024-0391,Maria Buenaventura,21,Male,Dermatology,Dr. Maribel Santos,Diabetes,2024-04-28,15,81290.3,PhilHealth,General,Discharged,2024-05-13
+PH-2024-0392,Pilita Salas,85,Female,Dermatology,Dr. Josefina Mendoza,Asthma,2024-04-29,7,19627.33,Cash,Private,Discharged,2024-05-06
+PH-2024-0393,Ernesto Cruz,54,Male,OB-GYN,Dr. Roberto Garcia,Fracture,2024-04-29,3,38050.32,Cash,General,Under Observation,2024-05-02
+PH-2024-0394,Jose Reyes,28,Male,General Medicine,Dr. Allan Flores,Migraine,2024-04-29,6,61929.59,PhilHealth,ICU,Admitted,2024-05-05
+PH-2024-0395,Dionisio Mendoza,82,Male,OB-GYN,Dr. Carina Cruz,Fracture,2024-04-29,23,4851.24,PWD Discount,General,Under Observation,2024-05-22
+PH-2024-0396,Emmanuel Liwanag,34,Female,OB-GYN,Dr. Dante Bautista,Dengue,2024-04-30,18,82078.34,HMO,Private,Discharged,2024-05-18
+PH-2024-0397,Rowena Magno,59,Male,Dermatology,Dr. Josefina Mendoza,Diabetes,2024-04-30,15,16498.95,Cash,Private,Under Observation,2024-05-15
+PH-2024-0398,Cristina Reyes,9,Male,Emergency,Dr. Josefina Mendoza,Dengue,2024-04-30,10,79168.49,Senior Citizen Discount,Semi-Private,Transferred,2024-05-10
+PH-2024-0399,Victorino Ramos,47,Male,Dermatology,Dr. Carina Cruz,Fracture,2024-05-01,4,145624.14,Senior Citizen Discount,Semi-Private,Discharged,2024-05-05
+PH-2024-0400,Rodrigo Flores,81,Female,Dermatology,Dr. Patricia Villanueva,Diabetes,2024-05-01,16,135194.63,Senior Citizen Discount,ICU,Discharged,2024-05-17
+PH-2024-0401,Pilita Mendoza,80,Female,Orthopedics,Dr. Maribel Santos,UTI,2024-05-01,21,97132.47,HMO,ICU,Discharged,2024-05-22
+PH-2024-0402,Maria Espiritu,53,Male,Dermatology,Dr. Maribel Santos,Dengue,2024-05-02,1,14201.89,Senior Citizen Discount,ICU,Transferred,2024-05-03
+PH-2024-0403,Gina Santos,19,Female,Dermatology,Dr. Dante Bautista,Hypertension,2024-05-02,4,64938.28,Cash,General,Discharged,2024-05-06
+PH-2024-0404,Dante Soriano,9,Female,Neurology,Dr. Dante Bautista,Fracture,2024-05-02,22,51572.55,Cash,General,Transferred,2024-05-24
+PH-2024-0405,Edwin Ibarra,43,Male,OB-GYN,Dr. Lorna Ramos,Pneumonia,2024-05-02,7,33676.58,PWD Discount,General,Discharged,2024-05-09
+PH-2024-0406,Herminio Abad,3,Male,OB-GYN,Dr. Allan Flores,Heart Attack,2024-05-03,21,127140.13,PhilHealth,ICU,Admitted,2024-05-24
+PH-2024-0407,Juan Espiritu,50,Female,General Medicine,Dr. Dante Bautista,Hypertension,2024-05-03,1,56145.73,Senior Citizen Discount,Semi-Private,Discharged,2024-05-04
+PH-2024-0408,Emmanuel Magno,65,Male,Orthopedics,Dr. Hernando Torres,Dengue,2024-05-03,21,42407.92,Cash,Private,Admitted,2024-05-24
+PH-2024-0409,Rosa Villanueva,69,Female,OB-GYN,Dr. Patricia Villanueva,Appendicitis,2024-05-04,2,114631.96,Cash,General,Under Observation,2024-05-06
+PH-2024-0410,Felix Reyes,26,Male,Neurology,Dr. Dante Bautista,UTI,2024-05-04,22,30539.39,Cash,ICU,Admitted,2024-05-26
+PH-2024-0411,Maricel Mendoza,73,Male,OB-GYN,Dr. Josefina Mendoza,Fracture,2024-05-04,3,103071.16,PhilHealth,ICU,Admitted,2024-05-07
+PH-2024-0412,Elena Espiritu,15,Female,Neurology,Dr. Lorna Ramos,Migraine,2024-05-05,12,48495.34,Senior Citizen Discount,General,Discharged,2024-05-17
+PH-2024-0413,Miguel Ibarra,44,Female,Cardiology,Dr. Dante Bautista,UTI,2024-05-05,16,89656.69,HMO,Semi-Private,Under Observation,2024-05-21
+PH-2024-0414,Natividad Bautista,39,Female,Cardiology,Dr. Josefina Mendoza,Fracture,2024-05-05,12,63438.99,PhilHealth,General,Admitted,2024-05-17
+PH-2024-0415,Rudy Navarro,29,Female,Orthopedics,Dr. Efren Reyes,Asthma,2024-05-06,5,131709.63,PWD Discount,ICU,Under Observation,2024-05-11
+PH-2024-0416,Charito Salas,83,Male,Dermatology,Dr. Dante Bautista,Fracture,2024-05-06,9,35419.28,Cash,Private,Transferred,2024-05-15
+PH-2024-0417,Sofia Macapagal,47,Male,Cardiology,Dr. Josefina Mendoza,Migraine,2024-05-06,14,133751.29,PhilHealth,General,Admitted,2024-05-20
+PH-2024-0418,Liza Espiritu,34,Male,General Medicine,Dr. Hernando Torres,Pneumonia,2024-05-06,12,16570.9,PhilHealth,ICU,Discharged,2024-05-18
+PH-2024-0419,Armando Magno,50,Male,Cardiology,Dr. Allan Flores,Migraine,2024-05-07,8,11462.92,HMO,Semi-Private,Discharged,2024-05-15
+PH-2024-0420,Rodrigo Torres,74,Male,Cardiology,Dr. Carina Cruz,Appendicitis,2024-05-07,22,146777.71,HMO,General,Deceased,2024-05-29
+PH-2024-0421,Maricel Magno,9,Female,Cardiology,Dr. Patricia Villanueva,Heart Attack,2024-05-07,8,61718.05,Senior Citizen Discount,Semi-Private,Discharged,2024-05-15
+PH-2024-0422,Imelda Dizon,73,Female,Emergency,Dr. Maribel Santos,Appendicitis,2024-05-08,22,80719.55,PWD Discount,ICU,Under Observation,2024-05-30
+PH-2024-0423,Teresita Padilla,31,Male,Dermatology,Dr. Patricia Villanueva,Gastroenteritis,2024-05-08,20,23391.24,Cash,General,Discharged,2024-05-28
+PH-2024-0424,Renato Aguilar,87,Female,General Medicine,Dr. Hernando Torres,UTI,2024-05-08,8,139239.02,HMO,Semi-Private,Discharged,2024-05-16
+PH-2024-0425,Renato Cruz,56,Male,Orthopedics,Dr. Allan Flores,Fracture,2024-05-09,23,74184.17,PhilHealth,Private,Under Observation,2024-06-01
+PH-2024-0426,Gina Morales,77,Female,Orthopedics,Dr. Hernando Torres,Diabetes,2024-05-09,14,117583.1,HMO,General,Admitted,2024-05-23
+PH-2024-0427,Elena Villanueva,69,Male,OB-GYN,Dr. Lorna Ramos,Asthma,2024-05-09,19,96666.29,PhilHealth,ICU,Discharged,2024-05-28
+PH-2024-0428,Cynthia Flores,31,Male,Neurology,Dr. Lorna Ramos,Asthma,2024-05-09,4,33023.82,PWD Discount,General,Under Observation,2024-05-13
+PH-2024-0429,Natividad Delos Reyes,67,Female,Cardiology,Dr. Roberto Garcia,Pneumonia,2024-05-10,18,95771.98,HMO,Semi-Private,Under Observation,2024-05-28
+PH-2024-0430,Dionisio Castillo,67,Female,General Medicine,Dr. Carina Cruz,Pneumonia,2024-05-10,2,39921.87,Cash,Semi-Private,Discharged,2024-05-12
+PH-2024-0431,Herminio Reyes,29,Male,Neurology,Dr. Roberto Garcia,Stroke,2024-05-10,9,98564.39,Cash,Semi-Private,Under Observation,2024-05-19
+PH-2024-0432,Sofia Villanueva,39,Female,Cardiology,Dr. Allan Flores,Heart Attack,2024-05-11,21,79625.88,PhilHealth,Private,Admitted,2024-06-01
+PH-2024-0433,Norma Torres,32,Female,Dermatology,Dr. Roberto Garcia,Migraine,2024-05-11,16,14163.15,Senior Citizen Discount,Semi-Private,Discharged,2024-05-27
+PH-2024-0434,Arnel Victorino,43,Male,Dermatology,Dr. Josefina Mendoza,UTI,2024-05-11,11,51413.98,PWD Discount,Private,Discharged,2024-05-22
+PH-2024-0435,Cristina Manalaysay,39,Male,Orthopedics,Dr. Roberto Garcia,Diabetes,2024-05-12,19,25224.17,PhilHealth,Semi-Private,Discharged,2024-05-31
+PH-2024-0436,Liza Victorino,79,Female,Emergency,Dr. Efren Reyes,UTI,2024-05-12,28,48712.83,PhilHealth,General,Discharged,2024-06-09
+PH-2024-0437,Arnel Tolentino,78,Male,Neurology,Dr. Josefina Mendoza,Hypertension,2024-05-12,28,119114.73,PWD Discount,Private,Admitted,2024-06-09
+PH-2024-0438,Norma Salazar,79,Male,Emergency,Dr. Patricia Villanueva,Asthma,2024-05-13,18,5765.59,PWD Discount,General,Discharged,2024-05-31
+PH-2024-0439,Liza Dizon,75,Male,Emergency,Dr. Dante Bautista,UTI,2024-05-13,27,35718.39,PWD Discount,ICU,Discharged,2024-06-09
+PH-2024-0440,Renato Flores,58,Male,Dermatology,Dr. Efren Reyes,Dengue,2024-05-13,8,126080.29,PhilHealth,Semi-Private,Discharged,2024-05-21
+PH-2024-0441,Cynthia Villanueva,9,Female,Orthopedics,Dr. Patricia Villanueva,Migraine,2024-05-13,1,24137.59,HMO,Private,Discharged,2024-05-14
+PH-2024-0442,Eduardo Ramos,61,Male,General Medicine,Dr. Allan Flores,Appendicitis,2024-05-14,9,45627.18,Senior Citizen Discount,General,Discharged,2024-05-23
+PH-2024-0443,Charito Evangelista,68,Female,Pediatrics,Dr. Efren Reyes,Gastroenteritis,2024-05-14,14,54795.24,Senior Citizen Discount,General,Admitted,2024-05-28
+PH-2024-0444,Juan Santos,43,Female,Cardiology,Dr. Maribel Santos,Asthma,2024-05-14,25,101173.46,Senior Citizen Discount,ICU,Transferred,2024-06-08
+PH-2024-0445,Carlo Bautista,73,Male,Pediatrics,Dr. Maribel Santos,Stroke,2024-05-15,13,144832.54,Senior Citizen Discount,Private,Discharged,2024-05-28
+PH-2024-0446,Luz Lim,45,Female,Pediatrics,Dr. Carina Cruz,Stroke,2024-05-15,18,74812.18,PhilHealth,ICU,Under Observation,2024-06-02
+PH-2024-0447,Ricardo Lim,46,Male,OB-GYN,Dr. Josefina Mendoza,Heart Attack,2024-05-15,3,85819.05,Senior Citizen Discount,ICU,Discharged,2024-05-18
+PH-2024-0448,Rudy Tolentino,61,Male,Emergency,Dr. Carina Cruz,Stroke,2024-05-16,4,141456.4,Cash,ICU,Transferred,2024-05-20
+PH-2024-0449,Maria Ramos,31,Male,Pediatrics,Dr. Carina Cruz,Gastroenteritis,2024-05-16,29,106271.33,Senior Citizen Discount,Private,Discharged,2024-06-14
+PH-2024-0450,Ronaldo Cruz,26,Male,Pediatrics,Dr. Maribel Santos,Appendicitis,2024-05-16,1,53208.11,PhilHealth,General,Discharged,2024-05-17
+PH-2024-0451,Nestor Reyes,53,Female,Dermatology,Dr. Josefina Mendoza,UTI,2024-05-16,27,119274.85,Senior Citizen Discount,General,Admitted,2024-06-12
+PH-2024-0452,Rowena Aquino,48,Female,Pediatrics,Dr. Patricia Villanueva,Dengue,2024-05-17,18,54091.24,PWD Discount,ICU,Admitted,2024-06-04
+PH-2024-0453,Norma Morales,86,Male,Cardiology,Dr. Maribel Santos,Migraine,2024-05-17,12,25378.1,Senior Citizen Discount,Semi-Private,Discharged,2024-05-29
+PH-2024-0454,Jaime Padilla,76,Male,Dermatology,Dr. Hernando Torres,UTI,2024-05-17,2,44793.78,Senior Citizen Discount,Private,Discharged,2024-05-19
+PH-2024-0455,Natividad Garcia,11,Male,OB-GYN,Dr. Hernando Torres,Appendicitis,2024-05-18,6,58968.56,PhilHealth,ICU,Discharged,2024-05-24
+PH-2024-0456,Miguel Morales,19,Male,Neurology,Dr. Lorna Ramos,UTI,2024-05-18,6,76736.01,PhilHealth,General,Admitted,2024-05-24
+PH-2024-0457,Gina Buenaventura,53,Male,Neurology,Dr. Hernando Torres,Dengue,2024-05-18,23,47225.43,PWD Discount,General,Under Observation,2024-06-10
+PH-2024-0458,Teresita Salas,3,Male,Pediatrics,Dr. Roberto Garcia,Stroke,2024-05-19,17,116983.17,PWD Discount,Private,Discharged,2024-06-05
+PH-2024-0459,Carlo Soriano,52,Female,Pediatrics,Dr. Dante Bautista,Hypertension,2024-05-19,10,63308.06,Cash,ICU,Under Observation,2024-05-29
+PH-2024-0460,Edwin Garcia,82,Male,Neurology,Dr. Maribel Santos,UTI,2024-05-19,28,140394.47,PWD Discount,Semi-Private,Under Observation,2024-06-16
+PH-2024-0461,Eduardo Aquino,68,Male,Neurology,Dr. Dante Bautista,Gastroenteritis,2024-05-20,20,137772.12,PWD Discount,General,Transferred,2024-06-09
+PH-2024-0462,Felix Dimaculangan,4,Female,Emergency,Dr. Carina Cruz,Dengue,2024-05-20,12,122066.09,HMO,Semi-Private,Discharged,2024-06-01
+PH-2024-0463,Victorino Salas,52,Male,Orthopedics,Dr. Carina Cruz,Diabetes,2024-05-20,19,147206.3,PhilHealth,Private,Discharged,2024-06-08
+PH-2024-0464,Bong Pascual,30,Female,General Medicine,Dr. Efren Reyes,Gastroenteritis,2024-05-20,21,39450.04,HMO,General,Under Observation,2024-06-10
+PH-2024-0465,Dalisay Ramos,69,Female,Cardiology,Dr. Patricia Villanueva,Gastroenteritis,2024-05-21,3,23780.91,PhilHealth,Private,Discharged,2024-05-24
+PH-2024-0466,Herminio Sabio,69,Male,OB-GYN,Dr. Lorna Ramos,Heart Attack,2024-05-21,16,56452.93,HMO,Semi-Private,Admitted,2024-06-06
+PH-2024-0467,Ronaldo Victorino,74,Female,Orthopedics,Dr. Efren Reyes,Stroke,2024-05-21,9,90365.4,Cash,Semi-Private,Admitted,2024-05-30
+PH-2024-0468,Dalisay Soriano,23,Female,Dermatology,Dr. Patricia Villanueva,Hypertension,2024-05-22,27,37974.66,Senior Citizen Discount,Semi-Private,Admitted,2024-06-18
+PH-2024-0469,Dante Dimaculangan,82,Male,Pediatrics,Dr. Patricia Villanueva,Dengue,2024-05-22,21,111122.17,HMO,General,Transferred,2024-06-12
+PH-2024-0470,Evelyn Sabio,51,Female,Pediatrics,Dr. Dante Bautista,Migraine,2024-05-22,26,90964.61,PhilHealth,Semi-Private,Under Observation,2024-06-17
+PH-2024-0471,Ernesto Mendoza,79,Female,Emergency,Dr. Josefina Mendoza,Diabetes,2024-05-23,17,28845.13,PhilHealth,ICU,Discharged,2024-06-09
+PH-2024-0472,Ramon Aquino,16,Male,Neurology,Dr. Maribel Santos,Hypertension,2024-05-23,11,25365.31,PWD Discount,General,Discharged,2024-06-03
+PH-2024-0473,Carla Santos,40,Male,Pediatrics,Dr. Maribel Santos,Pneumonia,2024-05-23,1,80913.45,PhilHealth,ICU,Discharged,2024-05-24
+PH-2024-0474,Evelyn Salas,27,Male,Orthopedics,Dr. Hernando Torres,Appendicitis,2024-05-23,27,130315.22,HMO,General,Discharged,2024-06-19
+PH-2024-0475,Liza Salas,13,Male,Orthopedics,Dr. Maribel Santos,Asthma,2024-05-24,14,18214.38,Cash,General,Discharged,2024-06-07
+PH-2024-0476,Dionisio Ibarra,13,Female,Emergency,Dr. Carina Cruz,UTI,2024-05-24,3,115427.67,PhilHealth,Semi-Private,Under Observation,2024-05-27
+PH-2024-0477,Liza Abad,5,Male,Cardiology,Dr. Lorna Ramos,Heart Attack,2024-05-24,23,82195.85,PWD Discount,ICU,Discharged,2024-06-16
+PH-2024-0478,Alfredo Morales,64,Male,Cardiology,Dr. Efren Reyes,UTI,2024-05-25,29,141155.67,Cash,General,Admitted,2024-06-23
+PH-2024-0479,Charito Bautista,15,Female,OB-GYN,Dr. Efren Reyes,Gastroenteritis,2024-05-25,4,112947.26,Senior Citizen Discount,Private,Admitted,2024-05-29
+PH-2024-0480,Dionisio Salazar,15,Male,Emergency,Dr. Allan Flores,Hypertension,2024-05-25,10,17638.45,Cash,General,Discharged,2024-06-04
+PH-2024-0481,Maricel Manalaysay,50,Male,Pediatrics,Dr. Maribel Santos,Heart Attack,2024-05-26,29,146877.91,PWD Discount,Private,Discharged,2024-06-24
+PH-2024-0482,Maricel Macaraeg,60,Female,Emergency,Dr. Josefina Mendoza,Fracture,2024-05-26,22,83977.59,PhilHealth,Semi-Private,Discharged,2024-06-17
+PH-2024-0483,Cristina Aguilar,9,Female,Pediatrics,Dr. Maribel Santos,Stroke,2024-05-26,16,136826.85,Senior Citizen Discount,Semi-Private,Admitted,2024-06-11
+PH-2024-0484,Cynthia Torres,79,Female,OB-GYN,Dr. Josefina Mendoza,Hypertension,2024-05-27,21,64522.6,HMO,General,Under Observation,2024-06-17
+PH-2024-0485,Pilita Lim,87,Male,OB-GYN,Dr. Allan Flores,Migraine,2024-05-27,14,11682.6,HMO,Private,Discharged,2024-06-10
+PH-2024-0486,Evelyn Castillo,44,Female,Cardiology,Dr. Hernando Torres,UTI,2024-05-27,7,140462.41,HMO,General,Discharged,2024-06-03
+PH-2024-0487,Nestor Bautista,9,Female,Pediatrics,Dr. Patricia Villanueva,Dengue,2024-05-27,10,41055.77,HMO,Semi-Private,Admitted,2024-06-06
+PH-2024-0488,Rowena Salas,61,Male,OB-GYN,Dr. Dante Bautista,Dengue,2024-05-28,10,45232.87,PhilHealth,Semi-Private,Admitted,2024-06-07
+PH-2024-0489,Herminio Reyes,75,Female,Emergency,Dr. Hernando Torres,Fracture,2024-05-28,10,135678.31,Senior Citizen Discount,Semi-Private,Discharged,2024-06-07
+PH-2024-0490,Victorino Ocampo,50,Male,Pediatrics,Dr. Maribel Santos,Migraine,2024-05-28,5,141994.92,PWD Discount,ICU,Discharged,2024-06-02
+PH-2024-0491,Eduardo Reyes,29,Female,General Medicine,Dr. Roberto Garcia,UTI,2024-05-29,9,115162.22,HMO,ICU,Discharged,2024-06-07
+PH-2024-0492,Carla Ocampo,44,Female,Dermatology,Dr. Allan Flores,Appendicitis,2024-05-29,13,125803.76,HMO,Semi-Private,Discharged,2024-06-11
+PH-2024-0493,Liza Ocampo,48,Female,OB-GYN,Dr. Efren Reyes,Hypertension,2024-05-29,3,99079.64,PWD Discount,General,Under Observation,2024-06-01
+PH-2024-0494,Remedios Dimaculangan,30,Female,General Medicine,Dr. Roberto Garcia,UTI,2024-05-30,5,80508.96,PhilHealth,Semi-Private,Discharged,2024-06-04
+PH-2024-0495,Nestor Garcia,15,Male,Pediatrics,Dr. Efren Reyes,Hypertension,2024-05-30,23,35874.86,HMO,General,Admitted,2024-06-22
+PH-2024-0496,Victorino Bautista,43,Female,General Medicine,Dr. Hernando Torres,Pneumonia,2024-05-30,6,42974.73,Cash,General,Admitted,2024-06-05
+PH-2024-0497,Cristina Lacson,15,Female,Orthopedics,Dr. Roberto Garcia,Diabetes,2024-05-30,28,133517.95,Senior Citizen Discount,General,Discharged,2024-06-27
+PH-2024-0498,Marites Sabio,31,Male,Dermatology,Dr. Lorna Ramos,Diabetes,2024-05-31,16,110188.47,PhilHealth,Private,Discharged,2024-06-16
+PH-2024-0499,Jaime Ocampo,2,Female,Cardiology,Dr. Roberto Garcia,Pneumonia,2024-05-31,4,61405.05,PhilHealth,Semi-Private,Discharged,2024-06-04
+PH-2024-0500,Teresita Pascual,24,Female,Cardiology,Dr. Maribel Santos,Stroke,2024-05-31,6,25833.03,Senior Citizen Discount,Private,Discharged,2024-06-06
+PH-2024-0501,Miguel Liwanag,46,Male,General Medicine,Dr. Efren Reyes,Stroke,2024-06-01,19,26247.8,PWD Discount,Private,Admitted,2024-06-20
+PH-2024-0502,Rowena Liwanag,49,Male,Emergency,Dr. Carina Cruz,Diabetes,2024-06-01,23,44396.48,Cash,ICU,Discharged,2024-06-24
+PH-2024-0503,Jocelyn Santos,78,Female,General Medicine,Dr. Roberto Garcia,UTI,2024-06-01,15,20226.22,Senior Citizen Discount,Private,Discharged,2024-06-16
+PH-2024-0504,Dalisay Buenaventura,81,Male,Pediatrics,Dr. Allan Flores,Dengue,2024-06-02,15,52171.33,Cash,ICU,Discharged,2024-06-17
+PH-2024-0505,Herminio Tolentino,80,Male,Orthopedics,Dr. Lorna Ramos,Pneumonia,2024-06-02,5,11180.11,Senior Citizen Discount,Semi-Private,Discharged,2024-06-07
+PH-2024-0506,Imelda Evangelista,13,Female,Dermatology,Dr. Josefina Mendoza,Stroke,2024-06-02,20,140902.65,PhilHealth,Private,Discharged,2024-06-22
+PH-2024-0507,Ronaldo Magno,13,Male,OB-GYN,Dr. Dante Bautista,Gastroenteritis,2024-06-03,19,140929.89,Senior Citizen Discount,ICU,Under Observation,2024-06-22
+PH-2024-0508,Emmanuel Ibarra,4,Male,Neurology,Dr. Lorna Ramos,Diabetes,2024-06-03,13,61039.25,HMO,General,Admitted,2024-06-16
+PH-2024-0509,Ernesto Bautista,59,Female,Neurology,Dr. Josefina Mendoza,Diabetes,2024-06-03,6,62114.04,PhilHealth,ICU,Deceased,2024-06-09
+PH-2024-0510,Juan Bautista,13,Female,OB-GYN,Dr. Carina Cruz,Appendicitis,2024-06-03,26,45864.05,Cash,ICU,Under Observation,2024-06-29
+PH-2024-0511,Juan Navarro,44,Male,Orthopedics,Dr. Maribel Santos,Stroke,2024-06-04,15,21767.54,PhilHealth,General,Under Observation,2024-06-19
+PH-2024-0512,Elena Sabio,83,Male,OB-GYN,Dr. Lorna Ramos,Appendicitis,2024-06-04,24,120450.52,Cash,Semi-Private,Discharged,2024-06-28
+PH-2024-0513,Jose Navarro,63,Female,General Medicine,Dr. Hernando Torres,Migraine,2024-06-04,6,38278.19,Cash,Private,Admitted,2024-06-10
+PH-2024-0514,Remedios Delos Reyes,7,Male,Orthopedics,Dr. Roberto Garcia,Appendicitis,2024-06-05,25,139642.45,HMO,ICU,Admitted,2024-06-30
+PH-2024-0515,Ricardo Buenaventura,9,Male,Pediatrics,Dr. Carina Cruz,Dengue,2024-06-05,12,71341.56,PWD Discount,Semi-Private,Transferred,2024-06-17
+PH-2024-0516,Herminio Reyes,68,Female,Pediatrics,Dr. Carina Cruz,Gastroenteritis,2024-06-05,27,56478.0,Cash,Semi-Private,Deceased,2024-07-02
+PH-2024-0517,Bong Flores,9,Female,Cardiology,Dr. Hernando Torres,UTI,2024-06-06,22,78205.17,PWD Discount,Private,Transferred,2024-06-28
+PH-2024-0518,Teresita Sabio,1,Male,Neurology,Dr. Patricia Villanueva,Diabetes,2024-06-06,3,115684.73,PWD Discount,Private,Under Observation,2024-06-09
+PH-2024-0519,Norma Espiritu,86,Male,Orthopedics,Dr. Hernando Torres,Hypertension,2024-06-06,17,88862.64,PhilHealth,Private,Under Observation,2024-06-23
+PH-2024-0520,Herminio Salazar,17,Male,Pediatrics,Dr. Josefina Mendoza,Pneumonia,2024-06-06,10,36442.11,HMO,Semi-Private,Discharged,2024-06-16
+PH-2024-0521,Renato Lacson,34,Male,Emergency,Dr. Dante Bautista,Asthma,2024-06-07,20,135325.12,PhilHealth,General,Discharged,2024-06-27
+PH-2024-0522,Edwin Sabio,30,Female,Neurology,Dr. Allan Flores,Gastroenteritis,2024-06-07,3,85602.07,PWD Discount,Semi-Private,Admitted,2024-06-10
+PH-2024-0523,Sofia Villanueva,9,Male,Neurology,Dr. Hernando Torres,Fracture,2024-06-07,19,26935.17,Senior Citizen Discount,Semi-Private,Discharged,2024-06-26
+PH-2024-0524,Emmanuel Dela Cruz,55,Male,Dermatology,Dr. Allan Flores,Migraine,2024-06-08,11,111569.3,HMO,ICU,Transferred,2024-06-19
+PH-2024-0525,Victorino Ocampo,30,Female,Emergency,Dr. Allan Flores,Appendicitis,2024-06-08,5,8482.22,Senior Citizen Discount,ICU,Under Observation,2024-06-13
+PH-2024-0526,Armando Salazar,26,Female,Emergency,Dr. Lorna Ramos,Appendicitis,2024-06-08,4,55009.91,HMO,General,Discharged,2024-06-12
+PH-2024-0527,Charito Bautista,64,Female,Emergency,Dr. Lorna Ramos,Hypertension,2024-06-09,5,63612.43,PWD Discount,General,Under Observation,2024-06-14
+PH-2024-0528,Evelyn Dela Cruz,63,Male,Neurology,Dr. Allan Flores,Dengue,2024-06-09,9,6762.12,Senior Citizen Discount,ICU,Deceased,2024-06-18
+PH-2024-0529,Analisa Salas,45,Female,General Medicine,Dr. Josefina Mendoza,Appendicitis,2024-06-09,8,48742.16,PhilHealth,Private,Admitted,2024-06-17
+PH-2024-0530,Evelyn Ocampo,84,Male,Orthopedics,Dr. Efren Reyes,Diabetes,2024-06-10,11,134879.76,PWD Discount,ICU,Discharged,2024-06-21
+PH-2024-0531,Jaime Bautista,70,Male,OB-GYN,Dr. Carina Cruz,Asthma,2024-06-10,27,91035.61,Senior Citizen Discount,Semi-Private,Admitted,2024-07-07
+PH-2024-0532,Liza Mendoza,46,Male,Emergency,Dr. Maribel Santos,Asthma,2024-06-10,17,39114.4,Senior Citizen Discount,ICU,Admitted,2024-06-27
+PH-2024-0533,Jocelyn Soriano,15,Female,Pediatrics,Dr. Lorna Ramos,Diabetes,2024-06-10,3,18030.89,HMO,ICU,Admitted,2024-06-13
+PH-2024-0534,Nestor Evangelista,1,Male,Cardiology,Dr. Carina Cruz,Stroke,2024-06-11,8,107899.33,Senior Citizen Discount,General,Deceased,2024-06-19
+PH-2024-0535,Cristina Dizon,1,Male,OB-GYN,Dr. Dante Bautista,Heart Attack,2024-06-11,25,62437.03,PhilHealth,ICU,Discharged,2024-07-06
+PH-2024-0536,Bong Castillo,77,Female,Neurology,Dr. Carina Cruz,Heart Attack,2024-06-11,11,24600.3,PWD Discount,ICU,Discharged,2024-06-22
+PH-2024-0537,Renato Sabio,36,Female,Pediatrics,Dr. Roberto Garcia,Dengue,2024-06-12,9,140936.67,HMO,Private,Transferred,2024-06-21
+PH-2024-0538,Charito Buenaventura,31,Female,Orthopedics,Dr. Maribel Santos,Appendicitis,2024-06-12,5,28280.1,Cash,ICU,Discharged,2024-06-17
+PH-2024-0539,Elena Navarro,59,Male,Emergency,Dr. Maribel Santos,Fracture,2024-06-12,1,123184.16,PhilHealth,Private,Under Observation,2024-06-13
+PH-2024-0540,Armando Cruz,48,Male,OB-GYN,Dr. Hernando Torres,Appendicitis,2024-06-13,21,98653.9,HMO,Semi-Private,Discharged,2024-07-04
+PH-2024-0541,Gina Mendoza,28,Male,OB-GYN,Dr. Patricia Villanueva,Dengue,2024-06-13,18,10487.02,HMO,Semi-Private,Discharged,2024-07-01
+PH-2024-0542,Renato Villanueva,62,Female,Cardiology,Dr. Carina Cruz,Migraine,2024-06-13,24,53065.5,Senior Citizen Discount,Private,Under Observation,2024-07-07
+PH-2024-0543,Eduardo Padilla,1,Female,Pediatrics,Dr. Efren Reyes,Stroke,2024-06-13,21,120340.37,HMO,General,Discharged,2024-07-04
+PH-2024-0544,Natividad Aquino,76,Male,Dermatology,Dr. Josefina Mendoza,Pneumonia,2024-06-14,29,93343.64,Senior Citizen Discount,Private,Discharged,2024-07-13
+PH-2024-0545,Remedios Lacson,6,Male,OB-GYN,Dr. Lorna Ramos,Hypertension,2024-06-14,26,21824.63,PhilHealth,ICU,Under Observation,2024-07-10
+PH-2024-0546,Norma Ibarra,37,Male,Neurology,Dr. Patricia Villanueva,Dengue,2024-06-14,17,35686.32,Senior Citizen Discount,Private,Discharged,2024-07-01
+PH-2024-0547,Gina Villanueva,40,Female,Dermatology,Dr. Dante Bautista,Asthma,2024-06-15,18,72234.02,PhilHealth,General,Discharged,2024-07-03
+PH-2024-0548,Arnel Castillo,85,Male,Dermatology,Dr. Roberto Garcia,Stroke,2024-06-15,17,13549.42,Senior Citizen Discount,General,Discharged,2024-07-02
+PH-2024-0549,Gina Garcia,7,Male,OB-GYN,Dr. Dante Bautista,Gastroenteritis,2024-06-15,11,47642.3,Senior Citizen Discount,Private,Discharged,2024-06-26
+PH-2024-0550,Felix Lim,21,Male,OB-GYN,Dr. Carina Cruz,Fracture,2024-06-16,23,93693.31,PWD Discount,ICU,Discharged,2024-07-09
+PH-2024-0551,Ernesto Santos,1,Male,Cardiology,Dr. Roberto Garcia,UTI,2024-06-16,19,10575.3,PhilHealth,General,Under Observation,2024-07-05
+PH-2024-0552,Herminio Magno,65,Male,Emergency,Dr. Josefina Mendoza,Hypertension,2024-06-16,1,112479.1,PhilHealth,Semi-Private,Admitted,2024-06-17
+PH-2024-0553,Miguel Aguilar,26,Male,Pediatrics,Dr. Dante Bautista,Diabetes,2024-06-17,3,80891.53,PWD Discount,Semi-Private,Under Observation,2024-06-20
+PH-2024-0554,Pilita Macaraeg,25,Female,Orthopedics,Dr. Efren Reyes,Diabetes,2024-06-17,21,121460.9,Cash,ICU,Under Observation,2024-07-08
+PH-2024-0555,Nestor Padilla,3,Female,Pediatrics,Dr. Patricia Villanueva,UTI,2024-06-17,16,109484.32,PhilHealth,ICU,Discharged,2024-07-03
+PH-2024-0556,Victorino Salas,29,Male,Emergency,Dr. Hernando Torres,Diabetes,2024-06-17,21,72374.73,Cash,Private,Admitted,2024-07-08
+PH-2024-0557,Emmanuel Villanueva,67,Male,Pediatrics,Dr. Maribel Santos,Hypertension,2024-06-18,18,8937.69,Cash,ICU,Admitted,2024-07-06
+PH-2024-0558,Liza Dizon,80,Female,Dermatology,Dr. Hernando Torres,Fracture,2024-06-18,11,36376.39,Cash,ICU,Admitted,2024-06-29
+PH-2024-0559,Juan Tolentino,70,Male,Pediatrics,Dr. Allan Flores,Asthma,2024-06-18,1,37733.23,Cash,Private,Discharged,2024-06-19
+PH-2024-0560,Jocelyn Victorino,51,Male,General Medicine,Dr. Roberto Garcia,Dengue,2024-06-19,1,94958.1,Senior Citizen Discount,General,Discharged,2024-06-20
+PH-2024-0561,Jaime Macapagal,56,Male,Dermatology,Dr. Josefina Mendoza,Stroke,2024-06-19,3,83337.14,PhilHealth,Private,Admitted,2024-06-22
+PH-2024-0562,Renato Soriano,56,Male,Cardiology,Dr. Lorna Ramos,UTI,2024-06-19,4,34304.68,PWD Discount,General,Under Observation,2024-06-23
+PH-2024-0563,Rodrigo Garcia,61,Male,Dermatology,Dr. Carina Cruz,Pneumonia,2024-06-20,24,12842.72,Senior Citizen Discount,Semi-Private,Admitted,2024-07-14
+PH-2024-0564,Carla Garcia,35,Male,Dermatology,Dr. Allan Flores,Migraine,2024-06-20,23,106808.72,Senior Citizen Discount,Semi-Private,Discharged,2024-07-13
+PH-2024-0565,Miguel Ibarra,53,Male,Pediatrics,Dr. Patricia Villanueva,Appendicitis,2024-06-20,29,130483.58,PWD Discount,Private,Admitted,2024-07-19
+PH-2024-0566,Cynthia Dela Cruz,66,Female,Orthopedics,Dr. Patricia Villanueva,Diabetes,2024-06-20,10,125136.09,Cash,Private,Discharged,2024-06-30
+PH-2024-0567,Jaime Pascual,49,Male,OB-GYN,Dr. Dante Bautista,UTI,2024-06-21,4,108280.61,Senior Citizen Discount,Private,Discharged,2024-06-25
+PH-2024-0568,Norma Mendoza,4,Male,Pediatrics,Dr. Carina Cruz,Asthma,2024-06-21,22,30675.66,HMO,General,Discharged,2024-07-13
+PH-2024-0569,Ana Macaraeg,35,Male,Dermatology,Dr. Patricia Villanueva,Dengue,2024-06-21,7,21768.59,Senior Citizen Discount,Private,Discharged,2024-06-28
+PH-2024-0570,Marites Dizon,77,Male,General Medicine,Dr. Roberto Garcia,Stroke,2024-06-22,14,109785.9,Cash,Private,Under Observation,2024-07-06
+PH-2024-0571,Cristina Garcia,87,Female,Dermatology,Dr. Patricia Villanueva,UTI,2024-06-22,25,88992.72,PhilHealth,Semi-Private,Discharged,2024-07-17
+PH-2024-0572,Carla Evangelista,22,Female,Pediatrics,Dr. Maribel Santos,Migraine,2024-06-22,29,40946.92,Senior Citizen Discount,ICU,Admitted,2024-07-21
+PH-2024-0573,Elena Bautista,26,Male,General Medicine,Dr. Efren Reyes,Fracture,2024-06-23,23,77421.2,PWD Discount,Semi-Private,Transferred,2024-07-16
+PH-2024-0574,Arnel Ibarra,58,Female,OB-GYN,Dr. Hernando Torres,UTI,2024-06-23,24,138887.8,Senior Citizen Discount,Semi-Private,Discharged,2024-07-17
+PH-2024-0575,Eduardo Salas,64,Female,General Medicine,Dr. Allan Flores,Stroke,2024-06-23,29,21240.19,Cash,General,Discharged,2024-07-22
+PH-2024-0576,Ronaldo Lim,7,Female,Dermatology,Dr. Roberto Garcia,Gastroenteritis,2024-06-24,20,90194.96,PWD Discount,ICU,Admitted,2024-07-14
+PH-2024-0577,Teresita Morales,32,Male,Orthopedics,Dr. Carina Cruz,Appendicitis,2024-06-24,12,136722.94,PhilHealth,ICU,Discharged,2024-07-06
+PH-2024-0578,Rosa Espiritu,10,Male,OB-GYN,Dr. Allan Flores,Heart Attack,2024-06-24,25,53184.79,PhilHealth,ICU,Discharged,2024-07-19
+PH-2024-0579,Ernesto Torres,2,Female,General Medicine,Dr. Carina Cruz,Heart Attack,2024-06-24,12,146791.73,Senior Citizen Discount,ICU,Under Observation,2024-07-06
+PH-2024-0580,Carla Manalaysay,12,Male,Pediatrics,Dr. Efren Reyes,Migraine,2024-06-25,22,39779.85,Cash,General,Discharged,2024-07-17
+PH-2024-0581,Charito Bautista,68,Female,General Medicine,Dr. Patricia Villanueva,Asthma,2024-06-25,23,41620.64,PhilHealth,Private,Discharged,2024-07-18
+PH-2024-0582,Maricel Garcia,4,Male,OB-GYN,Dr. Dante Bautista,Fracture,2024-06-25,29,10992.58,Senior Citizen Discount,Private,Discharged,2024-07-24
+PH-2024-0583,Luz Soriano,53,Female,Cardiology,Dr. Josefina Mendoza,UTI,2024-06-26,5,41732.01,Senior Citizen Discount,Semi-Private,Admitted,2024-07-01
+PH-2024-0584,Norma Lacson,69,Male,OB-GYN,Dr. Maribel Santos,Migraine,2024-06-26,3,75187.46,Senior Citizen Discount,Semi-Private,Admitted,2024-06-29
+PH-2024-0585,Jaime Espiritu,8,Male,General Medicine,Dr. Hernando Torres,Diabetes,2024-06-26,8,71583.39,Senior Citizen Discount,General,Discharged,2024-07-04
+PH-2024-0586,Carla Mendoza,78,Male,Emergency,Dr. Josefina Mendoza,UTI,2024-06-27,10,135441.48,Senior Citizen Discount,Semi-Private,Admitted,2024-07-07
+PH-2024-0587,Alfredo Mendoza,47,Female,Emergency,Dr. Lorna Ramos,Heart Attack,2024-06-27,23,45457.2,PWD Discount,ICU,Discharged,2024-07-20
+PH-2024-0588,Rowena Mendoza,69,Male,Pediatrics,Dr. Roberto Garcia,Appendicitis,2024-06-27,11,21245.29,PhilHealth,Private,Discharged,2024-07-08
+PH-2024-0589,Norma Dela Cruz,30,Male,Pediatrics,Dr. Carina Cruz,Gastroenteritis,2024-06-27,27,71785.31,Senior Citizen Discount,ICU,Admitted,2024-07-24
+PH-2024-0590,Victorino Villanueva,67,Male,General Medicine,Dr. Lorna Ramos,Fracture,2024-06-28,9,78396.46,PWD Discount,ICU,Under Observation,2024-07-07
+PH-2024-0591,Ana Espiritu,53,Male,Orthopedics,Dr. Roberto Garcia,Diabetes,2024-06-28,7,8211.58,Cash,Semi-Private,Under Observation,2024-07-05
+PH-2024-0592,Norma Ramos,63,Female,Cardiology,Dr. Hernando Torres,Stroke,2024-06-28,27,103786.02,Senior Citizen Discount,Semi-Private,Discharged,2024-07-25
+PH-2024-0593,Bong Evangelista,29,Male,Pediatrics,Dr. Lorna Ramos,Fracture,2024-06-29,18,135656.04,Cash,General,Discharged,2024-07-17
+PH-2024-0594,Luz Tolentino,84,Male,Neurology,Dr. Carina Cruz,Hypertension,2024-06-29,17,54415.31,Senior Citizen Discount,General,Under Observation,2024-07-16
+PH-2024-0595,Ramon Tolentino,41,Male,OB-GYN,Dr. Patricia Villanueva,Hypertension,2024-06-29,8,85658.65,Senior Citizen Discount,Private,Admitted,2024-07-07
+PH-2024-0596,Maria Magno,23,Male,OB-GYN,Dr. Allan Flores,Pneumonia,2024-06-30,23,134547.38,Senior Citizen Discount,Semi-Private,Discharged,2024-07-23
+PH-2024-0597,Ricardo Aquino,17,Female,Pediatrics,Dr. Allan Flores,Pneumonia,2024-06-30,25,115162.97,PhilHealth,ICU,Under Observation,2024-07-25
+PH-2024-0598,Nestor Torres,13,Female,OB-GYN,Dr. Maribel Santos,Diabetes,2024-06-30,22,86469.69,HMO,General,Admitted,2024-07-22
+PH-2024-0599,Carla Ocampo,21,Female,General Medicine,Dr. Allan Flores,UTI,2024-07-01,5,20933.05,PhilHealth,Semi-Private,Discharged,2024-07-06
+PH-2024-0600,Imelda Victorino,79,Female,Pediatrics,Dr. Dante Bautista,Appendicitis,2024-07-01,15,34620.53,Cash,Semi-Private,Discharged,2024-07-16
+PH-2024-0601,Carlo Macapagal,46,Female,General Medicine,Dr. Hernando Torres,UTI,2024-07-01,4,58075.93,PWD Discount,Private,Under Observation,2024-07-05
+PH-2024-0602,Remedios Navarro,19,Male,Orthopedics,Dr. Lorna Ramos,Heart Attack,2024-07-01,17,92316.07,PhilHealth,ICU,Discharged,2024-07-18
+PH-2024-0603,Ricardo Magno,42,Female,Cardiology,Dr. Maribel Santos,Heart Attack,2024-07-02,24,35645.8,PhilHealth,Semi-Private,Under Observation,2024-07-26
+PH-2024-0604,Rudy Tolentino,15,Female,General Medicine,Dr. Roberto Garcia,Stroke,2024-07-02,15,16262.47,Cash,Semi-Private,Discharged,2024-07-17
+PH-2024-0605,Ana Pascual,51,Female,Pediatrics,Dr. Efren Reyes,Fracture,2024-07-02,29,143832.73,Cash,ICU,Discharged,2024-07-31
+PH-2024-0606,Herminio Manalaysay,46,Female,Dermatology,Dr. Dante Bautista,Asthma,2024-07-03,13,120899.68,Cash,ICU,Discharged,2024-07-16
+PH-2024-0607,Nestor Navarro,34,Female,OB-GYN,Dr. Patricia Villanueva,Fracture,2024-07-03,5,99567.08,PWD Discount,General,Admitted,2024-07-08
+PH-2024-0608,Rodrigo Garcia,78,Female,Pediatrics,Dr. Allan Flores,Fracture,2024-07-03,17,108499.22,HMO,Semi-Private,Admitted,2024-07-20
+PH-2024-0609,Charito Manalaysay,52,Male,OB-GYN,Dr. Hernando Torres,Heart Attack,2024-07-04,9,126592.54,HMO,Private,Transferred,2024-07-13
+PH-2024-0610,Elena Dizon,77,Male,General Medicine,Dr. Josefina Mendoza,Dengue,2024-07-04,27,131246.77,PWD Discount,Private,Discharged,2024-07-31
+PH-2024-0611,Juan Santos,37,Female,Dermatology,Dr. Hernando Torres,Gastroenteritis,2024-07-04,22,25829.76,HMO,General,Discharged,2024-07-26
+PH-2024-0612,Cynthia Ibarra,76,Female,Emergency,Dr. Dante Bautista,Diabetes,2024-07-05,28,39835.02,PWD Discount,ICU,Discharged,2024-08-02
+PH-2024-0613,Cynthia Macapagal,42,Male,Orthopedics,Dr. Josefina Mendoza,Diabetes,2024-07-05,1,144092.57,Senior Citizen Discount,General,Discharged,2024-07-06
+PH-2024-0614,Ernesto Dizon,16,Female,Emergency,Dr. Dante Bautista,Pneumonia,2024-07-05,29,66024.34,PhilHealth,Private,Admitted,2024-08-03
+PH-2024-0615,Elena Villanueva,59,Female,Pediatrics,Dr. Dante Bautista,UTI,2024-07-05,8,24479.2,PhilHealth,Semi-Private,Discharged,2024-07-13
+PH-2024-0616,Jaime Reyes,37,Male,General Medicine,Dr. Carina Cruz,Stroke,2024-07-06,12,102501.51,PhilHealth,General,Discharged,2024-07-18
+PH-2024-0617,Dante Dizon,56,Female,Cardiology,Dr. Hernando Torres,UTI,2024-07-06,27,72612.33,PWD Discount,ICU,Admitted,2024-08-02
+PH-2024-0618,Ricardo Soriano,68,Male,General Medicine,Dr. Efren Reyes,Appendicitis,2024-07-06,6,44154.19,Cash,ICU,Discharged,2024-07-12
+PH-2024-0619,Renato Liwanag,38,Male,Emergency,Dr. Josefina Mendoza,Pneumonia,2024-07-07,13,54552.96,PhilHealth,Semi-Private,Discharged,2024-07-20
+PH-2024-0620,Ronaldo Padilla,34,Male,Dermatology,Dr. Dante Bautista,Asthma,2024-07-07,2,106844.91,Senior Citizen Discount,Private,Under Observation,2024-07-09
+PH-2024-0621,Ana Padilla,30,Female,General Medicine,Dr. Dante Bautista,Dengue,2024-07-07,22,45253.76,Senior Citizen Discount,Private,Discharged,2024-07-29
+PH-2024-0622,Pilita Delos Reyes,68,Male,Neurology,Dr. Allan Flores,Heart Attack,2024-07-08,26,133632.45,PhilHealth,ICU,Transferred,2024-08-03
+PH-2024-0623,Ramon Manalaysay,27,Female,General Medicine,Dr. Carina Cruz,Hypertension,2024-07-08,21,28357.53,PhilHealth,Private,Discharged,2024-07-29
+PH-2024-0624,Norma Ocampo,85,Female,Neurology,Dr. Lorna Ramos,Gastroenteritis,2024-07-08,18,118716.29,HMO,Semi-Private,Admitted,2024-07-26
+PH-2024-0625,Herminio Dela Cruz,86,Male,Cardiology,Dr. Josefina Mendoza,Asthma,2024-07-08,26,38455.02,PWD Discount,ICU,Discharged,2024-08-03
+PH-2024-0626,Rudy Ocampo,75,Male,Orthopedics,Dr. Carina Cruz,Appendicitis,2024-07-09,23,142785.38,Senior Citizen Discount,Semi-Private,Discharged,2024-08-01
+PH-2024-0627,Rudy Magno,71,Female,Pediatrics,Dr. Allan Flores,Asthma,2024-07-09,27,7781.56,Senior Citizen Discount,ICU,Discharged,2024-08-05
+PH-2024-0628,Juan Mendoza,48,Male,OB-GYN,Dr. Hernando Torres,Heart Attack,2024-07-09,22,31870.98,PhilHealth,Private,Discharged,2024-07-31
+PH-2024-0629,Eduardo Delos Reyes,23,Male,General Medicine,Dr. Dante Bautista,UTI,2024-07-10,7,9281.58,Senior Citizen Discount,General,Discharged,2024-07-17
+PH-2024-0630,Rodrigo Flores,73,Female,Emergency,Dr. Roberto Garcia,Fracture,2024-07-10,12,122555.17,PWD Discount,ICU,Under Observation,2024-07-22
+PH-2024-0631,Ricardo Dizon,64,Male,Orthopedics,Dr. Lorna Ramos,Diabetes,2024-07-10,25,52865.41,PhilHealth,Private,Admitted,2024-08-04
+PH-2024-0632,Bong Evangelista,81,Male,Dermatology,Dr. Patricia Villanueva,Fracture,2024-07-11,6,65725.77,PWD Discount,Private,Discharged,2024-07-17
+PH-2024-0633,Charito Reyes,54,Female,Orthopedics,Dr. Maribel Santos,Asthma,2024-07-11,26,40250.31,PhilHealth,Semi-Private,Discharged,2024-08-06
+PH-2024-0634,Norma Castillo,53,Female,General Medicine,Dr. Patricia Villanueva,Appendicitis,2024-07-11,5,51665.2,Cash,Private,Discharged,2024-07-16
+PH-2024-0635,Gina Pascual,87,Female,OB-GYN,Dr. Efren Reyes,Asthma,2024-07-12,23,136346.55,Senior Citizen Discount,General,Discharged,2024-08-04
+PH-2024-0636,Liza Reyes,68,Male,General Medicine,Dr. Hernando Torres,Stroke,2024-07-12,1,106337.44,Senior Citizen Discount,General,Under Observation,2024-07-13
+PH-2024-0637,Imelda Tolentino,30,Male,Neurology,Dr. Patricia Villanueva,Stroke,2024-07-12,23,57340.03,Senior Citizen Discount,Private,Admitted,2024-08-04
+PH-2024-0638,Dalisay Garcia,85,Male,Cardiology,Dr. Lorna Ramos,Hypertension,2024-07-12,3,8848.65,HMO,Semi-Private,Discharged,2024-07-15
+PH-2024-0639,Emmanuel Aguilar,36,Male,Emergency,Dr. Maribel Santos,Asthma,2024-07-13,11,19261.83,PWD Discount,General,Under Observation,2024-07-24
+PH-2024-0640,Nestor Salazar,21,Female,Orthopedics,Dr. Maribel Santos,Fracture,2024-07-13,14,57428.42,Senior Citizen Discount,Semi-Private,Discharged,2024-07-27
+PH-2024-0641,Dionisio Delos Reyes,24,Male,General Medicine,Dr. Efren Reyes,Dengue,2024-07-13,4,45190.65,Cash,ICU,Admitted,2024-07-17
+PH-2024-0642,Dalisay Mendoza,56,Male,Neurology,Dr. Hernando Torres,Asthma,2024-07-14,2,97923.75,Senior Citizen Discount,General,Discharged,2024-07-16
+PH-2024-0643,Jose Ramos,38,Female,Orthopedics,Dr. Roberto Garcia,UTI,2024-07-14,7,90681.96,PWD Discount,General,Discharged,2024-07-21
+PH-2024-0644,Felix Ibarra,62,Female,Cardiology,Dr. Efren Reyes,Hypertension,2024-07-14,8,28072.3,PhilHealth,General,Discharged,2024-07-22
+PH-2024-0645,Ramon Ibarra,26,Male,Emergency,Dr. Lorna Ramos,Fracture,2024-07-15,17,75804.21,PhilHealth,Semi-Private,Discharged,2024-08-01
+PH-2024-0646,Felix Villanueva,76,Female,Orthopedics,Dr. Allan Flores,Stroke,2024-07-15,17,116934.27,HMO,ICU,Discharged,2024-08-01
+PH-2024-0647,Eduardo Pascual,79,Male,Pediatrics,Dr. Roberto Garcia,Migraine,2024-07-15,5,12021.44,PhilHealth,General,Discharged,2024-07-20
+PH-2024-0648,Marites Bautista,1,Male,Orthopedics,Dr. Efren Reyes,Migraine,2024-07-15,24,54307.17,Senior Citizen Discount,Semi-Private,Admitted,2024-08-08
+PH-2024-0649,Marites Ibarra,7,Male,Emergency,Dr. Carina Cruz,Hypertension,2024-07-16,1,43673.78,Senior Citizen Discount,General,Admitted,2024-07-17
+PH-2024-0650,Alfredo Tolentino,5,Male,General Medicine,Dr. Patricia Villanueva,Pneumonia,2024-07-16,19,122661.43,Senior Citizen Discount,Semi-Private,Under Observation,2024-08-04
+PH-2024-0651,Dalisay Lacson,7,Male,Orthopedics,Dr. Roberto Garcia,Appendicitis,2024-07-16,10,72869.14,Senior Citizen Discount,ICU,Discharged,2024-07-26
+PH-2024-0652,Renato Buenaventura,41,Female,Orthopedics,Dr. Lorna Ramos,Fracture,2024-07-17,7,110592.72,Cash,Semi-Private,Discharged,2024-07-24
+PH-2024-0653,Evelyn Sabio,16,Male,General Medicine,Dr. Patricia Villanueva,Diabetes,2024-07-17,18,108581.15,Senior Citizen Discount,Private,Transferred,2024-08-04
+PH-2024-0654,Evelyn Ramos,38,Female,Orthopedics,Dr. Efren Reyes,Appendicitis,2024-07-17,3,124982.31,Cash,General,Transferred,2024-07-20
+PH-2024-0655,Victorino Padilla,54,Female,Dermatology,Dr. Patricia Villanueva,Fracture,2024-07-18,15,43116.49,PhilHealth,General,Discharged,2024-08-02
+PH-2024-0656,Herminio Ocampo,69,Female,Emergency,Dr. Dante Bautista,Dengue,2024-07-18,15,114007.15,HMO,Semi-Private,Deceased,2024-08-02
+PH-2024-0657,Cristina Liwanag,18,Female,OB-GYN,Dr. Lorna Ramos,Heart Attack,2024-07-18,3,111777.48,Cash,Private,Admitted,2024-07-21
+PH-2024-0658,Edwin Dizon,60,Male,Neurology,Dr. Efren Reyes,UTI,2024-07-19,9,7829.45,HMO,Private,Discharged,2024-07-28
+PH-2024-0659,Dante Santos,46,Female,Neurology,Dr. Roberto Garcia,Asthma,2024-07-19,14,72899.2,PWD Discount,Semi-Private,Discharged,2024-08-02
+PH-2024-0660,Dionisio Espiritu,17,Female,Pediatrics,Dr. Maribel Santos,Asthma,2024-07-19,29,100098.46,Senior Citizen Discount,Private,Admitted,2024-08-17
+PH-2024-0661,Maricel Dela Cruz,6,Male,Pediatrics,Dr. Maribel Santos,Fracture,2024-07-19,10,93166.98,Cash,ICU,Admitted,2024-07-29
+PH-2024-0662,Maricel Salazar,87,Female,Neurology,Dr. Josefina Mendoza,Pneumonia,2024-07-20,27,134298.96,PWD Discount,Private,Discharged,2024-08-16
+PH-2024-0663,Evelyn Dizon,36,Female,Pediatrics,Dr. Carina Cruz,Stroke,2024-07-20,8,39642.43,PWD Discount,ICU,Under Observation,2024-07-28
+PH-2024-0664,Ricardo Flores,25,Male,Dermatology,Dr. Carina Cruz,Dengue,2024-07-20,19,100907.17,PhilHealth,ICU,Admitted,2024-08-08
+PH-2024-0665,Felix Macaraeg,54,Male,Cardiology,Dr. Efren Reyes,Appendicitis,2024-07-21,21,93933.73,HMO,Semi-Private,Discharged,2024-08-11
+PH-2024-0666,Maricel Santos,40,Male,General Medicine,Dr. Carina Cruz,Stroke,2024-07-21,24,77112.66,PWD Discount,Private,Discharged,2024-08-14
+PH-2024-0667,Ronaldo Ocampo,26,Male,Cardiology,Dr. Roberto Garcia,Stroke,2024-07-21,24,109854.55,PWD Discount,General,Discharged,2024-08-14
+PH-2024-0668,Armando Mendoza,12,Male,OB-GYN,Dr. Hernando Torres,Asthma,2024-07-22,29,53323.84,PWD Discount,Private,Admitted,2024-08-20
+PH-2024-0669,Jose Ocampo,65,Female,Neurology,Dr. Patricia Villanueva,UTI,2024-07-22,29,101165.68,Senior Citizen Discount,Private,Admitted,2024-08-20
+PH-2024-0670,Gina Espiritu,14,Male,Dermatology,Dr. Patricia Villanueva,Pneumonia,2024-07-22,28,72395.8,Senior Citizen Discount,ICU,Discharged,2024-08-19
+PH-2024-0671,Charito Dimaculangan,62,Female,Orthopedics,Dr. Lorna Ramos,Dengue,2024-07-22,26,55629.07,PWD Discount,General,Admitted,2024-08-17
+PH-2024-0672,Renato Soriano,64,Male,Pediatrics,Dr. Hernando Torres,Asthma,2024-07-23,16,37430.75,PhilHealth,General,Discharged,2024-08-08
+PH-2024-0673,Evelyn Abad,9,Male,General Medicine,Dr. Lorna Ramos,Hypertension,2024-07-23,14,85684.87,HMO,Semi-Private,Discharged,2024-08-06
+PH-2024-0674,Imelda Liwanag,65,Male,Orthopedics,Dr. Roberto Garcia,Asthma,2024-07-23,2,131845.1,HMO,Private,Discharged,2024-07-25
+PH-2024-0675,Elena Santos,31,Male,OB-GYN,Dr. Efren Reyes,Fracture,2024-07-24,1,32562.51,Senior Citizen Discount,General,Admitted,2024-07-25
+PH-2024-0676,Liza Mendoza,65,Female,Cardiology,Dr. Roberto Garcia,Pneumonia,2024-07-24,2,130550.37,Senior Citizen Discount,Private,Discharged,2024-07-26
+PH-2024-0677,Carla Macapagal,20,Female,Cardiology,Dr. Patricia Villanueva,Pneumonia,2024-07-24,25,16905.87,PhilHealth,Semi-Private,Admitted,2024-08-18
+PH-2024-0678,Edwin Mendoza,60,Male,Dermatology,Dr. Patricia Villanueva,Diabetes,2024-07-25,8,146535.17,PWD Discount,ICU,Discharged,2024-08-02
+PH-2024-0679,Ricardo Tolentino,47,Female,Emergency,Dr. Dante Bautista,Heart Attack,2024-07-25,27,71879.33,Cash,General,Discharged,2024-08-21
+PH-2024-0680,Miguel Castillo,24,Male,Cardiology,Dr. Allan Flores,Heart Attack,2024-07-25,5,64850.22,Cash,General,Under Observation,2024-07-30
+PH-2024-0681,Sofia Castillo,53,Female,Neurology,Dr. Allan Flores,Diabetes,2024-07-26,11,126792.64,Cash,Semi-Private,Admitted,2024-08-06
+PH-2024-0682,Remedios Buenaventura,40,Female,Cardiology,Dr. Maribel Santos,Gastroenteritis,2024-07-26,16,21633.11,PWD Discount,General,Admitted,2024-08-11
+PH-2024-0683,Armando Garcia,21,Female,Dermatology,Dr. Patricia Villanueva,Migraine,2024-07-26,23,14253.94,Senior Citizen Discount,General,Discharged,2024-08-18
+PH-2024-0684,Norma Magno,15,Female,Emergency,Dr. Dante Bautista,UTI,2024-07-26,12,124867.0,Senior Citizen Discount,Semi-Private,Under Observation,2024-08-07
+PH-2024-0685,Maria Morales,3,Female,OB-GYN,Dr. Efren Reyes,Stroke,2024-07-27,2,35899.62,Cash,General,Discharged,2024-07-29
+PH-2024-0686,Jocelyn Padilla,27,Female,OB-GYN,Dr. Josefina Mendoza,Gastroenteritis,2024-07-27,21,57016.1,Senior Citizen Discount,ICU,Discharged,2024-08-17
+PH-2024-0687,Maria Ocampo,17,Female,Neurology,Dr. Lorna Ramos,Fracture,2024-07-27,9,124351.33,PhilHealth,Private,Admitted,2024-08-05
+PH-2024-0688,Jaime Salazar,56,Male,OB-GYN,Dr. Roberto Garcia,Stroke,2024-07-28,24,95335.04,HMO,Private,Discharged,2024-08-21
+PH-2024-0689,Nestor Ocampo,31,Male,Cardiology,Dr. Allan Flores,Heart Attack,2024-07-28,15,111184.65,Cash,General,Discharged,2024-08-12
+PH-2024-0690,Ernesto Castillo,24,Male,Emergency,Dr. Josefina Mendoza,Dengue,2024-07-28,20,146285.26,PhilHealth,ICU,Discharged,2024-08-17
+PH-2024-0691,Eduardo Morales,48,Male,Pediatrics,Dr. Maribel Santos,Fracture,2024-07-29,28,36030.32,PhilHealth,Private,Admitted,2024-08-26
+PH-2024-0692,Ernesto Mendoza,78,Female,Cardiology,Dr. Josefina Mendoza,Asthma,2024-07-29,4,70944.07,PWD Discount,General,Discharged,2024-08-02
+PH-2024-0693,Ramon Lacson,82,Female,Orthopedics,Dr. Patricia Villanueva,Migraine,2024-07-29,15,7467.61,HMO,General,Admitted,2024-08-13
+PH-2024-0694,Dionisio Morales,16,Male,Orthopedics,Dr. Dante Bautista,Migraine,2024-07-29,23,132398.84,PhilHealth,Private,Discharged,2024-08-21
+PH-2024-0695,Evelyn Delos Reyes,32,Male,Neurology,Dr. Josefina Mendoza,Stroke,2024-07-30,21,132776.36,Cash,ICU,Under Observation,2024-08-20
+PH-2024-0696,Armando Garcia,55,Female,Cardiology,Dr. Maribel Santos,Stroke,2024-07-30,26,112579.09,Cash,Private,Discharged,2024-08-25
+PH-2024-0697,Ernesto Padilla,52,Male,Neurology,Dr. Lorna Ramos,Gastroenteritis,2024-07-30,22,35097.63,Senior Citizen Discount,ICU,Discharged,2024-08-21
+PH-2024-0698,Liza Bautista,79,Male,Cardiology,Dr. Lorna Ramos,Pneumonia,2024-07-31,24,103618.6,PhilHealth,Private,Transferred,2024-08-24
+PH-2024-0699,Jaime Salas,51,Male,Pediatrics,Dr. Roberto Garcia,Gastroenteritis,2024-07-31,26,77841.55,HMO,General,Admitted,2024-08-26
+PH-2024-0700,Pilita Salazar,61,Female,General Medicine,Dr. Carina Cruz,Stroke,2024-07-31,15,72198.85,PhilHealth,Semi-Private,Transferred,2024-08-15
+PH-2024-0701,Edwin Ramos,38,Female,Cardiology,Dr. Hernando Torres,Asthma,2024-08-01,11,67479.96,Cash,General,Discharged,2024-08-12
+PH-2024-0702,Liza Evangelista,78,Male,Cardiology,Dr. Patricia Villanueva,Diabetes,2024-08-01,13,7029.44,Senior Citizen Discount,Semi-Private,Discharged,2024-08-14
+PH-2024-0703,Ernesto Pascual,64,Male,Cardiology,Dr. Carina Cruz,Asthma,2024-08-01,26,27956.68,Cash,ICU,Discharged,2024-08-27
+PH-2024-0704,Carla Abad,73,Male,Orthopedics,Dr. Carina Cruz,Pneumonia,2024-08-02,15,11589.8,Cash,General,Under Observation,2024-08-17
+PH-2024-0705,Eduardo Buenaventura,74,Male,General Medicine,Dr. Patricia Villanueva,Stroke,2024-08-02,14,109258.43,Cash,General,Transferred,2024-08-16
+PH-2024-0706,Edwin Santos,3,Female,Dermatology,Dr. Lorna Ramos,UTI,2024-08-02,24,135105.71,Cash,General,Discharged,2024-08-26
+PH-2024-0707,Jocelyn Reyes,9,Female,Neurology,Dr. Hernando Torres,Heart Attack,2024-08-02,7,25494.68,Senior Citizen Discount,Private,Discharged,2024-08-09
+PH-2024-0708,Remedios Reyes,8,Male,Cardiology,Dr. Patricia Villanueva,Fracture,2024-08-03,26,121536.95,Cash,ICU,Under Observation,2024-08-29
+PH-2024-0709,Dalisay Macaraeg,40,Male,Emergency,Dr. Lorna Ramos,Heart Attack,2024-08-03,25,32681.93,PWD Discount,Private,Discharged,2024-08-28
+PH-2024-0710,Nestor Magno,11,Female,Orthopedics,Dr. Efren Reyes,Heart Attack,2024-08-03,28,21723.49,PWD Discount,ICU,Discharged,2024-08-31
+PH-2024-0711,Remedios Garcia,85,Male,Cardiology,Dr. Allan Flores,Diabetes,2024-08-04,25,48764.0,PhilHealth,General,Discharged,2024-08-29
+PH-2024-0712,Carla Ramos,63,Male,Neurology,Dr. Allan Flores,UTI,2024-08-04,23,119589.56,HMO,ICU,Admitted,2024-08-27
+PH-2024-0713,Marites Magno,59,Male,Orthopedics,Dr. Lorna Ramos,Pneumonia,2024-08-04,28,16525.93,Cash,ICU,Admitted,2024-09-01
+PH-2024-0714,Edwin Ramos,53,Female,Emergency,Dr. Carina Cruz,Stroke,2024-08-05,3,30130.93,PWD Discount,General,Discharged,2024-08-08
+PH-2024-0715,Jose Salazar,84,Female,Cardiology,Dr. Carina Cruz,Heart Attack,2024-08-05,19,122920.07,HMO,Private,Admitted,2024-08-24
+PH-2024-0716,Eduardo Santos,53,Male,Orthopedics,Dr. Allan Flores,Stroke,2024-08-05,19,16391.17,Senior Citizen Discount,Private,Admitted,2024-08-24
+PH-2024-0717,Imelda Torres,52,Female,OB-GYN,Dr. Maribel Santos,Hypertension,2024-08-05,12,127107.67,PWD Discount,ICU,Discharged,2024-08-17
+PH-2024-0718,Edwin Delos Reyes,24,Female,General Medicine,Dr. Josefina Mendoza,Fracture,2024-08-06,6,132402.26,Senior Citizen Discount,Private,Admitted,2024-08-12
+PH-2024-0719,Sofia Buenaventura,40,Female,Orthopedics,Dr. Carina Cruz,Appendicitis,2024-08-06,18,91548.84,Cash,ICU,Under Observation,2024-08-24
+PH-2024-0720,Dalisay Manalaysay,82,Female,Pediatrics,Dr. Lorna Ramos,Stroke,2024-08-06,21,49752.51,PhilHealth,General,Discharged,2024-08-27
+PH-2024-0721,Liza Ibarra,18,Male,Pediatrics,Dr. Patricia Villanueva,Diabetes,2024-08-07,18,93182.86,PWD Discount,Private,Under Observation,2024-08-25
+PH-2024-0722,Carla Dizon,31,Female,Pediatrics,Dr. Patricia Villanueva,Hypertension,2024-08-07,5,107280.58,HMO,Semi-Private,Admitted,2024-08-12
+PH-2024-0723,Jose Mendoza,81,Male,Cardiology,Dr. Josefina Mendoza,Heart Attack,2024-08-07,26,25178.66,PWD Discount,ICU,Discharged,2024-09-02
+PH-2024-0724,Luz Magno,27,Female,General Medicine,Dr. Patricia Villanueva,Migraine,2024-08-08,12,16313.52,PhilHealth,Semi-Private,Admitted,2024-08-20
+PH-2024-0725,Rodrigo Villanueva,60,Male,Dermatology,Dr. Patricia Villanueva,Heart Attack,2024-08-08,6,62725.2,PWD Discount,ICU,Admitted,2024-08-14
+PH-2024-0726,Ana Dela Cruz,33,Female,Pediatrics,Dr. Carina Cruz,Appendicitis,2024-08-08,27,86136.33,PWD Discount,ICU,Discharged,2024-09-04
+PH-2024-0727,Maria Santos,45,Female,Cardiology,Dr. Carina Cruz,Gastroenteritis,2024-08-09,4,140979.19,Cash,General,Admitted,2024-08-13
+PH-2024-0728,Armando Victorino,16,Female,Orthopedics,Dr. Josefina Mendoza,Fracture,2024-08-09,14,126153.84,PhilHealth,Semi-Private,Under Observation,2024-08-23
+PH-2024-0729,Liza Aquino,1,Female,Emergency,Dr. Dante Bautista,Dengue,2024-08-09,6,101730.66,Senior Citizen Discount,General,Transferred,2024-08-15
+PH-2024-0730,Imelda Ramos,74,Male,OB-GYN,Dr. Maribel Santos,Hypertension,2024-08-09,25,126803.86,Senior Citizen Discount,Private,Under Observation,2024-09-03
+PH-2024-0731,Nestor Espiritu,19,Female,Neurology,Dr. Patricia Villanueva,Asthma,2024-08-10,8,58350.03,HMO,Semi-Private,Discharged,2024-08-18
+PH-2024-0732,Bong Aquino,31,Male,Pediatrics,Dr. Hernando Torres,Appendicitis,2024-08-10,1,133835.84,Senior Citizen Discount,General,Discharged,2024-08-11
+PH-2024-0733,Armando Ramos,56,Male,Emergency,Dr. Efren Reyes,Gastroenteritis,2024-08-10,11,115884.51,Senior Citizen Discount,ICU,Discharged,2024-08-21
+PH-2024-0734,Charito Morales,78,Female,Emergency,Dr. Dante Bautista,Migraine,2024-08-11,13,51406.81,Senior Citizen Discount,ICU,Admitted,2024-08-24
+PH-2024-0735,Ana Sabio,72,Male,General Medicine,Dr. Josefina Mendoza,Migraine,2024-08-11,25,92597.89,Cash,General,Discharged,2024-09-05
+PH-2024-0736,Analisa Victorino,18,Male,Cardiology,Dr. Maribel Santos,UTI,2024-08-11,16,60860.59,Senior Citizen Discount,Semi-Private,Discharged,2024-08-27
+PH-2024-0737,Remedios Evangelista,4,Male,General Medicine,Dr. Carina Cruz,Dengue,2024-08-12,29,53930.9,HMO,Private,Discharged,2024-09-10
+PH-2024-0738,Rodrigo Cruz,58,Male,OB-GYN,Dr. Hernando Torres,Gastroenteritis,2024-08-12,22,140415.57,PhilHealth,Private,Admitted,2024-09-03
+PH-2024-0739,Analisa Pascual,66,Female,Neurology,Dr. Patricia Villanueva,Migraine,2024-08-12,5,112430.12,PhilHealth,Private,Discharged,2024-08-17
+PH-2024-0740,Renato Salas,79,Male,Emergency,Dr. Roberto Garcia,Heart Attack,2024-08-12,13,85257.9,HMO,General,Under Observation,2024-08-25
+PH-2024-0741,Alfredo Aguilar,3,Female,Cardiology,Dr. Lorna Ramos,Appendicitis,2024-08-13,14,135177.06,HMO,ICU,Under Observation,2024-08-27
+PH-2024-0742,Juan Manalaysay,6,Male,Emergency,Dr. Carina Cruz,Appendicitis,2024-08-13,1,136723.87,HMO,General,Under Observation,2024-08-14
+PH-2024-0743,Renato Mendoza,39,Male,Dermatology,Dr. Lorna Ramos,Hypertension,2024-08-13,21,20026.18,PWD Discount,Semi-Private,Under Observation,2024-09-03
+PH-2024-0744,Rudy Navarro,60,Male,Emergency,Dr. Carina Cruz,Diabetes,2024-08-14,24,19399.2,PWD Discount,General,Discharged,2024-09-07
+PH-2024-0745,Luz Flores,2,Female,General Medicine,Dr. Hernando Torres,Migraine,2024-08-14,27,142511.02,PhilHealth,ICU,Transferred,2024-09-10
+PH-2024-0746,Rowena Bautista,36,Male,Dermatology,Dr. Patricia Villanueva,Appendicitis,2024-08-14,1,30786.66,PhilHealth,ICU,Admitted,2024-08-15
+PH-2024-0747,Carlo Macapagal,29,Female,Emergency,Dr. Hernando Torres,Hypertension,2024-08-15,23,52267.24,HMO,Private,Admitted,2024-09-07
+PH-2024-0748,Cynthia Aguilar,2,Male,Cardiology,Dr. Carina Cruz,Diabetes,2024-08-15,12,82593.97,Senior Citizen Discount,ICU,Admitted,2024-08-27
+PH-2024-0749,Maricel Dela Cruz,16,Male,OB-GYN,Dr. Allan Flores,Asthma,2024-08-15,12,41775.01,Cash,Private,Discharged,2024-08-27
+PH-2024-0750,Carlo Salazar,44,Female,Orthopedics,Dr. Josefina Mendoza,Asthma,2024-08-16,2,145363.81,PWD Discount,General,Discharged,2024-08-18
+PH-2024-0751,Ramon Garcia,17,Female,OB-GYN,Dr. Allan Flores,Asthma,2024-08-16,1,73527.65,PhilHealth,ICU,Discharged,2024-08-17
+PH-2024-0752,Pilita Ramos,51,Female,Neurology,Dr. Hernando Torres,Appendicitis,2024-08-16,8,93712.39,Senior Citizen Discount,General,Discharged,2024-08-24
+PH-2024-0753,Analisa Aquino,63,Female,Cardiology,Dr. Lorna Ramos,Fracture,2024-08-16,7,130991.51,Cash,ICU,Transferred,2024-08-23
+PH-2024-0754,Miguel Torres,19,Female,Orthopedics,Dr. Roberto Garcia,Migraine,2024-08-17,17,63920.22,Cash,Semi-Private,Discharged,2024-09-03
+PH-2024-0755,Dionisio Santos,22,Male,Orthopedics,Dr. Patricia Villanueva,Dengue,2024-08-17,4,118794.64,HMO,General,Admitted,2024-08-21
+PH-2024-0756,Evelyn Ocampo,74,Female,Neurology,Dr. Lorna Ramos,Hypertension,2024-08-17,7,145932.29,PhilHealth,Private,Discharged,2024-08-24
+PH-2024-0757,Eduardo Navarro,75,Male,Neurology,Dr. Roberto Garcia,Asthma,2024-08-18,24,115348.73,HMO,Private,Admitted,2024-09-11
+PH-2024-0758,Dalisay Cruz,37,Female,Cardiology,Dr. Carina Cruz,Asthma,2024-08-18,5,87332.92,Senior Citizen Discount,General,Discharged,2024-08-23
+PH-2024-0759,Evelyn Castillo,71,Male,Cardiology,Dr. Dante Bautista,Diabetes,2024-08-18,28,114462.38,PhilHealth,Semi-Private,Admitted,2024-09-15
+PH-2024-0760,Elena Abad,10,Male,Cardiology,Dr. Josefina Mendoza,Stroke,2024-08-19,9,9681.98,HMO,ICU,Discharged,2024-08-28
+PH-2024-0761,Elena Dimaculangan,36,Male,OB-GYN,Dr. Roberto Garcia,Asthma,2024-08-19,27,139776.96,Senior Citizen Discount,Semi-Private,Discharged,2024-09-15
+PH-2024-0762,Marites Lim,13,Female,Dermatology,Dr. Allan Flores,Heart Attack,2024-08-19,15,98353.37,PhilHealth,Private,Discharged,2024-09-03
+PH-2024-0763,Luz Delos Reyes,7,Male,Orthopedics,Dr. Lorna Ramos,Hypertension,2024-08-19,24,13761.14,Senior Citizen Discount,General,Discharged,2024-09-12
+PH-2024-0764,Eduardo Flores,38,Female,Orthopedics,Dr. Allan Flores,Diabetes,2024-08-20,10,68488.34,PhilHealth,Private,Admitted,2024-08-30
+PH-2024-0765,Charito Evangelista,9,Male,Emergency,Dr. Hernando Torres,Pneumonia,2024-08-20,23,90181.34,HMO,Private,Discharged,2024-09-12
+PH-2024-0766,Arnel Dizon,75,Female,Cardiology,Dr. Maribel Santos,UTI,2024-08-20,20,40314.24,Cash,Semi-Private,Admitted,2024-09-09
+PH-2024-0767,Rodrigo Sabio,34,Male,Orthopedics,Dr. Maribel Santos,Dengue,2024-08-21,27,24731.58,HMO,Semi-Private,Transferred,2024-09-17
+PH-2024-0768,Liza Padilla,67,Female,Pediatrics,Dr. Hernando Torres,Gastroenteritis,2024-08-21,28,101680.41,PhilHealth,Semi-Private,Under Observation,2024-09-18
+PH-2024-0769,Maricel Villanueva,86,Male,Orthopedics,Dr. Allan Flores,UTI,2024-08-21,26,142757.99,HMO,General,Discharged,2024-09-16
+PH-2024-0770,Jocelyn Tolentino,25,Male,OB-GYN,Dr. Carina Cruz,Heart Attack,2024-08-22,3,73114.66,Senior Citizen Discount,ICU,Under Observation,2024-08-25
+PH-2024-0771,Rodrigo Dizon,2,Female,General Medicine,Dr. Patricia Villanueva,Pneumonia,2024-08-22,22,106955.62,PWD Discount,Private,Under Observation,2024-09-13
+PH-2024-0772,Dalisay Santos,43,Female,Cardiology,Dr. Dante Bautista,Asthma,2024-08-22,13,39749.43,PhilHealth,Private,Under Observation,2024-09-04
+PH-2024-0773,Luz Magno,85,Male,Emergency,Dr. Josefina Mendoza,Gastroenteritis,2024-08-23,21,124693.75,PhilHealth,ICU,Under Observation,2024-09-13
+PH-2024-0774,Carlo Santos,77,Male,Pediatrics,Dr. Maribel Santos,Fracture,2024-08-23,11,146634.11,Senior Citizen Discount,Private,Transferred,2024-09-03
+PH-2024-0775,Renato Bautista,85,Female,General Medicine,Dr. Efren Reyes,Gastroenteritis,2024-08-23,18,98906.96,HMO,General,Discharged,2024-09-10
+PH-2024-0776,Ana Salas,84,Male,Dermatology,Dr. Lorna Ramos,Appendicitis,2024-08-23,2,69209.06,HMO,General,Admitted,2024-08-25
+PH-2024-0777,Luz Ramos,86,Female,General Medicine,Dr. Efren Reyes,Migraine,2024-08-24,6,23842.32,PWD Discount,Private,Discharged,2024-08-30
+PH-2024-0778,Rosa Garcia,60,Male,Dermatology,Dr. Josefina Mendoza,Asthma,2024-08-24,13,135834.62,PWD Discount,ICU,Admitted,2024-09-06
+PH-2024-0779,Pilita Buenaventura,37,Male,Emergency,Dr. Maribel Santos,Migraine,2024-08-24,18,54602.23,PWD Discount,ICU,Under Observation,2024-09-11
+PH-2024-0780,Teresita Flores,46,Male,Neurology,Dr. Carina Cruz,Diabetes,2024-08-25,19,127756.47,Cash,Semi-Private,Discharged,2024-09-13
+PH-2024-0781,Jose Aquino,20,Female,General Medicine,Dr. Carina Cruz,Stroke,2024-08-25,14,9269.28,HMO,ICU,Admitted,2024-09-08
+PH-2024-0782,Ana Buenaventura,14,Female,OB-GYN,Dr. Roberto Garcia,Pneumonia,2024-08-25,18,61741.4,Cash,ICU,Discharged,2024-09-12
+PH-2024-0783,Dante Delos Reyes,85,Female,Neurology,Dr. Roberto Garcia,Asthma,2024-08-26,24,119000.34,Senior Citizen Discount,ICU,Discharged,2024-09-19
+PH-2024-0784,Armando Padilla,56,Female,General Medicine,Dr. Josefina Mendoza,Diabetes,2024-08-26,15,25938.95,PhilHealth,General,Deceased,2024-09-10
+PH-2024-0785,Renato Bautista,83,Male,Cardiology,Dr. Maribel Santos,UTI,2024-08-26,18,13983.22,HMO,ICU,Discharged,2024-09-13
+PH-2024-0786,Pilita Reyes,71,Male,Emergency,Dr. Efren Reyes,Gastroenteritis,2024-08-26,3,47532.77,PWD Discount,Private,Discharged,2024-08-29
+PH-2024-0787,Miguel Victorino,19,Male,Cardiology,Dr. Allan Flores,Diabetes,2024-08-27,9,107196.61,Senior Citizen Discount,Semi-Private,Under Observation,2024-09-05
+PH-2024-0788,Edwin Cruz,7,Female,Dermatology,Dr. Allan Flores,Migraine,2024-08-27,23,63068.0,PWD Discount,Private,Discharged,2024-09-19
+PH-2024-0789,Marites Villanueva,74,Male,Orthopedics,Dr. Efren Reyes,Asthma,2024-08-27,14,92199.81,Senior Citizen Discount,ICU,Under Observation,2024-09-10
+PH-2024-0790,Ramon Dizon,19,Female,Cardiology,Dr. Dante Bautista,Fracture,2024-08-28,16,104630.44,Cash,Private,Discharged,2024-09-13
+PH-2024-0791,Maria Dizon,2,Male,OB-GYN,Dr. Roberto Garcia,Dengue,2024-08-28,6,16421.06,Senior Citizen Discount,Semi-Private,Discharged,2024-09-03
+PH-2024-0792,Gina Lim,45,Female,Pediatrics,Dr. Hernando Torres,Migraine,2024-08-28,23,28207.49,HMO,Semi-Private,Discharged,2024-09-20
+PH-2024-0793,Liza Ocampo,38,Female,Neurology,Dr. Patricia Villanueva,Appendicitis,2024-08-29,9,60184.37,Cash,General,Discharged,2024-09-07
+PH-2024-0794,Rosa Salazar,44,Female,OB-GYN,Dr. Hernando Torres,Fracture,2024-08-29,20,35044.51,HMO,Private,Discharged,2024-09-18
+PH-2024-0795,Norma Flores,22,Male,Cardiology,Dr. Dante Bautista,Heart Attack,2024-08-29,19,104718.31,PhilHealth,ICU,Under Observation,2024-09-17
+PH-2024-0796,Sofia Ramos,9,Male,Cardiology,Dr. Maribel Santos,UTI,2024-08-30,2,47354.76,Cash,Semi-Private,Under Observation,2024-09-01
+PH-2024-0797,Marites Salazar,16,Female,Pediatrics,Dr. Hernando Torres,Diabetes,2024-08-30,14,95191.99,HMO,Private,Admitted,2024-09-13
+PH-2024-0798,Evelyn Macapagal,19,Female,Dermatology,Dr. Allan Flores,Heart Attack,2024-08-30,22,106144.91,PhilHealth,Private,Discharged,2024-09-21
+PH-2024-0799,Rosa Castillo,24,Female,Neurology,Dr. Roberto Garcia,Pneumonia,2024-08-30,1,113776.66,Senior Citizen Discount,Private,Discharged,2024-08-31
+PH-2024-0800,Felix Manalaysay,53,Male,Neurology,Dr. Josefina Mendoza,Heart Attack,2024-08-31,21,123356.63,HMO,ICU,Discharged,2024-09-21
+PH-2024-0801,Remedios Liwanag,39,Male,Orthopedics,Dr. Hernando Torres,Migraine,2024-08-31,20,99538.47,Cash,General,Discharged,2024-09-20
+PH-2024-0802,Armando Soriano,70,Female,Pediatrics,Dr. Hernando Torres,UTI,2024-08-31,8,54649.22,PhilHealth,ICU,Admitted,2024-09-08
+PH-2024-0803,Nestor Torres,78,Male,Orthopedics,Dr. Patricia Villanueva,Stroke,2024-09-01,5,9121.19,Senior Citizen Discount,Semi-Private,Transferred,2024-09-06
+PH-2024-0804,Arnel Abad,43,Female,Dermatology,Dr. Dante Bautista,Diabetes,2024-09-01,13,48871.13,PWD Discount,ICU,Discharged,2024-09-14
+PH-2024-0805,Remedios Torres,75,Male,Neurology,Dr. Hernando Torres,Gastroenteritis,2024-09-01,5,106032.74,Cash,Private,Admitted,2024-09-06
+PH-2024-0806,Carlo Espiritu,55,Male,OB-GYN,Dr. Efren Reyes,UTI,2024-09-02,1,144365.07,HMO,ICU,Discharged,2024-09-03
+PH-2024-0807,Maria Ocampo,25,Female,Dermatology,Dr. Hernando Torres,Gastroenteritis,2024-09-02,6,9878.43,Senior Citizen Discount,Private,Discharged,2024-09-08
+PH-2024-0808,Jocelyn Mendoza,16,Male,Cardiology,Dr. Lorna Ramos,Dengue,2024-09-02,3,32312.8,Senior Citizen Discount,Semi-Private,Discharged,2024-09-05
+PH-2024-0809,Maricel Abad,23,Male,Dermatology,Dr. Roberto Garcia,UTI,2024-09-02,16,22960.97,Cash,Semi-Private,Transferred,2024-09-18
+PH-2024-0810,Pilita Ramos,72,Female,Dermatology,Dr. Josefina Mendoza,Hypertension,2024-09-03,22,23302.62,PhilHealth,General,Discharged,2024-09-25
+PH-2024-0811,Rodrigo Victorino,52,Male,Dermatology,Dr. Lorna Ramos,Dengue,2024-09-03,23,32239.68,PWD Discount,Semi-Private,Discharged,2024-09-26
+PH-2024-0812,Armando Evangelista,18,Female,Emergency,Dr. Efren Reyes,Heart Attack,2024-09-03,10,76093.39,HMO,Private,Discharged,2024-09-13
+PH-2024-0813,Evelyn Cruz,59,Female,Pediatrics,Dr. Maribel Santos,Appendicitis,2024-09-04,23,59419.77,PhilHealth,Semi-Private,Discharged,2024-09-27
+PH-2024-0814,Dante Sabio,35,Female,Cardiology,Dr. Hernando Torres,Gastroenteritis,2024-09-04,24,143518.55,HMO,ICU,Discharged,2024-09-28
+PH-2024-0815,Ronaldo Magno,52,Female,OB-GYN,Dr. Carina Cruz,UTI,2024-09-04,22,7519.88,PWD Discount,ICU,Discharged,2024-09-26
+PH-2024-0816,Armando Evangelista,62,Female,Dermatology,Dr. Maribel Santos,Asthma,2024-09-05,24,125332.33,Senior Citizen Discount,General,Discharged,2024-09-29
+PH-2024-0817,Cynthia Lacson,56,Male,Dermatology,Dr. Hernando Torres,Asthma,2024-09-05,12,86388.86,PhilHealth,Private,Discharged,2024-09-17
+PH-2024-0818,Rowena Ocampo,23,Female,Pediatrics,Dr. Hernando Torres,Heart Attack,2024-09-05,21,40074.48,PWD Discount,ICU,Discharged,2024-09-26
+PH-2024-0819,Dalisay Ocampo,4,Female,Neurology,Dr. Hernando Torres,UTI,2024-09-06,11,120269.74,Cash,Semi-Private,Transferred,2024-09-17
+PH-2024-0820,Elena Reyes,23,Male,Pediatrics,Dr. Allan Flores,Stroke,2024-09-06,9,140905.89,Cash,Private,Under Observation,2024-09-15
+PH-2024-0821,Pilita Dizon,43,Female,Neurology,Dr. Hernando Torres,Dengue,2024-09-06,12,5835.47,Cash,Private,Admitted,2024-09-18
+PH-2024-0822,Cristina Buenaventura,77,Male,Dermatology,Dr. Patricia Villanueva,Appendicitis,2024-09-06,24,143311.87,PhilHealth,General,Admitted,2024-09-30
+PH-2024-0823,Renato Torres,62,Male,General Medicine,Dr. Josefina Mendoza,Diabetes,2024-09-07,8,13304.51,Cash,Semi-Private,Deceased,2024-09-15
+PH-2024-0824,Norma Lim,59,Female,Neurology,Dr. Dante Bautista,Diabetes,2024-09-07,25,23021.33,PWD Discount,General,Discharged,2024-10-02
+PH-2024-0825,Jaime Dizon,48,Female,Dermatology,Dr. Carina Cruz,Hypertension,2024-09-07,4,59484.07,Senior Citizen Discount,General,Admitted,2024-09-11
+PH-2024-0826,Ana Castillo,81,Male,General Medicine,Dr. Josefina Mendoza,Pneumonia,2024-09-08,16,23215.61,PWD Discount,Semi-Private,Transferred,2024-09-24
+PH-2024-0827,Herminio Castillo,13,Male,Orthopedics,Dr. Patricia Villanueva,Appendicitis,2024-09-08,20,43650.47,Cash,General,Discharged,2024-09-28
+PH-2024-0828,Rosa Soriano,23,Female,Neurology,Dr. Patricia Villanueva,Asthma,2024-09-08,8,92958.76,PhilHealth,General,Discharged,2024-09-16
+PH-2024-0829,Ernesto Ramos,29,Female,Emergency,Dr. Carina Cruz,Heart Attack,2024-09-09,17,127360.34,PWD Discount,ICU,Transferred,2024-09-26
+PH-2024-0830,Rodrigo Evangelista,68,Female,General Medicine,Dr. Hernando Torres,Dengue,2024-09-09,17,38476.29,Cash,General,Under Observation,2024-09-26
+PH-2024-0831,Victorino Evangelista,51,Female,Cardiology,Dr. Roberto Garcia,Fracture,2024-09-09,7,127822.66,Cash,Private,Discharged,2024-09-16
+PH-2024-0832,Gina Macaraeg,49,Male,Pediatrics,Dr. Maribel Santos,Asthma,2024-09-09,8,138617.17,PWD Discount,General,Discharged,2024-09-17
+PH-2024-0833,Analisa Buenaventura,72,Female,Neurology,Dr. Maribel Santos,Stroke,2024-09-10,14,50791.69,PhilHealth,Semi-Private,Discharged,2024-09-24
+PH-2024-0834,Carla Mendoza,14,Female,Emergency,Dr. Carina Cruz,UTI,2024-09-10,17,105151.15,Senior Citizen Discount,Semi-Private,Discharged,2024-09-27
+PH-2024-0835,Ernesto Reyes,64,Male,Emergency,Dr. Lorna Ramos,Heart Attack,2024-09-10,29,26626.9,Senior Citizen Discount,Semi-Private,Admitted,2024-10-09
+PH-2024-0836,Miguel Macaraeg,21,Male,Emergency,Dr. Allan Flores,Pneumonia,2024-09-11,3,43468.08,Senior Citizen Discount,General,Discharged,2024-09-14
+PH-2024-0837,Teresita Santos,37,Female,OB-GYN,Dr. Roberto Garcia,Fracture,2024-09-11,8,121083.52,PWD Discount,General,Under Observation,2024-09-19
+PH-2024-0838,Analisa Tolentino,57,Male,OB-GYN,Dr. Allan Flores,Fracture,2024-09-11,5,12534.16,PWD Discount,Private,Admitted,2024-09-16
+PH-2024-0839,Rudy Macaraeg,84,Female,Emergency,Dr. Efren Reyes,Asthma,2024-09-12,3,114752.2,Senior Citizen Discount,Semi-Private,Discharged,2024-09-15
+PH-2024-0840,Natividad Santos,71,Female,Neurology,Dr. Efren Reyes,Diabetes,2024-09-12,6,145231.53,PWD Discount,Semi-Private,Admitted,2024-09-18
+PH-2024-0841,Maria Buenaventura,63,Female,Pediatrics,Dr. Carina Cruz,Diabetes,2024-09-12,14,111941.22,PhilHealth,General,Discharged,2024-09-26
+PH-2024-0842,Rodrigo Dela Cruz,83,Female,General Medicine,Dr. Efren Reyes,Asthma,2024-09-13,25,120092.41,PWD Discount,General,Transferred,2024-10-08
+PH-2024-0843,Maria Lim,29,Male,Neurology,Dr. Lorna Ramos,Dengue,2024-09-13,1,10584.48,PhilHealth,General,Discharged,2024-09-14
+PH-2024-0844,Evelyn Salas,69,Male,Orthopedics,Dr. Roberto Garcia,Diabetes,2024-09-13,22,17092.49,PhilHealth,ICU,Discharged,2024-10-05
+PH-2024-0845,Armando Manalaysay,32,Female,OB-GYN,Dr. Patricia Villanueva,Dengue,2024-09-13,4,73777.46,Cash,General,Discharged,2024-09-17
+PH-2024-0846,Natividad Buenaventura,80,Female,General Medicine,Dr. Roberto Garcia,UTI,2024-09-14,12,85559.82,HMO,Private,Discharged,2024-09-26
+PH-2024-0847,Cynthia Aguilar,1,Female,Cardiology,Dr. Efren Reyes,Dengue,2024-09-14,16,112055.9,HMO,Semi-Private,Discharged,2024-09-30
+PH-2024-0848,Jaime Ocampo,77,Female,Dermatology,Dr. Lorna Ramos,Dengue,2024-09-14,27,43470.61,Cash,ICU,Discharged,2024-10-11
+PH-2024-0849,Rosa Aquino,21,Female,Cardiology,Dr. Patricia Villanueva,Diabetes,2024-09-15,16,8702.98,Senior Citizen Discount,Private,Discharged,2024-10-01
+PH-2024-0850,Emmanuel Tolentino,23,Female,Emergency,Dr. Carina Cruz,Heart Attack,2024-09-15,5,64325.49,Cash,General,Admitted,2024-09-20
+PH-2024-0851,Carlo Liwanag,85,Male,Orthopedics,Dr. Allan Flores,Gastroenteritis,2024-09-15,22,129051.17,HMO,Semi-Private,Discharged,2024-10-07
+PH-2024-0852,Miguel Victorino,7,Male,OB-GYN,Dr. Roberto Garcia,Diabetes,2024-09-16,15,68902.32,Cash,General,Discharged,2024-10-01
+PH-2024-0853,Ronaldo Lim,13,Male,Dermatology,Dr. Lorna Ramos,Gastroenteritis,2024-09-16,28,17945.97,PWD Discount,General,Deceased,2024-10-14
+PH-2024-0854,Analisa Salazar,65,Male,Cardiology,Dr. Josefina Mendoza,Migraine,2024-09-16,13,95450.92,HMO,Private,Discharged,2024-09-29
+PH-2024-0855,Elena Aguilar,21,Female,Emergency,Dr. Lorna Ramos,Appendicitis,2024-09-16,25,92545.99,Senior Citizen Discount,General,Under Observation,2024-10-11
+PH-2024-0856,Victorino Manalaysay,14,Male,Pediatrics,Dr. Efren Reyes,Pneumonia,2024-09-17,11,74183.86,Senior Citizen Discount,Private,Discharged,2024-09-28
+PH-2024-0857,Charito Liwanag,31,Male,Cardiology,Dr. Allan Flores,Heart Attack,2024-09-17,28,138669.81,PWD Discount,General,Admitted,2024-10-15
+PH-2024-0858,Norma Bautista,85,Female,Cardiology,Dr. Patricia Villanueva,Dengue,2024-09-17,1,138113.71,PWD Discount,General,Discharged,2024-09-18
+PH-2024-0859,Arnel Buenaventura,63,Male,General Medicine,Dr. Maribel Santos,Dengue,2024-09-18,22,8321.13,PhilHealth,Semi-Private,Discharged,2024-10-10
+PH-2024-0860,Marites Villanueva,71,Male,OB-GYN,Dr. Allan Flores,Stroke,2024-09-18,26,125639.34,PWD Discount,Semi-Private,Discharged,2024-10-14
+PH-2024-0861,Edwin Pascual,9,Female,Neurology,Dr. Hernando Torres,Asthma,2024-09-18,14,94435.68,PWD Discount,Private,Transferred,2024-10-02
+PH-2024-0862,Sofia Navarro,13,Female,Cardiology,Dr. Josefina Mendoza,Migraine,2024-09-19,4,106505.63,Senior Citizen Discount,General,Discharged,2024-09-23
+PH-2024-0863,Pilita Dimaculangan,47,Female,OB-GYN,Dr. Carina Cruz,Diabetes,2024-09-19,6,41259.1,PhilHealth,Private,Admitted,2024-09-25
+PH-2024-0864,Carla Pascual,4,Female,Emergency,Dr. Hernando Torres,Stroke,2024-09-19,1,122557.42,PhilHealth,ICU,Discharged,2024-09-20
+PH-2024-0865,Arnel Bautista,37,Female,Neurology,Dr. Efren Reyes,Stroke,2024-09-20,14,145783.92,Cash,ICU,Under Observation,2024-10-04
+PH-2024-0866,Liza Lim,42,Male,Pediatrics,Dr. Roberto Garcia,Stroke,2024-09-20,18,94923.99,PWD Discount,Semi-Private,Admitted,2024-10-08
+PH-2024-0867,Rodrigo Lacson,26,Female,Orthopedics,Dr. Carina Cruz,Migraine,2024-09-20,11,19250.05,Cash,General,Admitted,2024-10-01
+PH-2024-0868,Teresita Morales,53,Male,Emergency,Dr. Hernando Torres,Stroke,2024-09-20,8,98949.72,Cash,ICU,Under Observation,2024-09-28
+PH-2024-0869,Carlo Padilla,29,Male,Pediatrics,Dr. Lorna Ramos,Fracture,2024-09-21,24,133925.76,Cash,ICU,Discharged,2024-10-15
+PH-2024-0870,Dante Dizon,22,Female,OB-GYN,Dr. Efren Reyes,Diabetes,2024-09-21,8,124130.2,PhilHealth,Private,Discharged,2024-09-29
+PH-2024-0871,Cristina Salas,58,Male,Neurology,Dr. Allan Flores,Asthma,2024-09-21,3,80301.36,PhilHealth,ICU,Transferred,2024-09-24
+PH-2024-0872,Rowena Sabio,31,Male,Neurology,Dr. Allan Flores,Fracture,2024-09-22,20,32408.48,PWD Discount,Private,Discharged,2024-10-12
+PH-2024-0873,Bong Ibarra,62,Female,General Medicine,Dr. Maribel Santos,Asthma,2024-09-22,23,25521.45,Cash,General,Discharged,2024-10-15
+PH-2024-0874,Rudy Ibarra,43,Male,Cardiology,Dr. Hernando Torres,Stroke,2024-09-22,13,88860.73,HMO,ICU,Discharged,2024-10-05
+PH-2024-0875,Renato Evangelista,70,Female,Emergency,Dr. Efren Reyes,Migraine,2024-09-23,21,19517.27,HMO,General,Discharged,2024-10-14
+PH-2024-0876,Cristina Aquino,21,Male,Neurology,Dr. Carina Cruz,Asthma,2024-09-23,25,68798.93,Cash,General,Discharged,2024-10-18
+PH-2024-0877,Sofia Salas,75,Female,Emergency,Dr. Roberto Garcia,Fracture,2024-09-23,3,138099.44,PhilHealth,General,Discharged,2024-09-26
+PH-2024-0878,Eduardo Cruz,5,Female,OB-GYN,Dr. Carina Cruz,Dengue,2024-09-23,8,83235.78,Senior Citizen Discount,General,Discharged,2024-10-01
+PH-2024-0879,Miguel Tolentino,38,Female,Pediatrics,Dr. Efren Reyes,Fracture,2024-09-24,29,47933.23,PhilHealth,Private,Under Observation,2024-10-23
+PH-2024-0880,Ana Reyes,68,Male,Cardiology,Dr. Maribel Santos,Migraine,2024-09-24,6,32800.11,Cash,General,Discharged,2024-09-30
+PH-2024-0881,Rudy Dimaculangan,69,Female,Orthopedics,Dr. Patricia Villanueva,Stroke,2024-09-24,8,109879.33,PhilHealth,General,Discharged,2024-10-02
+PH-2024-0882,Norma Villanueva,87,Male,Emergency,Dr. Patricia Villanueva,Migraine,2024-09-25,28,15899.38,Senior Citizen Discount,ICU,Discharged,2024-10-23
+PH-2024-0883,Carlo Garcia,37,Male,Neurology,Dr. Efren Reyes,Pneumonia,2024-09-25,19,23798.04,Cash,General,Discharged,2024-10-14
+PH-2024-0884,Rudy Dimaculangan,30,Female,Emergency,Dr. Carina Cruz,Dengue,2024-09-25,29,90651.75,PWD Discount,General,Discharged,2024-10-24
+PH-2024-0885,Rosa Mendoza,18,Female,Pediatrics,Dr. Hernando Torres,Asthma,2024-09-26,10,7067.77,PWD Discount,General,Transferred,2024-10-06
+PH-2024-0886,Renato Pascual,71,Male,Neurology,Dr. Hernando Torres,Migraine,2024-09-26,4,23210.82,Cash,ICU,Discharged,2024-09-30
+PH-2024-0887,Maria Santos,81,Male,Emergency,Dr. Lorna Ramos,UTI,2024-09-26,1,134859.01,PWD Discount,Semi-Private,Deceased,2024-09-27
+PH-2024-0888,Armando Delos Reyes,22,Male,Dermatology,Dr. Patricia Villanueva,Hypertension,2024-09-27,19,97780.51,Cash,General,Deceased,2024-10-16
+PH-2024-0889,Alfredo Soriano,84,Female,Emergency,Dr. Josefina Mendoza,Heart Attack,2024-09-27,26,18817.67,PWD Discount,Private,Admitted,2024-10-23
+PH-2024-0890,Natividad Tolentino,10,Male,Dermatology,Dr. Josefina Mendoza,Heart Attack,2024-09-27,10,120333.52,PhilHealth,Semi-Private,Transferred,2024-10-07
+PH-2024-0891,Elena Liwanag,78,Female,Pediatrics,Dr. Hernando Torres,Stroke,2024-09-27,21,134645.01,Cash,Private,Under Observation,2024-10-18
+PH-2024-0892,Ana Ramos,85,Female,Neurology,Dr. Efren Reyes,Hypertension,2024-09-28,27,24074.73,Senior Citizen Discount,General,Under Observation,2024-10-25
+PH-2024-0893,Armando Villanueva,12,Male,Orthopedics,Dr. Lorna Ramos,Hypertension,2024-09-28,20,80903.9,PhilHealth,Semi-Private,Discharged,2024-10-18
+PH-2024-0894,Armando Tolentino,10,Male,Orthopedics,Dr. Hernando Torres,Fracture,2024-09-28,6,73206.61,PhilHealth,General,Discharged,2024-10-04
+PH-2024-0895,Carlo Dizon,64,Male,Pediatrics,Dr. Lorna Ramos,Pneumonia,2024-09-29,23,66840.25,Senior Citizen Discount,Private,Under Observation,2024-10-22
+PH-2024-0896,Cristina Castillo,63,Male,Dermatology,Dr. Carina Cruz,Migraine,2024-09-29,29,96879.2,HMO,Semi-Private,Deceased,2024-10-28
+PH-2024-0897,Cynthia Lim,36,Male,Emergency,Dr. Josefina Mendoza,Gastroenteritis,2024-09-29,4,100468.59,PWD Discount,Semi-Private,Under Observation,2024-10-03
+PH-2024-0898,Carla Sabio,80,Male,Orthopedics,Dr. Efren Reyes,Pneumonia,2024-09-30,16,24917.54,Senior Citizen Discount,ICU,Discharged,2024-10-16
+PH-2024-0899,Miguel Bautista,18,Female,OB-GYN,Dr. Maribel Santos,Diabetes,2024-09-30,9,61373.48,Senior Citizen Discount,ICU,Under Observation,2024-10-09
+PH-2024-0900,Maricel Aquino,44,Male,Neurology,Dr. Dante Bautista,UTI,2024-09-30,5,93340.03,HMO,ICU,Under Observation,2024-10-05
+PH-2024-0901,Victorino Torres,27,Male,Pediatrics,Dr. Hernando Torres,Asthma,2024-09-30,28,111262.96,HMO,General,Discharged,2024-10-28
+PH-2024-0902,Elena Ibarra,9,Male,Pediatrics,Dr. Dante Bautista,Gastroenteritis,2024-10-01,9,94613.67,HMO,General,Admitted,2024-10-10
+PH-2024-0903,Rudy Buenaventura,33,Female,General Medicine,Dr. Maribel Santos,Gastroenteritis,2024-10-01,2,88666.43,HMO,Private,Under Observation,2024-10-03
+PH-2024-0904,Ramon Morales,29,Female,Dermatology,Dr. Efren Reyes,Hypertension,2024-10-01,21,90136.32,HMO,Private,Discharged,2024-10-22
+PH-2024-0905,Herminio Lim,77,Female,OB-GYN,Dr. Josefina Mendoza,Migraine,2024-10-02,3,143159.32,PWD Discount,ICU,Admitted,2024-10-05
+PH-2024-0906,Rodrigo Torres,11,Male,OB-GYN,Dr. Lorna Ramos,Diabetes,2024-10-02,15,88439.2,Senior Citizen Discount,ICU,Discharged,2024-10-17
+PH-2024-0907,Luz Salazar,75,Female,Pediatrics,Dr. Patricia Villanueva,Fracture,2024-10-02,12,15296.56,PhilHealth,Semi-Private,Discharged,2024-10-14
+PH-2024-0908,Renato Aquino,46,Female,Pediatrics,Dr. Roberto Garcia,Asthma,2024-10-03,14,108371.19,Senior Citizen Discount,General,Under Observation,2024-10-17
+PH-2024-0909,Carlo Ocampo,77,Female,Emergency,Dr. Carina Cruz,UTI,2024-10-03,9,47062.78,Senior Citizen Discount,ICU,Discharged,2024-10-12
+PH-2024-0910,Eduardo Aguilar,78,Female,Neurology,Dr. Carina Cruz,Hypertension,2024-10-03,22,132287.8,Cash,General,Discharged,2024-10-25
+PH-2024-0911,Ricardo Abad,33,Female,Neurology,Dr. Lorna Ramos,Gastroenteritis,2024-10-04,12,14360.44,Senior Citizen Discount,General,Discharged,2024-10-16
+PH-2024-0912,Miguel Buenaventura,60,Male,Neurology,Dr. Lorna Ramos,UTI,2024-10-04,1,115257.69,HMO,Semi-Private,Transferred,2024-10-05
+PH-2024-0913,Rosa Mendoza,82,Female,Pediatrics,Dr. Roberto Garcia,Heart Attack,2024-10-04,11,71103.4,Senior Citizen Discount,General,Discharged,2024-10-15
+PH-2024-0914,Rowena Abad,25,Male,Dermatology,Dr. Maribel Santos,Hypertension,2024-10-04,10,129417.49,Senior Citizen Discount,ICU,Discharged,2024-10-14
+PH-2024-0915,Norma Santos,23,Female,Emergency,Dr. Allan Flores,Hypertension,2024-10-05,25,36229.83,HMO,Semi-Private,Discharged,2024-10-30
+PH-2024-0916,Herminio Manalaysay,5,Female,Orthopedics,Dr. Lorna Ramos,Hypertension,2024-10-05,18,115156.43,PhilHealth,Private,Under Observation,2024-10-23
+PH-2024-0917,Cristina Padilla,61,Male,Neurology,Dr. Dante Bautista,Appendicitis,2024-10-05,2,42271.27,HMO,Private,Admitted,2024-10-07
+PH-2024-0918,Jose Sabio,67,Female,Dermatology,Dr. Dante Bautista,Pneumonia,2024-10-06,28,110997.44,Senior Citizen Discount,General,Discharged,2024-11-03
+PH-2024-0919,Herminio Lacson,81,Female,Dermatology,Dr. Patricia Villanueva,Fracture,2024-10-06,12,54685.8,Cash,ICU,Discharged,2024-10-18
+PH-2024-0920,Miguel Macaraeg,77,Male,Pediatrics,Dr. Hernando Torres,Pneumonia,2024-10-06,5,47626.17,Cash,ICU,Discharged,2024-10-11
+PH-2024-0921,Ernesto Victorino,72,Male,General Medicine,Dr. Carina Cruz,Pneumonia,2024-10-07,2,85086.06,Senior Citizen Discount,ICU,Discharged,2024-10-09
+PH-2024-0922,Natividad Lacson,61,Male,Cardiology,Dr. Hernando Torres,Hypertension,2024-10-07,10,84269.61,PhilHealth,Semi-Private,Discharged,2024-10-17
+PH-2024-0923,Renato Ocampo,61,Male,Orthopedics,Dr. Hernando Torres,Fracture,2024-10-07,15,32033.53,PhilHealth,Private,Admitted,2024-10-22
+PH-2024-0924,Dalisay Liwanag,71,Female,General Medicine,Dr. Efren Reyes,Stroke,2024-10-07,3,104105.86,Cash,Semi-Private,Discharged,2024-10-10
+PH-2024-0925,Dionisio Aguilar,49,Female,Emergency,Dr. Hernando Torres,Asthma,2024-10-08,10,75670.86,PWD Discount,Semi-Private,Discharged,2024-10-18
+PH-2024-0926,Imelda Santos,35,Male,Cardiology,Dr. Maribel Santos,Heart Attack,2024-10-08,12,63059.27,PWD Discount,General,Under Observation,2024-10-20
+PH-2024-0927,Juan Manalaysay,9,Male,General Medicine,Dr. Maribel Santos,Fracture,2024-10-08,23,18891.05,PhilHealth,General,Admitted,2024-10-31
+PH-2024-0928,Jaime Evangelista,23,Female,Orthopedics,Dr. Efren Reyes,Appendicitis,2024-10-09,26,147458.02,Cash,General,Discharged,2024-11-04
+PH-2024-0929,Luz Delos Reyes,9,Female,Emergency,Dr. Maribel Santos,Diabetes,2024-10-09,26,117341.24,Senior Citizen Discount,Private,Discharged,2024-11-04
+PH-2024-0930,Jose Ocampo,62,Female,Dermatology,Dr. Roberto Garcia,Hypertension,2024-10-09,2,25749.14,PhilHealth,ICU,Discharged,2024-10-11
+PH-2024-0931,Rudy Ocampo,9,Female,Orthopedics,Dr. Dante Bautista,Gastroenteritis,2024-10-10,3,135571.31,PWD Discount,General,Discharged,2024-10-13
+PH-2024-0932,Renato Ramos,4,Female,General Medicine,Dr. Hernando Torres,Diabetes,2024-10-10,18,147045.98,PWD Discount,Private,Discharged,2024-10-28
+PH-2024-0933,Carla Ocampo,14,Female,Pediatrics,Dr. Allan Flores,Stroke,2024-10-10,6,77335.21,Cash,General,Discharged,2024-10-16
+PH-2024-0934,Luz Liwanag,61,Female,General Medicine,Dr. Josefina Mendoza,UTI,2024-10-11,16,74730.4,HMO,ICU,Admitted,2024-10-27
+PH-2024-0935,Pilita Villanueva,38,Female,OB-GYN,Dr. Carina Cruz,UTI,2024-10-11,28,111518.4,PWD Discount,Semi-Private,Discharged,2024-11-08
+PH-2024-0936,Dionisio Tolentino,67,Female,Cardiology,Dr. Josefina Mendoza,Stroke,2024-10-11,7,91759.63,Senior Citizen Discount,Semi-Private,Discharged,2024-10-18
+PH-2024-0937,Miguel Pascual,31,Male,Cardiology,Dr. Dante Bautista,Asthma,2024-10-11,19,60989.03,HMO,General,Admitted,2024-10-30
+PH-2024-0938,Nestor Abad,11,Male,General Medicine,Dr. Efren Reyes,Fracture,2024-10-12,15,37357.53,HMO,Semi-Private,Discharged,2024-10-27
+PH-2024-0939,Emmanuel Dimaculangan,20,Female,Pediatrics,Dr. Efren Reyes,Heart Attack,2024-10-12,23,87778.1,PWD Discount,ICU,Discharged,2024-11-04
+PH-2024-0940,Dionisio Sabio,62,Male,Cardiology,Dr. Patricia Villanueva,Pneumonia,2024-10-12,25,146319.75,Senior Citizen Discount,General,Discharged,2024-11-06
+PH-2024-0941,Gina Castillo,65,Male,Orthopedics,Dr. Patricia Villanueva,Migraine,2024-10-13,18,134770.18,PWD Discount,Private,Admitted,2024-10-31
+PH-2024-0942,Teresita Buenaventura,57,Female,General Medicine,Dr. Josefina Mendoza,Gastroenteritis,2024-10-13,23,50133.61,HMO,Private,Admitted,2024-11-05
+PH-2024-0943,Sofia Reyes,79,Female,Neurology,Dr. Josefina Mendoza,Heart Attack,2024-10-13,17,18961.98,PWD Discount,General,Discharged,2024-10-30
+PH-2024-0944,Maricel Espiritu,49,Female,Neurology,Dr. Dante Bautista,Appendicitis,2024-10-14,17,136503.82,Senior Citizen Discount,Semi-Private,Under Observation,2024-10-31
+PH-2024-0945,Carlo Padilla,25,Male,Emergency,Dr. Maribel Santos,Stroke,2024-10-14,6,86469.8,PWD Discount,General,Transferred,2024-10-20
+PH-2024-0946,Arnel Torres,45,Male,Neurology,Dr. Hernando Torres,Dengue,2024-10-14,18,15859.44,HMO,Private,Transferred,2024-11-01
+PH-2024-0947,Bong Morales,56,Female,Emergency,Dr. Josefina Mendoza,Dengue,2024-10-14,8,49157.18,HMO,General,Discharged,2024-10-22
+PH-2024-0948,Alfredo Macapagal,57,Female,General Medicine,Dr. Roberto Garcia,Diabetes,2024-10-15,29,124169.39,PWD Discount,ICU,Under Observation,2024-11-13
+PH-2024-0949,Ana Liwanag,2,Male,Orthopedics,Dr. Efren Reyes,UTI,2024-10-15,21,15442.32,HMO,ICU,Discharged,2024-11-05
+PH-2024-0950,Rowena Ocampo,22,Male,Orthopedics,Dr. Patricia Villanueva,Diabetes,2024-10-15,29,67143.81,PWD Discount,ICU,Discharged,2024-11-13
+PH-2024-0951,Juan Delos Reyes,46,Female,Dermatology,Dr. Efren Reyes,Heart Attack,2024-10-16,3,20064.71,Senior Citizen Discount,Semi-Private,Discharged,2024-10-19
+PH-2024-0952,Marites Castillo,30,Male,General Medicine,Dr. Carina Cruz,Appendicitis,2024-10-16,23,133603.75,PWD Discount,General,Under Observation,2024-11-08
+PH-2024-0953,Analisa Mendoza,69,Female,OB-GYN,Dr. Josefina Mendoza,Asthma,2024-10-16,5,17781.46,PhilHealth,Semi-Private,Admitted,2024-10-21
+PH-2024-0954,Ramon Salazar,4,Male,Emergency,Dr. Hernando Torres,Asthma,2024-10-17,15,143169.05,Cash,Semi-Private,Admitted,2024-11-01
+PH-2024-0955,Juan Abad,80,Female,Dermatology,Dr. Roberto Garcia,UTI,2024-10-17,2,87906.91,PWD Discount,Semi-Private,Under Observation,2024-10-19
+PH-2024-0956,Nestor Morales,47,Male,Neurology,Dr. Hernando Torres,Dengue,2024-10-17,8,68930.21,PWD Discount,Semi-Private,Discharged,2024-10-25
+PH-2024-0957,Norma Morales,2,Female,Cardiology,Dr. Lorna Ramos,UTI,2024-10-18,20,58125.94,PhilHealth,Semi-Private,Under Observation,2024-11-07
+PH-2024-0958,Marites Salazar,38,Female,Cardiology,Dr. Patricia Villanueva,UTI,2024-10-18,1,109199.36,PWD Discount,Semi-Private,Discharged,2024-10-19
+PH-2024-0959,Luz Bautista,8,Female,General Medicine,Dr. Patricia Villanueva,Diabetes,2024-10-18,25,85746.45,PWD Discount,General,Admitted,2024-11-12
+PH-2024-0960,Nestor Bautista,72,Female,Pediatrics,Dr. Lorna Ramos,Appendicitis,2024-10-18,18,60560.54,Cash,Semi-Private,Discharged,2024-11-05
+PH-2024-0961,Ramon Torres,65,Male,Cardiology,Dr. Roberto Garcia,Asthma,2024-10-19,23,82765.58,Cash,General,Discharged,2024-11-11
+PH-2024-0962,Renato Buenaventura,18,Male,Emergency,Dr. Roberto Garcia,Fracture,2024-10-19,11,84116.97,PhilHealth,General,Discharged,2024-10-30
+PH-2024-0963,Juan Dizon,38,Female,Neurology,Dr. Lorna Ramos,Asthma,2024-10-19,17,50282.19,HMO,ICU,Discharged,2024-11-05
+PH-2024-0964,Carlo Dimaculangan,76,Male,Orthopedics,Dr. Patricia Villanueva,Fracture,2024-10-20,10,134680.13,PWD Discount,ICU,Discharged,2024-10-30
+PH-2024-0965,Ramon Ramos,44,Female,Cardiology,Dr. Maribel Santos,Heart Attack,2024-10-20,1,117789.67,PhilHealth,ICU,Under Observation,2024-10-21
+PH-2024-0966,Norma Dimaculangan,23,Male,Neurology,Dr. Allan Flores,Diabetes,2024-10-20,24,66280.58,Senior Citizen Discount,Private,Discharged,2024-11-13
+PH-2024-0967,Remedios Manalaysay,81,Male,Orthopedics,Dr. Dante Bautista,Dengue,2024-10-21,20,95396.11,PWD Discount,Private,Discharged,2024-11-10
+PH-2024-0968,Emmanuel Macaraeg,14,Male,Neurology,Dr. Allan Flores,Asthma,2024-10-21,12,81167.01,PhilHealth,Semi-Private,Under Observation,2024-11-02
+PH-2024-0969,Eduardo Garcia,62,Female,Cardiology,Dr. Allan Flores,Heart Attack,2024-10-21,27,126415.69,PhilHealth,ICU,Transferred,2024-11-17
+PH-2024-0970,Ramon Garcia,31,Female,Dermatology,Dr. Dante Bautista,Fracture,2024-10-21,20,53869.44,Senior Citizen Discount,Semi-Private,Under Observation,2024-11-10
+PH-2024-0971,Analisa Macapagal,69,Female,Cardiology,Dr. Efren Reyes,Heart Attack,2024-10-22,19,70065.46,Cash,ICU,Discharged,2024-11-10
+PH-2024-0972,Arnel Liwanag,37,Male,Cardiology,Dr. Maribel Santos,Heart Attack,2024-10-22,13,99874.19,HMO,ICU,Under Observation,2024-11-04
+PH-2024-0973,Luz Padilla,68,Female,Neurology,Dr. Allan Flores,Appendicitis,2024-10-22,19,58407.44,PWD Discount,General,Discharged,2024-11-10
+PH-2024-0974,Jocelyn Castillo,58,Male,Emergency,Dr. Roberto Garcia,Heart Attack,2024-10-23,26,137057.5,HMO,Private,Discharged,2024-11-18
+PH-2024-0975,Analisa Abad,3,Female,Orthopedics,Dr. Carina Cruz,Appendicitis,2024-10-23,1,83548.59,Cash,Private,Admitted,2024-10-24
+PH-2024-0976,Ronaldo Buenaventura,77,Male,Pediatrics,Dr. Patricia Villanueva,Fracture,2024-10-23,26,59932.32,Cash,Semi-Private,Discharged,2024-11-18
+PH-2024-0977,Renato Espiritu,65,Male,Cardiology,Dr. Hernando Torres,Diabetes,2024-10-24,13,139868.79,PhilHealth,Private,Admitted,2024-11-06
+PH-2024-0978,Armando Buenaventura,41,Male,Orthopedics,Dr. Maribel Santos,Dengue,2024-10-24,14,97394.01,PhilHealth,Private,Admitted,2024-11-07
+PH-2024-0979,Rowena Macapagal,73,Male,Neurology,Dr. Efren Reyes,Stroke,2024-10-24,22,131415.08,Senior Citizen Discount,Private,Discharged,2024-11-15
+PH-2024-0980,Emmanuel Abad,49,Male,Dermatology,Dr. Maribel Santos,Dengue,2024-10-25,17,16120.32,Senior Citizen Discount,Semi-Private,Transferred,2024-11-11
+PH-2024-0981,Gina Macapagal,13,Male,Cardiology,Dr. Hernando Torres,Pneumonia,2024-10-25,15,42058.96,PhilHealth,ICU,Discharged,2024-11-09
+PH-2024-0982,Armando Morales,69,Female,Neurology,Dr. Josefina Mendoza,Diabetes,2024-10-25,28,99534.44,Cash,Semi-Private,Under Observation,2024-11-22
+PH-2024-0983,Marites Liwanag,77,Female,Neurology,Dr. Lorna Ramos,Diabetes,2024-10-25,29,18974.84,PhilHealth,ICU,Deceased,2024-11-23
+PH-2024-0984,Juan Santos,56,Female,General Medicine,Dr. Allan Flores,Stroke,2024-10-26,19,128465.68,PWD Discount,ICU,Discharged,2024-11-14
+PH-2024-0985,Herminio Ocampo,10,Female,Pediatrics,Dr. Allan Flores,Asthma,2024-10-26,16,67887.42,Cash,General,Admitted,2024-11-11
+PH-2024-0986,Rudy Buenaventura,72,Male,General Medicine,Dr. Hernando Torres,Dengue,2024-10-26,11,146100.6,HMO,General,Discharged,2024-11-06
+PH-2024-0987,Evelyn Garcia,80,Male,Neurology,Dr. Maribel Santos,Heart Attack,2024-10-27,27,102793.17,Senior Citizen Discount,ICU,Discharged,2024-11-23
+PH-2024-0988,Cynthia Espiritu,41,Female,Cardiology,Dr. Josefina Mendoza,UTI,2024-10-27,29,21870.16,PhilHealth,Private,Transferred,2024-11-25
+PH-2024-0989,Bong Lim,87,Male,Orthopedics,Dr. Roberto Garcia,Gastroenteritis,2024-10-27,20,57980.71,PhilHealth,Semi-Private,Transferred,2024-11-16
+PH-2024-0990,Cristina Buenaventura,23,Female,Neurology,Dr. Josefina Mendoza,Asthma,2024-10-28,11,86738.49,HMO,Private,Admitted,2024-11-08
+PH-2024-0991,Cristina Garcia,42,Male,Dermatology,Dr. Efren Reyes,Gastroenteritis,2024-10-28,16,51231.16,PhilHealth,General,Discharged,2024-11-13
+PH-2024-0992,Remedios Villanueva,45,Male,Orthopedics,Dr. Patricia Villanueva,Dengue,2024-10-28,22,28017.53,PWD Discount,Private,Admitted,2024-11-19
+PH-2024-0993,Remedios Aquino,43,Male,Dermatology,Dr. Roberto Garcia,Gastroenteritis,2024-10-28,13,132373.89,Cash,Semi-Private,Discharged,2024-11-10
+PH-2024-0994,Dalisay Victorino,14,Female,Cardiology,Dr. Patricia Villanueva,Appendicitis,2024-10-29,12,76208.53,PWD Discount,Semi-Private,Admitted,2024-11-10
+PH-2024-0995,Remedios Morales,39,Male,Pediatrics,Dr. Maribel Santos,Stroke,2024-10-29,26,92417.83,Cash,General,Under Observation,2024-11-24
+PH-2024-0996,Cynthia Evangelista,21,Female,General Medicine,Dr. Patricia Villanueva,Gastroenteritis,2024-10-29,1,83407.65,Senior Citizen Discount,ICU,Discharged,2024-10-30
+PH-2024-0997,Ronaldo Ramos,35,Male,Neurology,Dr. Josefina Mendoza,UTI,2024-10-30,25,59842.15,PhilHealth,Semi-Private,Discharged,2024-11-24
+PH-2024-0998,Rowena Macapagal,65,Male,General Medicine,Dr. Dante Bautista,Asthma,2024-10-30,1,117974.94,HMO,ICU,Admitted,2024-10-31
+PH-2024-0999,Edwin Lacson,52,Female,Emergency,Dr. Carina Cruz,Heart Attack,2024-10-30,8,36971.09,PhilHealth,ICU,Under Observation,2024-11-07
+PH-2024-1000,Natividad Dizon,22,Male,Dermatology,Dr. Lorna Ramos,Pneumonia,2024-10-31,17,130851.79,HMO,General,Under Observation,2024-11-17
+PH-2024-1001,Dante Padilla,74,Male,Dermatology,Dr. Hernando Torres,Heart Attack,2024-10-31,15,104399.62,Senior Citizen Discount,ICU,Discharged,2024-11-15
+PH-2024-1002,Charito Dizon,80,Male,Emergency,Dr. Josefina Mendoza,Migraine,2024-10-31,6,13007.02,Senior Citizen Discount,ICU,Discharged,2024-11-06
+PH-2024-1003,Natividad Manalaysay,32,Male,General Medicine,Dr. Lorna Ramos,Heart Attack,2024-11-01,27,106353.96,PWD Discount,Private,Discharged,2024-11-28
+PH-2024-1004,Pilita Delos Reyes,33,Female,Dermatology,Dr. Efren Reyes,Diabetes,2024-11-01,8,62720.43,Cash,Private,Transferred,2024-11-09
+PH-2024-1005,Jaime Ocampo,72,Male,Pediatrics,Dr. Roberto Garcia,Dengue,2024-11-01,15,127848.37,Cash,Private,Discharged,2024-11-16
+PH-2024-1006,Armando Soriano,69,Female,Cardiology,Dr. Carina Cruz,Gastroenteritis,2024-11-01,28,55136.46,Cash,Semi-Private,Discharged,2024-11-29
+PH-2024-1007,Dionisio Lim,87,Female,Neurology,Dr. Patricia Villanueva,Migraine,2024-11-02,20,118526.3,Senior Citizen Discount,Semi-Private,Admitted,2024-11-22
+PH-2024-1008,Gina Evangelista,73,Female,OB-GYN,Dr. Patricia Villanueva,Pneumonia,2024-11-02,18,15278.11,PWD Discount,ICU,Discharged,2024-11-20
+PH-2024-1009,Ronaldo Padilla,15,Female,Emergency,Dr. Dante Bautista,Asthma,2024-11-02,17,89043.05,Senior Citizen Discount,General,Under Observation,2024-11-19
+PH-2024-1010,Sofia Delos Reyes,4,Male,Cardiology,Dr. Carina Cruz,Hypertension,2024-11-03,3,21719.28,HMO,Private,Discharged,2024-11-06
+PH-2024-1011,Alfredo Cruz,64,Male,Pediatrics,Dr. Roberto Garcia,Heart Attack,2024-11-03,23,131595.23,HMO,ICU,Admitted,2024-11-26
+PH-2024-1012,Carlo Villanueva,86,Male,Orthopedics,Dr. Patricia Villanueva,Appendicitis,2024-11-03,18,45948.05,PWD Discount,General,Deceased,2024-11-21
+PH-2024-1013,Ronaldo Morales,1,Female,OB-GYN,Dr. Allan Flores,Gastroenteritis,2024-11-04,25,118749.47,HMO,General,Under Observation,2024-11-29
+PH-2024-1014,Norma Buenaventura,17,Male,General Medicine,Dr. Efren Reyes,Fracture,2024-11-04,2,113739.69,PWD Discount,Private,Admitted,2024-11-06
+PH-2024-1015,Edwin Torres,18,Male,General Medicine,Dr. Efren Reyes,Asthma,2024-11-04,15,44375.16,HMO,General,Discharged,2024-11-19
+PH-2024-1016,Miguel Espiritu,76,Female,OB-GYN,Dr. Carina Cruz,Appendicitis,2024-11-04,3,59802.76,PWD Discount,Semi-Private,Under Observation,2024-11-07
+PH-2024-1017,Cristina Tolentino,79,Male,OB-GYN,Dr. Efren Reyes,UTI,2024-11-05,19,143910.99,HMO,Semi-Private,Discharged,2024-11-24
+PH-2024-1018,Carla Dimaculangan,20,Female,Neurology,Dr. Lorna Ramos,Appendicitis,2024-11-05,16,73639.64,PhilHealth,Private,Discharged,2024-11-21
+PH-2024-1019,Marites Dizon,24,Male,Cardiology,Dr. Efren Reyes,Gastroenteritis,2024-11-05,10,19874.09,Senior Citizen Discount,ICU,Discharged,2024-11-15
+PH-2024-1020,Jose Ramos,18,Male,Emergency,Dr. Roberto Garcia,Asthma,2024-11-06,24,129595.1,HMO,General,Discharged,2024-11-30
+PH-2024-1021,Teresita Ramos,85,Female,Neurology,Dr. Carina Cruz,Appendicitis,2024-11-06,17,108305.54,PWD Discount,Semi-Private,Admitted,2024-11-23
+PH-2024-1022,Gina Reyes,87,Female,Dermatology,Dr. Dante Bautista,Dengue,2024-11-06,5,110787.96,Cash,Private,Under Observation,2024-11-11
+PH-2024-1023,Teresita Salas,75,Female,Orthopedics,Dr. Patricia Villanueva,Stroke,2024-11-07,14,27459.04,HMO,ICU,Discharged,2024-11-21
+PH-2024-1024,Analisa Pascual,49,Female,Dermatology,Dr. Efren Reyes,Asthma,2024-11-07,13,77331.91,PhilHealth,Private,Admitted,2024-11-20
+PH-2024-1025,Felix Flores,5,Male,Emergency,Dr. Lorna Ramos,Fracture,2024-11-07,5,46191.71,PhilHealth,ICU,Discharged,2024-11-12
+PH-2024-1026,Pilita Manalaysay,29,Female,Dermatology,Dr. Roberto Garcia,Diabetes,2024-11-08,17,108265.61,HMO,General,Admitted,2024-11-25
+PH-2024-1027,Alfredo Dela Cruz,31,Female,General Medicine,Dr. Josefina Mendoza,Pneumonia,2024-11-08,6,35336.24,Cash,General,Under Observation,2024-11-14
+PH-2024-1028,Miguel Espiritu,8,Female,Neurology,Dr. Lorna Ramos,Fracture,2024-11-08,21,140642.1,PhilHealth,Private,Discharged,2024-11-29
+PH-2024-1029,Elena Reyes,2,Female,Orthopedics,Dr. Lorna Ramos,Stroke,2024-11-08,8,37633.17,Cash,General,Under Observation,2024-11-16
+PH-2024-1030,Evelyn Tolentino,22,Male,Emergency,Dr. Allan Flores,UTI,2024-11-09,14,95597.97,Cash,Semi-Private,Admitted,2024-11-23
+PH-2024-1031,Rudy Delos Reyes,34,Female,Pediatrics,Dr. Dante Bautista,Hypertension,2024-11-09,2,72764.84,Cash,Private,Discharged,2024-11-11
+PH-2024-1032,Victorino Ocampo,45,Female,Orthopedics,Dr. Josefina Mendoza,Dengue,2024-11-09,27,139323.99,HMO,General,Under Observation,2024-12-06
+PH-2024-1033,Nestor Liwanag,69,Female,Emergency,Dr. Allan Flores,Asthma,2024-11-10,1,106009.97,Cash,Private,Discharged,2024-11-11
+PH-2024-1034,Miguel Ocampo,17,Female,Orthopedics,Dr. Efren Reyes,Heart Attack,2024-11-10,16,69536.1,Cash,General,Under Observation,2024-11-26
+PH-2024-1035,Felix Lim,10,Male,Neurology,Dr. Carina Cruz,Migraine,2024-11-10,27,65191.23,Cash,General,Discharged,2024-12-07
+PH-2024-1036,Ronaldo Bautista,82,Female,Dermatology,Dr. Dante Bautista,Pneumonia,2024-11-11,14,48023.33,Senior Citizen Discount,ICU,Under Observation,2024-11-25
+PH-2024-1037,Luz Ramos,38,Female,Dermatology,Dr. Patricia Villanueva,Gastroenteritis,2024-11-11,12,117770.54,PWD Discount,Private,Under Observation,2024-11-23
+PH-2024-1038,Ricardo Macaraeg,30,Female,Pediatrics,Dr. Josefina Mendoza,Gastroenteritis,2024-11-11,8,50369.89,PhilHealth,General,Discharged,2024-11-19
+PH-2024-1039,Herminio Dizon,18,Female,Emergency,Dr. Efren Reyes,Migraine,2024-11-11,12,115896.21,Senior Citizen Discount,Semi-Private,Admitted,2024-11-23
+PH-2024-1040,Luz Lacson,55,Female,Neurology,Dr. Efren Reyes,Asthma,2024-11-12,2,31042.29,Senior Citizen Discount,Semi-Private,Discharged,2024-11-14
+PH-2024-1041,Remedios Manalaysay,64,Male,Emergency,Dr. Josefina Mendoza,Migraine,2024-11-12,6,109409.98,PWD Discount,General,Admitted,2024-11-18
+PH-2024-1042,Juan Macaraeg,29,Female,Emergency,Dr. Hernando Torres,Migraine,2024-11-12,23,128657.19,Cash,Private,Discharged,2024-12-05
+PH-2024-1043,Pilita Flores,77,Female,Dermatology,Dr. Allan Flores,Fracture,2024-11-13,25,109729.03,Senior Citizen Discount,General,Discharged,2024-12-08
+PH-2024-1044,Norma Lacson,45,Female,Emergency,Dr. Roberto Garcia,UTI,2024-11-13,27,42702.89,HMO,Private,Transferred,2024-12-10
+PH-2024-1045,Dante Victorino,49,Female,Cardiology,Dr. Efren Reyes,Migraine,2024-11-13,21,115818.28,Cash,Semi-Private,Under Observation,2024-12-04
+PH-2024-1046,Dante Macaraeg,36,Female,Neurology,Dr. Patricia Villanueva,Dengue,2024-11-14,1,93163.21,PhilHealth,Semi-Private,Discharged,2024-11-15
+PH-2024-1047,Luz Aguilar,77,Male,Orthopedics,Dr. Efren Reyes,Fracture,2024-11-14,7,35501.88,PWD Discount,ICU,Discharged,2024-11-21
+PH-2024-1048,Dante Dimaculangan,49,Male,Dermatology,Dr. Josefina Mendoza,Dengue,2024-11-14,26,137361.3,PhilHealth,General,Discharged,2024-12-10
+PH-2024-1049,Ernesto Pascual,10,Female,Dermatology,Dr. Patricia Villanueva,Asthma,2024-11-15,20,95756.99,HMO,Private,Under Observation,2024-12-05
+PH-2024-1050,Dalisay Buenaventura,75,Female,Orthopedics,Dr. Efren Reyes,Fracture,2024-11-15,29,98926.87,Cash,General,Discharged,2024-12-14
+PH-2024-1051,Imelda Magno,73,Male,Orthopedics,Dr. Maribel Santos,UTI,2024-11-15,19,38559.5,HMO,Private,Discharged,2024-12-04
+PH-2024-1052,Elena Manalaysay,51,Male,Dermatology,Dr. Maribel Santos,Hypertension,2024-11-15,17,23665.15,PhilHealth,Semi-Private,Discharged,2024-12-02
+PH-2024-1053,Ana Cruz,1,Male,Dermatology,Dr. Allan Flores,Migraine,2024-11-16,2,67387.73,Senior Citizen Discount,Private,Discharged,2024-11-18
+PH-2024-1054,Rosa Delos Reyes,87,Female,Cardiology,Dr. Dante Bautista,Stroke,2024-11-16,13,125969.22,Senior Citizen Discount,General,Under Observation,2024-11-29
+PH-2024-1055,Armando Soriano,16,Male,Dermatology,Dr. Lorna Ramos,Diabetes,2024-11-16,11,50669.43,Cash,Semi-Private,Admitted,2024-11-27
+PH-2024-1056,Carla Dizon,46,Female,Emergency,Dr. Patricia Villanueva,Heart Attack,2024-11-17,11,117500.88,Senior Citizen Discount,General,Discharged,2024-11-28
+PH-2024-1057,Emmanuel Ocampo,31,Male,OB-GYN,Dr. Patricia Villanueva,Pneumonia,2024-11-17,17,9083.81,PhilHealth,ICU,Discharged,2024-12-04
+PH-2024-1058,Cynthia Cruz,12,Female,General Medicine,Dr. Roberto Garcia,Stroke,2024-11-17,9,123186.65,PWD Discount,General,Discharged,2024-11-26
+PH-2024-1059,Ana Santos,71,Female,Emergency,Dr. Josefina Mendoza,Stroke,2024-11-18,3,129656.45,Cash,General,Discharged,2024-11-21
+PH-2024-1060,Nestor Tolentino,40,Female,Orthopedics,Dr. Maribel Santos,Gastroenteritis,2024-11-18,8,8701.73,PhilHealth,Private,Admitted,2024-11-26
+PH-2024-1061,Norma Tolentino,22,Male,Cardiology,Dr. Hernando Torres,Asthma,2024-11-18,18,88712.72,HMO,ICU,Admitted,2024-12-06
+PH-2024-1062,Ana Abad,41,Male,Pediatrics,Dr. Efren Reyes,Appendicitis,2024-11-18,16,77067.39,PWD Discount,Semi-Private,Discharged,2024-12-04
+PH-2024-1063,Alfredo Ramos,82,Male,OB-GYN,Dr. Maribel Santos,Asthma,2024-11-19,14,126666.07,HMO,ICU,Admitted,2024-12-03
+PH-2024-1064,Rodrigo Manalaysay,16,Male,Orthopedics,Dr. Efren Reyes,Fracture,2024-11-19,26,57988.18,PWD Discount,General,Discharged,2024-12-15
+PH-2024-1065,Rosa Castillo,45,Male,Pediatrics,Dr. Maribel Santos,Pneumonia,2024-11-19,7,57923.98,PhilHealth,Private,Discharged,2024-11-26
+PH-2024-1066,Teresita Salazar,1,Male,Emergency,Dr. Roberto Garcia,UTI,2024-11-20,26,39905.19,Senior Citizen Discount,Private,Discharged,2024-12-16
+PH-2024-1067,Victorino Liwanag,8,Female,General Medicine,Dr. Roberto Garcia,Stroke,2024-11-20,21,23768.86,HMO,Private,Admitted,2024-12-11
+PH-2024-1068,Liza Delos Reyes,77,Male,Emergency,Dr. Carina Cruz,Asthma,2024-11-20,23,64574.89,Cash,Semi-Private,Admitted,2024-12-13
+PH-2024-1069,Eduardo Castillo,46,Female,General Medicine,Dr. Dante Bautista,Appendicitis,2024-11-21,9,79677.55,Senior Citizen Discount,ICU,Under Observation,2024-11-30
+PH-2024-1070,Carlo Padilla,49,Male,General Medicine,Dr. Allan Flores,Migraine,2024-11-21,18,114095.74,PhilHealth,Private,Discharged,2024-12-09
+PH-2024-1071,Cristina Evangelista,28,Female,General Medicine,Dr. Hernando Torres,Dengue,2024-11-21,8,100790.85,Senior Citizen Discount,General,Under Observation,2024-11-29
+PH-2024-1072,Victorino Evangelista,31,Male,Cardiology,Dr. Roberto Garcia,Hypertension,2024-11-22,11,119810.68,HMO,Private,Discharged,2024-12-03
+PH-2024-1073,Maricel Buenaventura,52,Female,OB-GYN,Dr. Dante Bautista,Migraine,2024-11-22,10,59643.61,HMO,Private,Transferred,2024-12-02
+PH-2024-1074,Norma Macaraeg,77,Female,General Medicine,Dr. Carina Cruz,UTI,2024-11-22,28,124789.52,PWD Discount,Private,Discharged,2024-12-20
+PH-2024-1075,Carla Reyes,78,Female,Pediatrics,Dr. Carina Cruz,Fracture,2024-11-22,6,19034.5,HMO,Semi-Private,Under Observation,2024-11-28
+PH-2024-1076,Miguel Lacson,62,Female,Neurology,Dr. Hernando Torres,Appendicitis,2024-11-23,27,130734.01,Senior Citizen Discount,General,Under Observation,2024-12-20
+PH-2024-1077,Renato Dimaculangan,82,Female,General Medicine,Dr. Lorna Ramos,Gastroenteritis,2024-11-23,9,27604.52,Cash,General,Admitted,2024-12-02
+PH-2024-1078,Bong Padilla,73,Male,Neurology,Dr. Patricia Villanueva,Diabetes,2024-11-23,7,59183.02,PWD Discount,Private,Transferred,2024-11-30
+PH-2024-1079,Miguel Ramos,63,Female,Dermatology,Dr. Lorna Ramos,Appendicitis,2024-11-24,18,5758.27,PWD Discount,Semi-Private,Discharged,2024-12-12
+PH-2024-1080,Ernesto Macapagal,14,Female,Orthopedics,Dr. Patricia Villanueva,Diabetes,2024-11-24,15,61174.12,HMO,General,Discharged,2024-12-09
+PH-2024-1081,Dante Ramos,22,Female,Dermatology,Dr. Hernando Torres,Dengue,2024-11-24,1,14744.22,Senior Citizen Discount,ICU,Discharged,2024-11-25
+PH-2024-1082,Dionisio Castillo,38,Male,Emergency,Dr. Roberto Garcia,Appendicitis,2024-11-25,24,111107.51,Cash,Private,Discharged,2024-12-19
+PH-2024-1083,Alfredo Pascual,29,Female,Dermatology,Dr. Roberto Garcia,Dengue,2024-11-25,1,65541.42,Senior Citizen Discount,Private,Under Observation,2024-11-26
+PH-2024-1084,Herminio Morales,5,Male,OB-GYN,Dr. Allan Flores,Heart Attack,2024-11-25,8,103203.15,Senior Citizen Discount,Semi-Private,Transferred,2024-12-03
+PH-2024-1085,Carlo Macaraeg,69,Female,Emergency,Dr. Dante Bautista,Heart Attack,2024-11-25,1,104539.85,Cash,Semi-Private,Transferred,2024-11-26
+PH-2024-1086,Rowena Victorino,30,Female,Cardiology,Dr. Patricia Villanueva,Stroke,2024-11-26,28,80868.87,PWD Discount,Private,Discharged,2024-12-24
+PH-2024-1087,Emmanuel Salas,65,Female,Dermatology,Dr. Lorna Ramos,Fracture,2024-11-26,28,24451.44,PhilHealth,ICU,Under Observation,2024-12-24
+PH-2024-1088,Ricardo Evangelista,3,Male,General Medicine,Dr. Allan Flores,Dengue,2024-11-26,4,43400.79,HMO,Private,Discharged,2024-11-30
+PH-2024-1089,Arnel Lacson,35,Male,Neurology,Dr. Lorna Ramos,Diabetes,2024-11-27,27,141338.15,Senior Citizen Discount,Semi-Private,Under Observation,2024-12-24
+PH-2024-1090,Norma Aquino,78,Male,OB-GYN,Dr. Hernando Torres,Gastroenteritis,2024-11-27,17,83457.32,PhilHealth,General,Deceased,2024-12-14
+PH-2024-1091,Luz Santos,86,Male,OB-GYN,Dr. Allan Flores,Asthma,2024-11-27,21,24910.91,HMO,Semi-Private,Discharged,2024-12-18
+PH-2024-1092,Victorino Magno,56,Male,Cardiology,Dr. Dante Bautista,Appendicitis,2024-11-28,1,115145.8,Cash,General,Discharged,2024-11-29
+PH-2024-1093,Nestor Manalaysay,7,Male,Emergency,Dr. Carina Cruz,Diabetes,2024-11-28,28,92228.3,HMO,Semi-Private,Transferred,2024-12-26
+PH-2024-1094,Charito Ocampo,71,Female,General Medicine,Dr. Patricia Villanueva,Asthma,2024-11-28,9,136603.78,PWD Discount,ICU,Admitted,2024-12-07
+PH-2024-1095,Renato Salazar,60,Male,Emergency,Dr. Lorna Ramos,Hypertension,2024-11-29,23,40097.34,HMO,ICU,Discharged,2024-12-22
+PH-2024-1096,Cristina Delos Reyes,11,Female,Pediatrics,Dr. Efren Reyes,Pneumonia,2024-11-29,3,22832.92,Senior Citizen Discount,ICU,Discharged,2024-12-02
+PH-2024-1097,Jocelyn Manalaysay,23,Male,Pediatrics,Dr. Patricia Villanueva,Stroke,2024-11-29,7,69505.2,Senior Citizen Discount,Private,Admitted,2024-12-06
+PH-2024-1098,Eduardo Torres,40,Female,Dermatology,Dr. Patricia Villanueva,Diabetes,2024-11-29,3,38651.52,PhilHealth,Semi-Private,Admitted,2024-12-02
+PH-2024-1099,Rowena Bautista,48,Male,Dermatology,Dr. Hernando Torres,Fracture,2024-11-30,17,143091.81,HMO,General,Under Observation,2024-12-17
+PH-2024-1100,Felix Ocampo,1,Female,Dermatology,Dr. Carina Cruz,UTI,2024-11-30,18,94524.13,PWD Discount,ICU,Discharged,2024-12-18
+PH-2024-1101,Eduardo Garcia,76,Male,General Medicine,Dr. Roberto Garcia,Appendicitis,2024-11-30,14,145692.7,Senior Citizen Discount,Semi-Private,Discharged,2024-12-14
+PH-2024-1102,Liza Ramos,81,Female,OB-GYN,Dr. Carina Cruz,Appendicitis,2024-12-01,14,84391.73,PWD Discount,Semi-Private,Under Observation,2024-12-15
+PH-2024-1103,Evelyn Bautista,35,Male,Dermatology,Dr. Patricia Villanueva,Dengue,2024-12-01,23,110573.48,PhilHealth,General,Discharged,2024-12-24
+PH-2024-1104,Dalisay Garcia,53,Female,OB-GYN,Dr. Lorna Ramos,Heart Attack,2024-12-01,29,139140.07,PhilHealth,Semi-Private,Discharged,2024-12-30
+PH-2024-1105,Dante Morales,59,Male,General Medicine,Dr. Dante Bautista,Diabetes,2024-12-02,5,133767.84,Senior Citizen Discount,Private,Under Observation,2024-12-07
+PH-2024-1106,Evelyn Dela Cruz,46,Female,OB-GYN,Dr. Allan Flores,Heart Attack,2024-12-02,26,144666.24,Cash,Private,Discharged,2024-12-28
+PH-2024-1107,Teresita Evangelista,37,Female,Orthopedics,Dr. Lorna Ramos,Asthma,2024-12-02,16,24420.79,PhilHealth,ICU,Admitted,2024-12-18
+PH-2024-1108,Bong Ibarra,73,Male,Emergency,Dr. Efren Reyes,Stroke,2024-12-02,21,10921.38,Senior Citizen Discount,Semi-Private,Deceased,2024-12-23
+PH-2024-1109,Dante Liwanag,56,Male,Cardiology,Dr. Josefina Mendoza,Stroke,2024-12-03,18,23267.54,PhilHealth,Private,Admitted,2024-12-21
+PH-2024-1110,Analisa Delos Reyes,56,Male,Emergency,Dr. Maribel Santos,Heart Attack,2024-12-03,8,94499.01,Senior Citizen Discount,ICU,Under Observation,2024-12-11
+PH-2024-1111,Rudy Sabio,23,Male,Neurology,Dr. Roberto Garcia,Dengue,2024-12-03,23,107408.21,PWD Discount,Semi-Private,Discharged,2024-12-26
+PH-2024-1112,Felix Macaraeg,24,Female,Emergency,Dr. Carina Cruz,Dengue,2024-12-04,19,57111.15,HMO,Semi-Private,Under Observation,2024-12-23
+PH-2024-1113,Dionisio Aquino,28,Female,OB-GYN,Dr. Hernando Torres,Diabetes,2024-12-04,24,36784.89,PhilHealth,Semi-Private,Discharged,2024-12-28
+PH-2024-1114,Victorino Aguilar,78,Male,Dermatology,Dr. Hernando Torres,Gastroenteritis,2024-12-04,15,117738.23,Senior Citizen Discount,ICU,Admitted,2024-12-19
+PH-2024-1115,Norma Lacson,48,Male,OB-GYN,Dr. Carina Cruz,Fracture,2024-12-05,17,109620.31,PWD Discount,General,Discharged,2024-12-22
+PH-2024-1116,Felix Ramos,51,Male,Neurology,Dr. Carina Cruz,Pneumonia,2024-12-05,18,77310.89,Cash,Private,Discharged,2024-12-23
+PH-2024-1117,Miguel Flores,63,Male,Dermatology,Dr. Hernando Torres,UTI,2024-12-05,8,140000.07,PWD Discount,General,Admitted,2024-12-13
+PH-2024-1118,Herminio Ibarra,55,Female,Orthopedics,Dr. Maribel Santos,Pneumonia,2024-12-06,8,41258.82,HMO,General,Discharged,2024-12-14
+PH-2024-1119,Rodrigo Cruz,6,Male,Pediatrics,Dr. Lorna Ramos,Dengue,2024-12-06,19,107581.61,HMO,Private,Under Observation,2024-12-25
+PH-2024-1120,Jaime Dizon,45,Female,Cardiology,Dr. Hernando Torres,Migraine,2024-12-06,4,26547.49,PhilHealth,Semi-Private,Admitted,2024-12-10
+PH-2024-1121,Maricel Evangelista,23,Male,General Medicine,Dr. Roberto Garcia,Diabetes,2024-12-06,17,65954.57,PhilHealth,ICU,Admitted,2024-12-23
+PH-2024-1122,Carla Dela Cruz,22,Female,Pediatrics,Dr. Carina Cruz,Pneumonia,2024-12-07,1,14059.32,PhilHealth,Semi-Private,Discharged,2024-12-08
+PH-2024-1123,Luz Castillo,65,Male,Orthopedics,Dr. Hernando Torres,Pneumonia,2024-12-07,22,28330.27,Cash,ICU,Discharged,2024-12-29
+PH-2024-1124,Gina Navarro,37,Male,Orthopedics,Dr. Josefina Mendoza,Diabetes,2024-12-07,10,95644.19,PWD Discount,ICU,Under Observation,2024-12-17
+PH-2024-1125,Marites Reyes,39,Female,Dermatology,Dr. Patricia Villanueva,Fracture,2024-12-08,26,126909.21,HMO,Private,Under Observation,2025-01-03
+PH-2024-1126,Pilita Pascual,54,Male,OB-GYN,Dr. Josefina Mendoza,Dengue,2024-12-08,14,55052.99,HMO,Semi-Private,Discharged,2024-12-22
+PH-2024-1127,Natividad Lim,27,Male,Cardiology,Dr. Efren Reyes,Heart Attack,2024-12-08,25,134794.19,Cash,General,Transferred,2025-01-02
+PH-2024-1128,Analisa Delos Reyes,48,Male,Emergency,Dr. Hernando Torres,Diabetes,2024-12-09,17,72684.6,Cash,General,Discharged,2024-12-26
+PH-2024-1129,Victorino Tolentino,35,Male,OB-GYN,Dr. Maribel Santos,Stroke,2024-12-09,10,64459.83,PWD Discount,Private,Admitted,2024-12-19
+PH-2024-1130,Ernesto Garcia,51,Male,Orthopedics,Dr. Efren Reyes,Stroke,2024-12-09,2,100397.0,Cash,Semi-Private,Discharged,2024-12-11
+PH-2024-1131,Evelyn Cruz,23,Female,Neurology,Dr. Allan Flores,Pneumonia,2024-12-09,21,143347.33,HMO,ICU,Deceased,2024-12-30
+PH-2024-1132,Teresita Flores,13,Male,Neurology,Dr. Maribel Santos,Asthma,2024-12-10,17,109254.02,PWD Discount,Private,Admitted,2024-12-27
+PH-2024-1133,Pilita Magno,30,Male,OB-GYN,Dr. Hernando Torres,Stroke,2024-12-10,16,103354.51,PhilHealth,Private,Discharged,2024-12-26
+PH-2024-1134,Maria Pascual,45,Male,General Medicine,Dr. Maribel Santos,Hypertension,2024-12-10,15,122718.21,PhilHealth,Private,Discharged,2024-12-25
+PH-2024-1135,Dalisay Morales,61,Male,Pediatrics,Dr. Maribel Santos,Migraine,2024-12-11,11,43514.76,PhilHealth,Semi-Private,Discharged,2024-12-22
+PH-2024-1136,Emmanuel Salas,51,Male,Pediatrics,Dr. Maribel Santos,Gastroenteritis,2024-12-11,27,87404.51,Senior Citizen Discount,ICU,Discharged,2025-01-07
+PH-2024-1137,Bong Manalaysay,52,Female,Cardiology,Dr. Patricia Villanueva,Stroke,2024-12-11,26,47951.9,HMO,ICU,Discharged,2025-01-06
+PH-2024-1138,Rowena Delos Reyes,51,Female,OB-GYN,Dr. Hernando Torres,Fracture,2024-12-12,4,81556.31,HMO,General,Discharged,2024-12-16
+PH-2024-1139,Alfredo Villanueva,5,Female,Emergency,Dr. Maribel Santos,Fracture,2024-12-12,3,54800.28,Cash,ICU,Discharged,2024-12-15
+PH-2024-1140,Felix Flores,85,Female,Orthopedics,Dr. Roberto Garcia,Migraine,2024-12-12,20,80319.08,PhilHealth,General,Discharged,2025-01-01
+PH-2024-1141,Ronaldo Macaraeg,21,Male,Orthopedics,Dr. Carina Cruz,UTI,2024-12-13,6,58316.29,PWD Discount,Semi-Private,Discharged,2024-12-19
+PH-2024-1142,Nestor Lim,11,Female,Pediatrics,Dr. Josefina Mendoza,Stroke,2024-12-13,14,72441.27,PWD Discount,Private,Discharged,2024-12-27
+PH-2024-1143,Arnel Abad,6,Male,OB-GYN,Dr. Lorna Ramos,Heart Attack,2024-12-13,3,113935.17,HMO,Semi-Private,Discharged,2024-12-16
+PH-2024-1144,Jocelyn Soriano,44,Male,Cardiology,Dr. Hernando Torres,Diabetes,2024-12-13,1,115649.94,Cash,ICU,Discharged,2024-12-14
+PH-2024-1145,Ana Manalaysay,35,Male,OB-GYN,Dr. Hernando Torres,Gastroenteritis,2024-12-14,9,101211.77,Cash,Private,Discharged,2024-12-23
+PH-2024-1146,Analisa Dela Cruz,8,Female,Dermatology,Dr. Josefina Mendoza,Appendicitis,2024-12-14,7,73720.41,HMO,Private,Discharged,2024-12-21
+PH-2024-1147,Carlo Ocampo,49,Male,Dermatology,Dr. Josefina Mendoza,Gastroenteritis,2024-12-14,12,72664.34,Senior Citizen Discount,Semi-Private,Discharged,2024-12-26
+PH-2024-1148,Maria Padilla,81,Male,Dermatology,Dr. Allan Flores,Hypertension,2024-12-15,23,23379.75,HMO,ICU,Discharged,2025-01-07
+PH-2024-1149,Herminio Dizon,15,Male,OB-GYN,Dr. Allan Flores,Pneumonia,2024-12-15,1,77259.04,PWD Discount,ICU,Discharged,2024-12-16
+PH-2024-1150,Maria Dimaculangan,56,Male,Pediatrics,Dr. Maribel Santos,Stroke,2024-12-15,22,86873.8,Senior Citizen Discount,General,Admitted,2025-01-06
+PH-2024-1151,Liza Manalaysay,2,Female,Pediatrics,Dr. Maribel Santos,Appendicitis,2024-12-16,12,74836.36,PWD Discount,Private,Discharged,2024-12-28
+PH-2024-1152,Ramon Cruz,1,Female,Emergency,Dr. Lorna Ramos,Asthma,2024-12-16,2,85265.75,Cash,Semi-Private,Discharged,2024-12-18
+PH-2024-1153,Carlo Dela Cruz,47,Male,Emergency,Dr. Allan Flores,Migraine,2024-12-16,15,101686.58,HMO,Private,Admitted,2024-12-31
+PH-2024-1154,Cynthia Aquino,52,Male,Orthopedics,Dr. Patricia Villanueva,Pneumonia,2024-12-16,19,114455.26,Senior Citizen Discount,Private,Discharged,2025-01-04
+PH-2024-1155,Ronaldo Ocampo,32,Female,Emergency,Dr. Allan Flores,UTI,2024-12-17,24,31074.27,Senior Citizen Discount,ICU,Discharged,2025-01-10
+PH-2024-1156,Analisa Padilla,28,Male,General Medicine,Dr. Dante Bautista,Appendicitis,2024-12-17,4,51088.98,Senior Citizen Discount,ICU,Admitted,2024-12-21
+PH-2024-1157,Ronaldo Soriano,29,Male,Emergency,Dr. Efren Reyes,UTI,2024-12-17,11,140396.86,HMO,ICU,Discharged,2024-12-28
+PH-2024-1158,Renato Lacson,5,Male,Cardiology,Dr. Dante Bautista,Appendicitis,2024-12-18,3,6361.6,Cash,General,Discharged,2024-12-21
+PH-2024-1159,Rudy Flores,47,Male,Neurology,Dr. Patricia Villanueva,Appendicitis,2024-12-18,27,113598.68,PhilHealth,ICU,Admitted,2025-01-14
+PH-2024-1160,Rudy Castillo,83,Female,Dermatology,Dr. Maribel Santos,Asthma,2024-12-18,18,65785.5,PhilHealth,General,Discharged,2025-01-05
+PH-2024-1161,Cynthia Lacson,81,Male,Pediatrics,Dr. Hernando Torres,Fracture,2024-12-19,7,85773.74,Cash,Semi-Private,Admitted,2024-12-26
+PH-2024-1162,Edwin Dimaculangan,19,Female,Dermatology,Dr. Dante Bautista,Pneumonia,2024-12-19,11,67712.81,HMO,General,Transferred,2024-12-30
+PH-2024-1163,Jose Soriano,6,Male,General Medicine,Dr. Allan Flores,Asthma,2024-12-19,15,111092.2,PWD Discount,General,Discharged,2025-01-03
+PH-2024-1164,Dalisay Lim,36,Male,Dermatology,Dr. Patricia Villanueva,Appendicitis,2024-12-20,26,72627.82,HMO,General,Admitted,2025-01-15
+PH-2024-1165,Cristina Espiritu,25,Female,OB-GYN,Dr. Allan Flores,Appendicitis,2024-12-20,27,121665.9,Senior Citizen Discount,ICU,Admitted,2025-01-16
+PH-2024-1166,Maria Dizon,22,Male,Cardiology,Dr. Allan Flores,Diabetes,2024-12-20,22,31036.04,PWD Discount,General,Discharged,2025-01-11
+PH-2024-1167,Nestor Victorino,38,Female,Cardiology,Dr. Dante Bautista,Stroke,2024-12-20,15,37781.62,PWD Discount,Private,Discharged,2025-01-04
+PH-2024-1168,Eduardo Victorino,7,Female,Emergency,Dr. Lorna Ramos,Pneumonia,2024-12-21,15,130547.11,Senior Citizen Discount,Semi-Private,Discharged,2025-01-05
+PH-2024-1169,Ana Liwanag,13,Male,Dermatology,Dr. Patricia Villanueva,Gastroenteritis,2024-12-21,8,116915.16,Senior Citizen Discount,General,Deceased,2024-12-29
+PH-2024-1170,Liza Evangelista,84,Female,Dermatology,Dr. Dante Bautista,Migraine,2024-12-21,11,77975.78,Cash,Semi-Private,Deceased,2025-01-01
+PH-2024-1171,Jocelyn Ibarra,17,Female,Cardiology,Dr. Dante Bautista,Gastroenteritis,2024-12-22,14,79368.33,PWD Discount,ICU,Admitted,2025-01-05
+PH-2024-1172,Carla Reyes,60,Male,General Medicine,Dr. Carina Cruz,Diabetes,2024-12-22,25,26620.96,Cash,General,Discharged,2025-01-16
+PH-2024-1173,Herminio Delos Reyes,75,Male,Neurology,Dr. Lorna Ramos,Gastroenteritis,2024-12-22,13,75839.99,Cash,Private,Admitted,2025-01-04
+PH-2024-1174,Carlo Liwanag,80,Female,General Medicine,Dr. Allan Flores,Asthma,2024-12-23,9,139942.31,HMO,Semi-Private,Discharged,2025-01-01
+PH-2024-1175,Arnel Bautista,45,Male,Emergency,Dr. Lorna Ramos,Appendicitis,2024-12-23,25,89572.4,PhilHealth,Private,Admitted,2025-01-17
+PH-2024-1176,Nestor Garcia,68,Male,General Medicine,Dr. Josefina Mendoza,Heart Attack,2024-12-23,25,77204.03,HMO,Semi-Private,Admitted,2025-01-17
+PH-2024-1177,Ricardo Liwanag,34,Male,Cardiology,Dr. Efren Reyes,Dengue,2024-12-23,26,41440.76,Senior Citizen Discount,Semi-Private,Deceased,2025-01-18
+PH-2024-1178,Dante Aguilar,66,Female,Emergency,Dr. Roberto Garcia,Hypertension,2024-12-24,10,62924.69,HMO,Private,Discharged,2025-01-03
+PH-2024-1179,Analisa Mendoza,12,Female,Emergency,Dr. Josefina Mendoza,Heart Attack,2024-12-24,11,117725.42,Cash,Private,Discharged,2025-01-04
+PH-2024-1180,Victorino Garcia,6,Female,Cardiology,Dr. Efren Reyes,Stroke,2024-12-24,25,90879.89,PWD Discount,ICU,Admitted,2025-01-18
+PH-2024-1181,Dalisay Tolentino,7,Male,OB-GYN,Dr. Josefina Mendoza,Migraine,2024-12-25,15,47627.64,HMO,ICU,Discharged,2025-01-09
+PH-2024-1182,Ana Soriano,68,Female,Neurology,Dr. Allan Flores,Pneumonia,2024-12-25,26,72731.29,PhilHealth,General,Discharged,2025-01-20
+PH-2024-1183,Nestor Aguilar,9,Male,Emergency,Dr. Josefina Mendoza,Pneumonia,2024-12-25,4,111501.54,PhilHealth,Private,Discharged,2024-12-29
+PH-2024-1184,Dionisio Evangelista,1,Male,Orthopedics,Dr. Hernando Torres,Heart Attack,2024-12-26,16,14063.0,HMO,Private,Admitted,2025-01-11
+PH-2024-1185,Miguel Pascual,6,Male,Dermatology,Dr. Lorna Ramos,Fracture,2024-12-26,11,12260.76,HMO,Semi-Private,Under Observation,2025-01-06
+PH-2024-1186,Imelda Espiritu,22,Male,Emergency,Dr. Hernando Torres,Gastroenteritis,2024-12-26,2,124293.78,Senior Citizen Discount,ICU,Admitted,2024-12-28
+PH-2024-1187,Miguel Dimaculangan,86,Female,Neurology,Dr. Josefina Mendoza,Fracture,2024-12-27,11,84445.47,PWD Discount,Semi-Private,Discharged,2025-01-07
+PH-2024-1188,Ernesto Castillo,73,Female,Dermatology,Dr. Lorna Ramos,Dengue,2024-12-27,11,32587.84,Senior Citizen Discount,ICU,Admitted,2025-01-07
+PH-2024-1189,Ronaldo Mendoza,69,Male,Neurology,Dr. Hernando Torres,Pneumonia,2024-12-27,17,115675.19,HMO,ICU,Admitted,2025-01-13
+PH-2024-1190,Analisa Lacson,34,Male,Cardiology,Dr. Maribel Santos,Dengue,2024-12-27,28,67631.96,Cash,Private,Discharged,2025-01-24
+PH-2024-1191,Herminio Ocampo,71,Male,OB-GYN,Dr. Carina Cruz,Dengue,2024-12-28,13,7014.84,HMO,Private,Under Observation,2025-01-10
+PH-2024-1192,Jose Garcia,16,Male,OB-GYN,Dr. Dante Bautista,UTI,2024-12-28,18,125088.08,Senior Citizen Discount,Private,Admitted,2025-01-15
+PH-2024-1193,Carla Buenaventura,8,Male,Pediatrics,Dr. Carina Cruz,Migraine,2024-12-28,9,78299.21,Cash,Private,Under Observation,2025-01-06
+PH-2024-1194,Ronaldo Soriano,30,Female,Pediatrics,Dr. Allan Flores,Appendicitis,2024-12-29,12,98256.35,HMO,ICU,Discharged,2025-01-10
+PH-2024-1195,Marites Soriano,33,Female,OB-GYN,Dr. Patricia Villanueva,UTI,2024-12-29,17,28032.51,Cash,General,Discharged,2025-01-15
+PH-2024-1196,Charito Macapagal,35,Male,Emergency,Dr. Roberto Garcia,Pneumonia,2024-12-29,26,51906.52,PhilHealth,General,Admitted,2025-01-24
+PH-2024-1197,Elena Evangelista,86,Female,General Medicine,Dr. Carina Cruz,Pneumonia,2024-12-30,9,75123.76,PhilHealth,Private,Discharged,2025-01-08
+PH-2024-1198,Natividad Ocampo,78,Female,Dermatology,Dr. Roberto Garcia,UTI,2024-12-30,24,90629.56,Cash,Semi-Private,Discharged,2025-01-23
+PH-2024-1199,Ana Dela Cruz,24,Female,Orthopedics,Dr. Maribel Santos,Stroke,2024-12-30,5,135243.8,Cash,General,Discharged,2025-01-04
+PH-2024-1200,Cynthia Dizon,62,Female,Orthopedics,Dr. Lorna Ramos,Gastroenteritis,2024-12-31,21,58568.73,PhilHealth,Private,Admitted,2025-01-21
